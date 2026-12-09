@@ -1,6 +1,6 @@
 # Collaboration analysis
 
-Generated reproducibly by `scripts/analyze_collaboration.py` (0.2.0).
+Generated reproducibly by `scripts/analyze_collaboration.py` (0.3.0).
 
 This is a descriptive analysis of selected assistant-proposed annotations in one published article. It is not a measurement of learning or a complete conversation history.
 
@@ -176,9 +176,37 @@ This is selected close-reading coverage of one article, not exhaustive semantic 
 | Reliance and responsibility | 4 |
 | Returning and learning | 6 |
 
+## Whole-article argumentative moves
+
+118 of 118 body passages reviewed in this assistant-proposed coding; 115 carry at least one code. Multiple codes can apply to a passage.
+
+| Code | Passages | Denominator |
+| --- | ---: | ---: |
+| Formulating a question | 27 | 118 |
+| Making a distinction | 52 | 118 |
+| Raising an objection | 21 | 118 |
+| Qualifying a claim | 79 | 118 |
+| Interpreting a source | 54 | 118 |
+| Reformulating the inquiry | 13 | 118 |
+| Examining an application | 31 | 118 |
+| Examining method and evidence | 46 | 118 |
+| Acknowledging a point or mismatch | 5 | 118 |
+
+## Selected original-exchange moves
+
+10 selected excerpts; 9 recorded moves and 1 hypothetical-content records. The selection is incomplete.
+
+Patterns describe consecutive entries in the selected recorded-move list, not necessarily adjacent actions in the full conversation. Omitted text and hypothetical content remain marked. No learning score or transition probability is inferred.
+
+Method: adapted from StuGPTViz (Chen et al., DOI: 10.1109/TVCG.2024.3456363), especially sections 4.2 and 5.3. Article-function coding and coding both dialogue participants are this project's adaptations. Response information-gain and task-grade metrics are not implemented.
+
 ## Input SHA-256
 
 - `analysis`: `064de58bc78dde32e375287dc0c5a0b1f825f4053bf6615996a45ed4339f25b1`
 - `codebook`: `ac2343437498e2460f96c8fd8340820a975c69ba17a23dfff7138d5687144e53`
 - `episodes`: `567f0fa51bb242c575cba456a5fb836088c39200bfa9f19e323a4578614c567e`
 - `contextual`: `afe1278bab60b8992040ca472beb8813a401b2b48d4c2e71594ce885f4144164`
+- `move_codebook`: `8dc1fa740d301d381266608c4fa2ef3fb8fd97d01536eaf5a661eeac109774c9`
+- `article_moves`: `f0374fc4c7b8a276b105277b29f24a464c2038a068b5ed010b897f41fc3b2bdf`
+- `dialogue_moves`: `1b3d712ad4e122c70c839db23c5d15d98334fa5a91bcb9b7c0e865840ee3be15`
+- `inquiry`: `e4ab9c21a36924377e58fd292574c21149ac697bd6fccbf42daed1a75e562abd`

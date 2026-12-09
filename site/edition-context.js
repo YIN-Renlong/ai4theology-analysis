@@ -82,6 +82,26 @@ export function selectLexicalLinks(matrix, blocks, options = {}, limit = Infinit
   return links.slice(0, Math.max(0, limit));
 }
 
+// Only the colour range changes; displayed and selected similarity values stay intact.
+export function similarityColour(value, scaleMaximum = 1, selfComparison = false) {
+  if (selfComparison) return '#c8cbd1';
+  const maximum = Number.isFinite(scaleMaximum) && scaleMaximum > 0 ? scaleMaximum : 1;
+  const weight = Number.isFinite(value) ? Math.max(0, Math.min(1, value / maximum)) : 0;
+  return `rgb(${Math.round(247-222*weight)},${Math.round(248-190*weight)},${Math.round(252-75*weight)})`;
+}
+
+export function lexicalPairExclusion(score, bodyIndexDistance, options = {}, drawnCount = 0) {
+  const minimum = options.minimum_cosine ?? 0.1;
+  const distance = options.min_body_index_distance ?? 3;
+  const reasons = [];
+  if (score < minimum) reasons.push(`similarity is below the threshold of ${minimum.toFixed(3)}`);
+  if (!Number.isFinite(bodyIndexDistance)) reasons.push('the pair is outside the eligible body passages');
+  else if (bodyIndexDistance < distance) reasons.push(`body-order distance is ${bodyIndexDistance}, below the minimum of ${distance}`);
+  return reasons.length
+    ? `This pair is not drawn: ${reasons.join('; ')}.`
+    : `This pair qualifies but is outside the strongest ${drawnCount} connections currently drawn.`;
+}
+
 function mountConcepts(container, context, callbacks) {
   const section = el('section', 'ct-concepts');
   section.append(head('Concepts in context', 'Explore how a passage uses an idea. The same word can concern a learner, an AI system, or the judgment an assessment asks us to make. These selected interpretations are grouped by their place in the essay.'));
@@ -160,6 +180,7 @@ function mountConcepts(container, context, callbacks) {
 
 function mountSimilarity(container, matrix, data, callbacks, options = {}) {
   const ids = matrix.block_ids, values = matrix.values, n = ids.length;
+  const uid = ++mountId;
   const blocks = new Map((data.article?.blocks || []).map(item => [item.id, item]));
   const section = el('section', 'ct-similarity');
   section.append(head('Where passages resemble one another', 'Compare the vocabulary of passages across the essay. Each square in the matrix compares two passages. Select a pair to read its source text, then continue to the connections diagram below.'));
@@ -173,9 +194,27 @@ function mountSimilarity(container, matrix, data, callbacks, options = {}) {
   canvas.setAttribute('aria-label', 'Passage similarity matrix. Use arrow keys to choose a pair. The same selections are available in the passage menus.');
   const hover = el('p', 'ct-hover', 'Select a square or use the passage menus.');
   const caption = el('figcaption', 'ct-note', matrix.note || 'Similarity concerns the words in the passages. It does not establish agreement, influence or learning.');
-  const legend = el('div', 'ct-heat-legend ct-similarity-legend'); legend.append(el('span', '', '0 · Less similar'), el('i'), el('span', '', '1 · More similar'));
-  figure.append(axis, canvas, hover, legend, caption);
-  const uid = ++mountId;
+  const scaleControl = labelSelect('Matrix colour scale', 'ct-colour-scale-'+uid);
+  scaleControl.select.append(option('Full · 0–1', '1'), option('Detailed · 0–0.30', '0.3'));
+  scaleControl.select.value = '1';
+  const scaleNote = el('p', 'ct-note ct-scale-note'); scaleNote.id = 'ct-scale-note-'+uid;
+  scaleNote.setAttribute('role', 'status');
+  scaleControl.select.setAttribute('aria-describedby', scaleNote.id);
+  const scaleTools = el('div', 'ct-scale-controls'); scaleTools.append(scaleControl.wrap, scaleNote);
+  const legend = el('div', 'ct-heat-legend ct-similarity-legend');
+  const legendMaximum = el('span', '', '1 · More similar');
+  const legendRamp = el('i'); legendRamp.setAttribute('aria-hidden', 'true');
+  legend.append(el('span', '', '0 · Less similar'), legendRamp, legendMaximum);
+  figure.append(scaleTools, axis, canvas, hover, legend, caption);
+  let scaleMaximum = 1;
+  function updateScale() {
+    scaleMaximum = Number(scaleControl.select.value) === 0.3 ? 0.3 : 1;
+    legendMaximum.textContent = scaleMaximum === 1 ? '1 · More similar' : '≥ 0.30 · More similar';
+    scaleNote.textContent = scaleMaximum === 1
+      ? 'Linear colour scale: 0–1. Grey diagonal: self-comparison (1.000).'
+      : 'Linear colour scale: 0–0.30; values at or above 0.30 use the darkest colour. Scores remain unchanged. Grey diagonal: self-comparison (1.000).';
+    draw();
+  }
   function comparisonPanel(suffix) {
     const detail = el('div', 'ct-pair-detail');
     const one = labelSelect('First passage', 'ct-first-'+uid+'-'+suffix), two = labelSelect('Compare with', 'ct-second-'+uid+'-'+suffix);
@@ -215,9 +254,7 @@ function mountSimilarity(container, matrix, data, callbacks, options = {}) {
     const cell=size/n;
     ctx.fillStyle='#fafaf7';ctx.fillRect(0,0,size,size);
     for(let i=0;i<n;i++)for(let j=0;j<n;j++){
-      const value=Math.max(0,Math.min(1,score(i,j)));
-      // Linear numeric scale; no percentile or semantic rescaling is applied.
-      ctx.fillStyle=i===j?'#c8cbd1':`rgb(${Math.round(247-222*value)},${Math.round(248-190*value)},${Math.round(252-75*value)})`;
+      ctx.fillStyle=similarityColour(score(i,j),scaleMaximum,i===j);
       ctx.fillRect(Math.floor(j*cell),Math.floor(i*cell),Math.ceil(cell),Math.ceil(cell));
     }
     ctx.strokeStyle='#0d162e';ctx.lineWidth=1.5*pixelRatio;
@@ -249,7 +286,7 @@ function mountSimilarity(container, matrix, data, callbacks, options = {}) {
     const rect=canvas.getBoundingClientRect();
     return [Math.min(n-1,Math.max(0,Math.floor((event.clientY-rect.top)/rect.height*n))),Math.min(n-1,Math.max(0,Math.floor((event.clientX-rect.left)/rect.width*n)))];
   }
-  canvas.addEventListener('pointermove',event=>{const [i,j]=fromPointer(event);hover.textContent=i===j?`${ids[i]} · Self comparison omitted`:`${ids[i]} × ${ids[j]} · ${score(i,j).toFixed(3)}`;});
+  canvas.addEventListener('pointermove',event=>{const [i,j]=fromPointer(event);hover.textContent=i===j?`${ids[i]} · Self-comparison 1.000 (grey; not selectable)`:`Hovered pair ${ids[i]} × ${ids[j]} · ${score(i,j).toFixed(3)}`;});
   canvas.addEventListener('pointerleave',()=>{hover.textContent=`Selected ${ids[row]} × ${ids[col]} · ${score(row,col).toFixed(3)}`;});
   canvas.addEventListener('click',event=>{const [i,j]=fromPointer(event);if(i!==j)update(i,j);});
   canvas.addEventListener('keydown',event=>{
@@ -264,6 +301,7 @@ function mountSimilarity(container, matrix, data, callbacks, options = {}) {
   }
   if(window.ResizeObserver){const observer=new ResizeObserver(draw);observer.observe(canvas);}
   else window.addEventListener('resize',draw,{passive:true});
+  scaleControl.select.addEventListener('change',updateScale);updateScale();
   arcView = mountLexicalConnections(arcPanel, matrix, data.article?.blocks || [], options, update, panels[1].result.id, uid);
   update(row,col);
 }
@@ -298,17 +336,35 @@ function mountLexicalConnections(container, matrix, blocks, options, choose, res
     label.style.left = (4 + 92*((positions.get(ids[i])-bodyStart)/bodySpan))+'%';
     axis.append(label);
   }
-  const caption = el('figcaption', 'ct-note', 'Each mark is an eligible passage. Arc height reflects separation in article order, not the similarity score. The selected pair is blue; connections have no direction.');
-  figure.append(svg, axis, caption);
+  const preview = el('p', 'ct-arc-preview'); preview.id = 'ct-arc-preview-'+uid;
+  preview.setAttribute('role', 'tooltip'); preview.hidden = true;
+  const caption = el('figcaption', 'ct-note', 'Each mark is an eligible passage. Arc height reflects separation in article order, not the similarity score. Blue marks the selected pair; orange highlights a hovered or focused pair. Connections have no direction.');
+  figure.append(svg, axis, preview, caption);
   const selection = el('p', 'ct-arc-selection'); selection.setAttribute('role', 'status');
   const listDetails = el('details', 'ct-method ct-arc-list-details');
   const listSummary = el('summary'); const list = el('ol', 'ct-arc-pair-list');
   listDetails.append(listSummary, list);
   container.append(figure, selection, listDetails, el('p', 'ct-note', 'These are lexical retrieval links, not coded argumentative relationships. A match does not establish influence, agreement or a change in understanding.'));
   let shown = [], selectedKey = '', selectedI = -1, selectedJ = -1;
+  let hoveredLink = null, focusedLink = null;
   const key = (i,j) => Math.min(i,j)+'|'+Math.max(i,j);
   function x(index) { return 32 + 736*((positions.get(ids[index])-bodyStart)/bodySpan); }
   function describe(link) { return `${link.earlier_id} and ${link.later_id} · ${link.score.toFixed(3)}`; }
+  function showPreview() {
+    const link = hoveredLink || focusedLink;
+    const previewKey = link ? key(link.i,link.j) : '';
+    for (const node of container.querySelectorAll('[data-pair]')) node.classList.toggle('is-previewed', node.dataset.pair === previewKey);
+    preview.hidden = !link;
+    preview.textContent = link ? `${hoveredLink ? 'Hovered' : 'Focused'} pair: ${describe(link)}. ${hoveredLink ? 'Click' : 'Press Enter or Space'} to select.` : '';
+  }
+  function bindPreview(node, link) {
+    node.setAttribute('aria-describedby', preview.id);
+    node.addEventListener('pointerenter',()=>{hoveredLink=link;showPreview();});
+    node.addEventListener('pointerleave',()=>{if(hoveredLink===link)hoveredLink=null;showPreview();});
+    node.addEventListener('focus',()=>{focusedLink=link;showPreview();});
+    node.addEventListener('blur',()=>{if(focusedLink===link)focusedLink=null;showPreview();});
+    node.addEventListener('keydown',event=>{if(event.key==='Escape'){hoveredLink=null;focusedLink=null;showPreview();}});
+  }
   function showSelection() {
     for (const node of container.querySelectorAll('[data-pair]')) {
       const active = node.dataset.pair === selectedKey;
@@ -321,13 +377,16 @@ function mountLexicalConnections(container, matrix, blocks, options, choose, res
     }
     if (selectedI < 0) return;
     const selected = shown.find(link => key(link.i,link.j) === selectedKey);
-    selection.textContent = selected ? `Selected ${describe(selected)}` : `${ids[selectedI]} and ${ids[selectedJ]} are selected in the comparison. This pair is outside the ${shown.length} connections currently drawn.`;
+    const selectedScore = Number(matrix.values[selectedI]?.[selectedJ]) || 0;
+    const selectedDistance = Math.abs(positions.get(ids[selectedI])-positions.get(ids[selectedJ]));
+    selection.textContent = selected ? `Selected ${describe(selected)}` : `Selected ${ids[selectedI]} and ${ids[selectedJ]} · ${selectedScore.toFixed(3)}. ${lexicalPairExclusion(selectedScore,selectedDistance,options,shown.length)}`;
   }
   function render() {
     shown = candidates.slice(0, Number(limitControl.select.value));
     status.textContent = `${shown.length} of ${candidates.length} qualifying pairs · similarity ≥ ${minimum.toFixed(3)} · at least ${Math.max(0,minDistance-1)} body passages between each pair.`;
     listSummary.textContent = `Read the ${shown.length} displayed comparisons`;
     svg.replaceChildren(); list.replaceChildren();
+    hoveredLink=null;focusedLink=null;showPreview();
     // Long arcs are painted first, so short connections remain reachable.
     const ordered = [...shown].sort((a,b) => b.body_index_distance-a.body_index_distance || a.i-b.i);
     const rail = svgEl('path', {d:'M32 294 H768', class:'ct-arc-rail'}); svg.append(rail);
@@ -339,6 +398,7 @@ function mountLexicalConnections(container, matrix, blocks, options, choose, res
       group.dataset.pair=key(link.i,link.j);
       const title=svgEl('title');title.textContent=describe(link);group.append(title);
       group.append(svgEl('path',{d,class:'ct-arc-hit'}),svgEl('path',{d,class:'ct-arc-stroke'}));
+      bindPreview(group,link);
       group.addEventListener('click',()=>choose(link.i,link.j));
       group.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();choose(link.i,link.j);}});
       svg.append(group);
@@ -355,6 +415,7 @@ function mountLexicalConnections(container, matrix, blocks, options, choose, res
       const item=el('li');const pick=button('', 'ct-arc-pair',()=>choose(link.i,link.j));
       pick.dataset.pair=key(link.i,link.j);pick.setAttribute('aria-controls',resultId);pick.setAttribute('aria-pressed','false');
       pick.setAttribute('aria-label',`Compare ${describe(link)}`);
+      bindPreview(pick,link);
       pick.append(el('span','ct-arc-rank',String(rank+1).padStart(2,'0')),el('span','ct-arc-ids',link.earlier_id+' · '+link.later_id),el('span','ct-arc-score',link.score.toFixed(3)));
       item.append(pick);list.append(item);
     });

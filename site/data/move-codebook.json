@@ -1,0 +1,83 @@
+{
+  "version": "0.1.0",
+  "status": "proposed_by_assistant",
+  "codes": [
+    {
+      "id": "question",
+      "label": "Formulating a question",
+      "definition": "States or reopens a substantive question whose answer or grounds remain under inquiry.",
+      "inclusion": "Identify the particular uncertainty or requested justification, including a question reported in the article.",
+      "exclusion": "Do not code every interrogative word, keyword, heading, or invitation to agree; a topic alone is insufficient."
+    },
+    {
+      "id": "distinction",
+      "label": "Making a distinction",
+      "definition": "Separates concepts, activities, evidential claims or purposes and explains why their difference matters.",
+      "inclusion": "Identify the contrasted terms and the consequence of keeping them separate.",
+      "exclusion": "A list of terms, or different sources merely named together, does not establish an examined distinction."
+    },
+    {
+      "id": "objection",
+      "label": "Raising an objection",
+      "definition": "Challenges the relevance, adequacy, premise or inference of a position by giving a reason or counterexample.",
+      "inclusion": "Identify the position challenged and the reason offered, including an objection the author considers against their own position.",
+      "exclusion": "Disagreement, repetition or an adverse sentiment without a stated target or reason is insufficient. An objection is not automatically correct."
+    },
+    {
+      "id": "qualification",
+      "label": "Qualifying a claim",
+      "definition": "Limits the scope, strength, applicability or evidential warrant of a claim without necessarily rejecting it.",
+      "inclusion": "Identify what is retained and what cannot yet be inferred, including conditional and hypothetical status.",
+      "exclusion": "Do not infer an observed change in the author from a cautious phrase alone; count the expressed qualification, not a learning gain."
+    },
+    {
+      "id": "source_interpretation",
+      "label": "Interpreting a source",
+      "definition": "Explains a source's claim, method or implication and its bearing on the inquiry.",
+      "inclusion": "Identify the source and the interpretive use made of it; sources may be scholarship, guidance or the author's earlier published work.",
+      "exclusion": "A citation, name or link without explained content or relevance is insufficient. Coding does not verify the interpretation against the source."
+    },
+    {
+      "id": "reformulation",
+      "label": "Reformulating the inquiry",
+      "definition": "Explicitly restates or redirects an earlier question, position or criterion in a substantively changed form.",
+      "inclusion": "Locate the earlier formulation and the later formulation described in the passage; distinguish retrospective reports from recorded changes.",
+      "exclusion": "Paraphrase, increased fluency, repeated wording or the presence of a new paragraph is not enough; do not reconstruct unrecorded mental change."
+    },
+    {
+      "id": "application",
+      "label": "Examining an application",
+      "definition": "Tests or specifies an idea through a concrete case, analogy, counterexample or proposed task.",
+      "inclusion": "Identify what the example makes assessable and retain its hypothetical status where appropriate.",
+      "exclusion": "A topic illustration with no examined implication is insufficient. Hypothetical applications are not observed learner successes or failures."
+    },
+    {
+      "id": "method_reflection",
+      "label": "Examining method and evidence",
+      "definition": "Examines how evidence is selected, recorded, analysed or used to warrant a research or assessment claim.",
+      "inclusion": "Identify a methodological choice, limitation, criterion or proposed way of investigating the question.",
+      "exclusion": "A general autobiographical statement, software name, or numerical fact alone does not establish methodological reflection."
+    },
+    {
+      "id": "acknowledgment",
+      "label": "Acknowledging a point or mismatch",
+      "definition": "Explicitly recognises a prior point, distinction or inadequacy in a response.",
+      "inclusion": "Identify what is acknowledged; preserve any subsequent recurrence of the same mismatch. In article coding this may be a reported acknowledgment.",
+      "exclusion": "Politeness, assent without a specified object, or model agreement alone does not establish resolution, correctness or learning."
+    }
+  ],
+  "method": {
+    "citation": "Chen, Zixin, Jiachen Wang, Meng Xia, Kento Shigyo, Dingdong Liu, Rong Zhang, and Huamin Qu. 2025. “StuGPTViz: A Visual Analytics Approach to Understand Student-ChatGPT Interactions.” IEEE Transactions on Visualization and Computer Graphics 31 (1): 908–918. Published online 23 September 2024.",
+    "title": "StuGPTViz: A Visual Analytics Approach to Understand Student-ChatGPT Interactions",
+    "doi": "10.1109/TVCG.2024.3456363",
+    "sections": [
+      "4.2 (prompt coding, p. 911)",
+      "5.3.2 (pattern length, frequency and ordered/unordered patterns, p. 913)",
+      "5.3.3 (interaction tree, p. 913)",
+      "5.4 (return to raw conversations, p. 914)",
+      "6.3.2 (performance and engagement, p. 915)",
+      "7 (generalizability, p. 916)"
+    ],
+    "adaptation": "Adapts the combination of explicit qualitative coding, visual overview and return to source passages. These nine move codes are newly proposed for this article; they do not reproduce StuGPTViz's Bloom-based codebook. Article codes describe rhetorical functions across 118 non-heading, non-reference blocks, including a keyword paragraph and a hypothetical quotation; their order is article order, not reconstructed dialogue time. Dialogue coding covers both human and assistant moves in ten selected public excerpts, whereas StuGPTViz primarily codes student prompts. Original order is taken only from preserved message metadata and excerpt offsets; missing material remains missing. Hypothetical content is marked separately and excluded from recorded-move counts. Codes may co-occur. All assignments remain assistant-proposed, without independent coder validation or a measured learning outcome. The published paper's inter-rater reliability, information-gain metric and learning scores do not validate this adaptation."
+  }
+}

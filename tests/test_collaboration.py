@@ -157,6 +157,8 @@ class CollaborationTests(unittest.TestCase):
             (root / "site/data").mkdir(parents=True)
             contextual = json.loads((ROOT / 'data/contextual-codebook.json').read_text())
             pairs = [("site/data/analysis.json", self.data), ("data/collaboration-codebook.json", self.codebook), ("data/collaboration-episodes.json", self.episodes), ('data/contextual-codebook.json', contextual)]
+            for name in ('move-codebook.json', 'article-moves.json', 'dialogue-moves.json', 'inquiry-sources.json'):
+                pairs.append(('data/' + name, json.loads((ROOT / 'data' / name).read_text())))
             for name, data in pairs:
                 (root / name).write_text(json.dumps(data))
             result = analysis.export(root)

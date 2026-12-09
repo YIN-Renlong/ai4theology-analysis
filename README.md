@@ -21,6 +21,7 @@ python3 scripts/build_data.py
 python3 scripts/analyze_collaboration.py
 python3 scripts/build_edition.py
 python3 -m unittest discover -s tests -v
+node --test tests/*.test.mjs
 python3 -m http.server 8000 --directory site
 ```
 
@@ -90,7 +91,24 @@ python3 scripts/inquiry_sources.py --source /absolute/path/to/original-chat-expo
 
 The optional verifier reads that export without copying or uploading it. The build checks excerpt integrity and valid paragraph references, then embeds only the selected public records. Fingerprint checks establish source consistency; they do not approve the interpretation or the readability edits. Alignments remain `proposed_by_assistant` until an actual review is recorded.
 
-The descriptive report still concerns the six article-based episode interpretations. Adding the original excerpt selection does not inflate episode frequencies, create a new learner sample, or turn the graph into a causal learning model.
+The six article-based episode interpretations retain their own counts. The whole-article move analysis and the selected original-exchange sequence have separate records and denominators. Adding excerpts does not inflate episode frequencies, create a new learner sample, or turn the graph into a causal learning model.
+
+## StuGPTViz adaptation: whole article and original dialogue
+
+The **Patterns** section now begins with two connected levels of analysis:
+
+1. **Whole-article argumentative functions.** `data/article-moves.json` supplies one provisional reading for each of the 118 non-heading, non-reference body passages, including short passages. The nine codes in `data/move-codebook.json` describe questioning, distinctions, objections, qualifications, source interpretation, reformulation, application, methodological reflection and acknowledgment. A passage may have several codes or none. Every reading has an exact quotation, rationale and review status. Complete coverage means that a supplied classification record exists for every passage; it does not mean that a human has approved the classification.
+2. **Selected original dialogue.** `data/dialogue-moves.json` codes the ten already-public M57–M62 excerpts for E02 (Episode 2, “An acknowledgment does not finish the repair”). Speaker and ordering come from the preserved source metadata. The hypothetical process described in M58-E2 is retained visibly and excluded from recorded-move counts. Missing source text is marked; no additional private conversation is published.
+
+`scripts/move_analysis.py` validates the inputs and calculates per-code passage counts, proportions, code co-occurrence and section distributions. Each passage contributes at most once to a code or code pair; the denominator is the complete body corpus (118 passages) or the selected section. Multi-code proportions need not add to 100%. This corpus differs intentionally from the 115 paragraphs eligible for TF–IDF, whose minimum-length rule is unnecessary for qualitative coding.
+
+For the selected dialogue, the script calculates recorded-move code counts and length-two/three windows of ordered **code sets**. Codes attached to one move are simultaneous labels, not an invented internal sequence. Windows follow consecutive entries in the selected recorded-move list; they do not assert adjacency in the complete conversation. Every occurrence retains its move IDs and gap status, with occurrence count and distinct-episode count reported separately. The current dialogue selection contains one episode; frequencies describe that selection, not a population. Source omissions and skipped hypothetical content remain identifiable. Article publication order is never substituted for dialogue order.
+
+This adapts the explicit coding, ordered sequences, unordered sets, pattern counts and source inspection in [Chen et al., *StuGPTViz: A Visual Analytics Approach to Understand Student–ChatGPT Interactions*](https://doi.org/10.1109/TVCG.2024.3456363), IEEE TVCG 31(1), 908–918, especially §§4.2, 5.3.2, 5.3.3 and 5.4. Whole-article rhetorical coding and coding both human and AI contributions are adaptations in this project. The authors' source code is not used. Their Bloom-based categories, task grades, response correctness/relevance scores and KL-based information-gain metric are not reproduced. The present descriptive counts require close reading before any claim about theological interpretation or learning.
+
+All supplied annotations remain **assistant-proposed**, with no independent coder agreement claimed. The existing six episode interpretations continue to distinguish changes in conclusions from changes in justification, and retain hypothetical, later-reading and unresolved cases. The new counts provide systematic coverage and evidence navigation; they do not automatically establish that a correction was justified or that learning occurred.
+
+The build verifies input hashes for all three move-coding files and the original excerpt file, and rejects stale derived results. Public outputs are `site/data/move-analysis.json`, `move-codebook.json`, `article-moves.csv` and `dialogue-moves.csv`. The complete collaboration JSON and Markdown report incorporate these results. The UI provides section/code filters, inspectable co-occurrence counts, a dialogue sequence with exact wording, and source-linked pattern occurrences. The static page links the same exports when JavaScript is unavailable.
 
 ## Reproduce the collaboration analysis
 
@@ -124,6 +142,8 @@ Relevant methodological foundations include [Chi and Wylie's ICAP framework (201
 `scripts/contextual_analysis.py` verifies unique quotation matches, rejects duplicate concept–passage assignments, and computes the concept-by-section counts. The edition embeds only results whose input hashes match the current coding files. Its contextual heatmap opens the proposed interpretation and source passage. Public outputs include `site/data/contextual-codebook.json` and `site/data/contextual-readings.csv`.
 
 The lexical graphic compares all 115 eligible body passages (at least 25 words), giving 6,555 distinct non-self pairs. The matrix is symmetric and uses TF–IDF cosine similarity on a 0–1 scale; adjacent passages are included here. Both axes follow publication order. This detects shared vocabulary, without claiming semantic agreement or historical influence. Passage menus and keyboard controls provide an alternative to selecting a square. A second arc diagram follows the matrix in the normal reading flow, showing the strongest qualifying nonadjacent pairs across publication order. Both graphics are visible without switching tabs; each has an adjacent passage comparison, with the selected pair synchronised between them. These connections are undirected vocabulary similarities. The displayed score threshold and body-passage gap define selection, while arc height represents distance in the article, not strength. Both graphics appear in sequence directly after “Different links answer different questions”. No embeddings or language-model classification calls are involved.
+
+The default heatmap colour range remains 0–1. An explicitly labelled 0–0.30 detailed range makes the small off-diagonal differences easier to inspect without changing any numerical score. The grey diagonal always denotes self-comparison (1). Arc hover uses a distinct preview colour; blue identifies persistent selection. The selection note distinguishes a below-threshold pair, insufficient separation and a qualifying pair outside the displayed top-N subset.
 
 The conclusion–justification matrix counts the six selected episode classifications, with an evidence-basis filter. It retains unresolved and not-established states and labels the hypothetical case. Counts do not establish gains in understanding.
 

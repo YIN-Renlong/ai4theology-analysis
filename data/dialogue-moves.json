@@ -1,0 +1,135 @@
+{
+  "version": "0.1.0",
+  "status": "proposed_by_assistant",
+  "scope_note": "Ten selected public excerpts from preserved messages M57–M62 are coded here; they are not the full conversation. Order must be derived from inquiry-sources.json message order and excerpt offsets, never from article paragraph order or invented timestamps. Several excerpts come from the same message, and gaps between excerpts must remain visible. Both human and assistant contributions are coded, adapting rather than reproducing StuGPTViz's student-prompt scheme. M58-E2 depicts hypothetical learner actions and remains excluded from recorded-move counts and temporal-pattern calculations. A recorded question can itself contain a hypothetical example: its actual speech act is distinguished from unobserved actions inside that example. Other hypothetical examples are not to be expanded into new events. All coding and episode alignment remain assistant-proposed. Acknowledgment, recurrence and reformulation describe expressed moves, not independently established correctness, successful repair or learning.",
+  "episodes": [
+    {
+      "id": "E02",
+      "title": "An acknowledgment does not finish the repair",
+      "coverage": "selected_excerpts",
+      "complete": false
+    }
+  ],
+  "moves": [
+    {
+      "id": "DM-M57-E1",
+      "episode_id": "E02",
+      "excerpt_id": "M57-E1",
+      "code_ids": [
+        "question",
+        "objection",
+        "application"
+      ],
+      "basis": "recorded_move",
+      "rationale": "The human challenges a blurred boundary between understanding, idea origin and permitted assistance, and tests it with the possibility of receiving an AI-originated suggestion through a friend or professor. The sentence about that relay is hypothetical, but the act of posing this objection is recorded.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "DM-M58-E1",
+      "episode_id": "E02",
+      "excerpt_id": "M58-E1",
+      "code_ids": [
+        "distinction",
+        "qualification"
+      ],
+      "basis": "recorded_move",
+      "rationale": "The assistant distinguishes acquired understanding from sole origination and limits what rewriting demonstrates. This is a recorded conceptual response; it does not establish the user's later acceptance or learning.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "DM-M58-E2",
+      "episode_id": "E02",
+      "excerpt_id": "M58-E2",
+      "code_ids": [
+        "application"
+      ],
+      "basis": "hypothetical_content",
+      "rationale": "The assistant imagines a learner checking sources, finding a premise, rejecting part of a suggestion and forming another argument. None of those learner actions is observed in this excerpt. Preserve this as a proposed example, excluded from counts and sequences of recorded collaboration moves.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "DM-M58-E3",
+      "episode_id": "E02",
+      "excerpt_id": "M58-E3",
+      "code_ids": [
+        "source_interpretation",
+        "qualification"
+      ],
+      "basis": "recorded_move",
+      "rationale": "The assistant interprets guidance as allowing advice and feedback, then qualifies this with the contrast of someone supplying the entire proposal. The coding records the response and its use of guidance, not an independently observed web-search operation or verified policy conclusion.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "DM-M59-E1",
+      "episode_id": "E02",
+      "excerpt_id": "M59-E1",
+      "code_ids": [
+        "question",
+        "objection"
+      ],
+      "basis": "recorded_move",
+      "rationale": "The human renews the same-idea comparison and objects that the previous answer did not explain different treatment. The excerpt records a challenge to relevance rather than an independently verified correction.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "DM-M60-E1",
+      "episode_id": "E02",
+      "excerpt_id": "M60-E1",
+      "code_ids": [
+        "acknowledgment",
+        "reformulation"
+      ],
+      "basis": "recorded_move",
+      "rationale": "The assistant explicitly acknowledges that its previous answer missed the comparison and reframes the issue as requiring additional justification when assistance and subsequent work are equivalent. This acknowledgment does not establish resolution.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "DM-M60-E2",
+      "episode_id": "E02",
+      "excerpt_id": "M60-E2",
+      "code_ids": [
+        "qualification",
+        "source_interpretation"
+      ],
+      "basis": "recorded_move",
+      "rationale": "Later in the same M60 response, the assistant again contrasts encouraged human feedback with supplying the central argument. This preserves the recurrence after M60-E1's acknowledgment; whether the qualification adequately addresses the comparison remains interpretive.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "DM-M61-E1",
+      "episode_id": "E02",
+      "excerpt_id": "M61-E1",
+      "code_ids": [
+        "question",
+        "objection"
+      ],
+      "basis": "recorded_move",
+      "rationale": "The human again asks whether AI can supply the same assistance. Source metadata places this after quotation of the recurring M60 caution. Its brevity does not remove its role in renewing the comparison; unselected material remains unavailable here.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "DM-M62-E1",
+      "episode_id": "E02",
+      "excerpt_id": "M62-E1",
+      "code_ids": [
+        "acknowledgment",
+        "reformulation"
+      ],
+      "basis": "recorded_move",
+      "rationale": "The assistant acknowledges that its distinction failed to resolve the objection and reformulates the problem around feedback itself generating ideas. This is a changed expressed response, not evidence that the author learned or that the criticism is independently correct.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "DM-M62-E2",
+      "episode_id": "E02",
+      "excerpt_id": "M62-E2",
+      "code_ids": [
+        "distinction",
+        "qualification"
+      ],
+      "basis": "recorded_move",
+      "rationale": "The assistant distinguishes permitted assistance from prohibited substitution but explicitly qualifies that principle as not yet an operational boundary. Its examples of possible effects of feedback are illustrative, not records of additional learner actions.",
+      "review_status": "proposed_by_assistant"
+    }
+  ]
+}

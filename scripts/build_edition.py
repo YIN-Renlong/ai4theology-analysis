@@ -25,6 +25,10 @@ def build():
         'codebook': ROOT / 'data/collaboration-codebook.json',
         'episodes': ROOT / 'data/collaboration-episodes.json',
         'contextual': ROOT / 'data/contextual-codebook.json',
+        'move_codebook': ROOT / 'data/move-codebook.json',
+        'article_moves': ROOT / 'data/article-moves.json',
+        'dialogue_moves': ROOT / 'data/dialogue-moves.json',
+        'inquiry': ROOT / 'data/inquiry-sources.json',
     }.items():
         if report['input_sha256'][key] != hashlib.sha256(path.read_bytes()).hexdigest():
             raise ValueError('Stale collaboration analysis: rerun scripts/analyze_collaboration.py')
@@ -97,6 +101,9 @@ def build():
     count = report['counts']
     summary = '<p class="note">'+e(f"{count['episodes']} selected episodes · {count['patterns']} candidate patterns · {count['annotated_body_blocks']} of {count['body_blocks']} body blocks contain analytical anchors. Pattern assignments remain proposed interpretations.")+'</p>'
     page = page.replace('__ANALYSIS_SUMMARY__', summary)
+    move_coverage = report['moves']['article']['coverage']
+    move_summary = '<p class="note">' + e(f"All {move_coverage['body_passages']} body passages have a provisional argumentative-function reading. Original dialogue moves are analysed separately, with source gaps preserved.") + '</p><p><a href="data/article-moves.csv">Read the whole-article coding</a> · <a href="data/dialogue-moves.csv">Read the dialogue coding</a> · <a href="data/move-analysis.json">Download counts and patterns</a></p>'
+    page = page.replace('__MOVE_SUMMARY__', move_summary)
     context = report['contextual']
     coverage = context['coverage']
     context_summary = '<p class="note">' + e(f"{coverage['records']} selected contextual readings across {coverage['classified_blocks']} of {coverage['body_blocks']} body passages. Classifications remain proposed interpretations.") + '</p><table><thead><tr><th>Concept in context</th><th>Selected passages</th></tr></thead><tbody>'

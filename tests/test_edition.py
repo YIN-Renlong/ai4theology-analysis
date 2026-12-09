@@ -84,7 +84,7 @@ class EditionTests(unittest.TestCase):
         self.site = self.root / 'site'
         (self.site / 'data').mkdir(parents=True)
         (self.root / 'data').mkdir()
-        for name in ('collaboration-codebook.json', 'collaboration-episodes.json', 'inquiry-sources.json', 'contextual-codebook.json'):
+        for name in ('collaboration-codebook.json', 'collaboration-episodes.json', 'inquiry-sources.json', 'contextual-codebook.json', 'move-codebook.json', 'article-moves.json', 'dialogue-moves.json'):
             shutil.copy2(ROOT / 'data' / name, self.root / 'data' / name)
         (self.site / 'edition-template.html').write_text(self.template)
         self.root_patch = patch.object(BUILD, 'ROOT', self.root)
@@ -189,8 +189,10 @@ class EditionTests(unittest.TestCase):
         record['excerpts'][0]['text'] += 'An invented addition.'
         path.write_text(json.dumps(record))
         (self.site / 'index.html').write_text('previous verified page')
-        with self.assertRaisesRegex(ValueError, 'Excerpt does not match'):
+        with self.assertRaisesRegex(ValueError, 'Stale collaboration analysis'):
             self.build()
+        with self.assertRaisesRegex(ValueError, 'Excerpt does not match'):
+            ANALYTICS.export(root=self.root)
         self.assertEqual((self.site / 'index.html').read_text(), 'previous verified page')
 
     def test_stale_contextual_readings_cannot_be_embedded(self):
@@ -211,12 +213,30 @@ class EditionTests(unittest.TestCase):
         attack = '</script><img data-injected="yes" src=x onerror=alert(1)>'
         record['excerpts'][0]['display_text'] = attack
         path.write_text(json.dumps(record))
+        ANALYTICS.export(root=self.root)
         page = self.build()
         self.assertEqual(json.loads(page.payload)['inquiry']['excerpts'][0]['display_text'], attack)
         self.assertFalse(any('data-injected' in attrs for _, attrs in page.tags))
         html = (self.site / 'index.html').read_text()
         self.assertTrue('Original wording' in html, 'Static source appendix is missing')
         self.assertTrue('source-M57-E1' in html, 'Source excerpt anchor is missing')
+
+    def test_move_coding_is_embedded_and_stale_inputs_are_rejected(self):
+        self.write_inputs()
+        page = self.build()
+        moves = json.loads(page.payload)['collaboration']['moves']
+        self.assertEqual(moves['article']['coverage']['body_passages'], 118)
+        self.assertEqual(moves['dialogue']['coverage']['hypothetical_moves'], 1)
+        original = json.loads((self.root / 'data/inquiry-sources.json').read_text())
+        self.assertEqual(next(move for move in moves['dialogue']['moves'] if move['excerpt_id'] == 'M60-E1')['paragraph_ids'],
+                         next(excerpt for excerpt in original['excerpts'] if excerpt['id'] == 'M60-E1')['paragraph_ids'])
+        for name in ('move-codebook.json', 'article-moves.json', 'dialogue-moves.json'):
+            path = self.root / 'data' / name
+            original = path.read_text()
+            path.write_text(original + '\n')
+            with self.assertRaisesRegex(ValueError, 'Stale collaboration analysis'):
+                self.build()
+            path.write_text(original)
 
 
 if __name__ == '__main__':

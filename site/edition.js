@@ -1,6 +1,7 @@
 import {createMap} from './edition-maps.js';
 import {mountExplorer} from './edition-explorer.js';
 import {mountAnalysis} from './edition-analysis.js';
+import {mountMoves} from './edition-moves.js';
 import {mountContextual,mountReasoningChanges,mountPassageComparisons} from './edition-context.js';
 const {analysis:data,chapters,collaboration,inquiry}=JSON.parse(document.querySelector('#edition-data').textContent);
 const sourceExcerpts=inquiry?.excerpts||[];
@@ -100,6 +101,7 @@ dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoun
 document.addEventListener('click',e=>{const alignment=e.target.closest('[data-alignment]');if(alignment){showAlignment(alignment.dataset.alignment.split(','));return;}const source=e.target.closest('[data-paragraph],[data-nodes]');if(source)showEvidence(source.dataset.paragraph?{paragraphs:[source.dataset.paragraph]}:{nodes:source.dataset.nodes.split(',')});});
 mountExplorer(document.querySelector('#explorer'),data,showEvidence,collaboration);
 const analysisCallbacks={openParagraph:id=>showEvidence({paragraphs:[id]}),openNodes:ids=>showEvidence({nodes:ids})};
+mountMoves(document.querySelector('#moves-explorer'),collaboration.moves,analysisCallbacks);
 mountContextual(document.querySelector('#contextual-analysis'),collaboration,data,analysisCallbacks);
 mountReasoningChanges(document.querySelector('#reasoning-changes'),collaboration,analysisCallbacks);
 mountAnalysis(document.querySelector('#analysis-explorer'),collaboration,{

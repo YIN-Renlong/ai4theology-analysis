@@ -1,0 +1,1394 @@
+{
+  "version": "0.1.0",
+  "status": "proposed_by_assistant",
+  "scope_note": "All 118 non-heading, non-reference article blocks have been reviewed, including the keyword paragraph and the hypothetical quotation. Each record describes proposed rhetorical functions of a passage in the published account, not a reconstructed participant turn or a measured learning gain. Codes may co-occur; empty code_ids records are reviewed but deliberately uncoded. Article order is rhetorical order. Reported dialogue, later literature and hypothetical cases remain distinguishable in the source and rationale. Exact quoted anchors identify the source passage; interpretation requires the full paragraph. No assignments have yet been independently checked or confirmed by the author.",
+  "records": [
+    {
+      "id": "AM-P002",
+      "block_id": "P002",
+      "code_ids": [
+        "distinction",
+        "qualification",
+        "method_reflection"
+      ],
+      "quote": "The argument distinguishes the origin of an idea, the learner's understanding, intellectual contribution, expression and disclosure.",
+      "rationale": "The abstract separates the target achievements, specifies the review's evidential limits and describes the reconstructive method; it does not establish observed learning.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P003",
+      "block_id": "P003",
+      "code_ids": [],
+      "quote": "Keywords: generative AI",
+      "rationale": "This is an indexing list rather than an argumentative or interaction move; it is reviewed and deliberately left uncoded.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P004",
+      "block_id": "P004",
+      "code_ids": [
+        "question",
+        "application"
+      ],
+      "quote": "What, exactly, would justify accepting the first process while rejecting the second?",
+      "rationale": "The friend-versus-AI comparison holds the learner's subsequent work constant to pose a question of educational justification.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P005",
+      "block_id": "P005",
+      "code_ids": [],
+      "quote": "The question arose while I was exploring possible research in AI and theological pedagogy.",
+      "rationale": "This paragraph supplies biographical and project background. It motivates the inquiry without specifying a sufficiently distinct move under this codebook.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P006",
+      "block_id": "P006",
+      "code_ids": [
+        "method_reflection"
+      ],
+      "quote": "I wanted to deepen an existing inquiry rather than change subjects whenever a new technical possibility appeared.",
+      "rationale": "The author explains a research-scope choice and the desired connection between technical inquiry and theology; it is a retrospective account.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P007",
+      "block_id": "P007",
+      "code_ids": [
+        "reformulation",
+        "qualification"
+      ],
+      "quote": "The discussion gradually moved from how an AI system produces language to how an institution identifies a person's intellectual contribution.",
+      "rationale": "The article reports a changed focus and expressly retains the problem as unresolved rather than recording a completed solution.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P008",
+      "block_id": "P008",
+      "code_ids": [
+        "method_reflection",
+        "qualification",
+        "distinction"
+      ],
+      "quote": "This is a selective critical review, not an exhaustive systematic review.",
+      "rationale": "The author distinguishes stages and evidence types, bounds the literature-review method and declines direct transfer of other subjects' learning results to theology.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P009",
+      "block_id": "P009",
+      "code_ids": [
+        "method_reflection",
+        "reformulation"
+      ],
+      "quote": "This changed several emphases below.",
+      "rationale": "The passage reports how examination of original methods and limitations altered later interpretation; the reported change is not an independent learning measure.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P011",
+      "block_id": "P011",
+      "code_ids": [
+        "distinction",
+        "reformulation",
+        "source_interpretation"
+      ],
+      "quote": "The more careful formulation preserved that concern while recognising that the separations were already possible.",
+      "rationale": "The author revisits an earlier publication and qualifies an initial attribution of the separation between product, understanding and contribution to AI alone.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P012",
+      "block_id": "P012",
+      "code_ids": [
+        "objection",
+        "method_reflection",
+        "question"
+      ],
+      "quote": "Measuring how much a text changes would still leave open what kind of assistance had occurred and what the learner had come to understand.",
+      "rationale": "The author challenges the adequacy of a proposed text-change study and specifies the technical and educational questions it leaves unanswered.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P013",
+      "block_id": "P013",
+      "code_ids": [
+        "distinction",
+        "source_interpretation",
+        "objection"
+      ],
+      "quote": "the AI distinguished learning during training, generating an explanation, and the human interaction through which an explanation might support learning.",
+      "rationale": "The retrospective exchange objects to an overly narrow focus and distinguishes three processes, using GPT-3 as a technical illustration.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P014",
+      "block_id": "P014",
+      "code_ids": [
+        "source_interpretation",
+        "qualification",
+        "distinction"
+      ],
+      "quote": "Naming an observable capacity does not finish explaining its mechanism.",
+      "rationale": "The GPT-3 reading separates task recognition from acquisition and limits what improved conversation can establish about model or human change.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P015",
+      "block_id": "P015",
+      "code_ids": [
+        "source_interpretation",
+        "distinction",
+        "qualification"
+      ],
+      "quote": "A prediction objective, the structures learned in pursuing it, and the educational significance of the resulting explanation are distinct objects of inquiry.",
+      "rationale": "The interpretation of Geva and colleagues separates technical mechanism from philosophical knowledge and educational significance.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P016",
+      "block_id": "P016",
+      "code_ids": [
+        "source_interpretation",
+        "qualification",
+        "method_reflection"
+      ],
+      "quote": "It does not identify a collection of consciously held beliefs or establish the provenance of a particular theological claim.",
+      "rationale": "Specific details of the model study bound its interpretation and show why technical interpretability alone does not establish theological warrant or learner reception.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P017",
+      "block_id": "P017",
+      "code_ids": [
+        "source_interpretation",
+        "distinction",
+        "reformulation",
+        "qualification"
+      ],
+      "quote": "It also changes how I should express my earlier interest in AI “thinking” through high-dimensional vectors.",
+      "rationale": "The reading of form and meaning prompts a revised formulation while distinguishing mechanisms, warrant and understanding and limiting generalisation.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P018",
+      "block_id": "P018",
+      "code_ids": [
+        "reformulation",
+        "qualification",
+        "distinction"
+      ],
+      "quote": "That correction limited what I could claim: explaining the causal production of a sentence cannot establish its truth, justify every use of it or demonstrate what a student has learned.",
+      "rationale": "The author reports a correction to the hoped-for normative reach of technical explanation without dismissing technical inquiry's value.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P019",
+      "block_id": "P019",
+      "code_ids": [
+        "distinction",
+        "application",
+        "method_reflection"
+      ],
+      "quote": "In an authorship judgment, saying that AI generated an idea attributes an intellectual contribution within a larger process.",
+      "rationale": "The paragraph contrasts technical generation with contribution attribution, using possible generated questions to specify why interaction evidence is needed.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P021",
+      "block_id": "P021",
+      "code_ids": [
+        "qualification",
+        "method_reflection"
+      ],
+      "quote": "Its immediate scope matters: it concerns admissions materials, rather than providing a complete policy for every activity undertaken during a degree.",
+      "rationale": "The chosen institutional example is bounded explicitly rather than treated as representative of every educational setting.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P022",
+      "block_id": "P022",
+      "code_ids": [
+        "source_interpretation",
+        "question",
+        "distinction"
+      ],
+      "quote": "The transition between the permitted and prohibited activities was precisely what I could not locate with confidence.",
+      "rationale": "The author interprets permission, prohibition and disclosure in guidance and identifies the unsettled transition between them.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P023",
+      "block_id": "P023",
+      "code_ids": [
+        "objection",
+        "source_interpretation",
+        "application"
+      ],
+      "quote": "the distinction could not be established simply by locating an initial research phase before the thinking began.",
+      "rationale": "A reported iterative workflow challenges a linear interpretation of research, thinking and writing in the guidance.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P024",
+      "block_id": "P024",
+      "code_ids": [
+        "source_interpretation",
+        "objection",
+        "qualification"
+      ],
+      "quote": "It gives reason to question an overly linear reading of research, thought and expression, while leaving open what assistance is appropriate within each process.",
+      "rationale": "Flower and Hayes are used to question a sequential boundary without inferring that their writing model settles permitted AI assistance.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P025",
+      "block_id": "P025",
+      "code_ids": [
+        "source_interpretation",
+        "application",
+        "qualification"
+      ],
+      "quote": "They still require evaluation as judgments; their persistence alone does not establish their quality.",
+      "rationale": "A source's account of changing writing goals is applied to the author's persistence, while its intellectual value remains subject to evaluation.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P026",
+      "block_id": "P026",
+      "code_ids": [
+        "acknowledgment",
+        "qualification"
+      ],
+      "quote": "A rule aimed at preventing that substitution has an intelligible purpose.",
+      "rationale": "The author recognises the rationale for protecting assessment evidence while withholding endorsement of the rule's handling of all cases.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P027",
+      "block_id": "P027",
+      "code_ids": [
+        "distinction",
+        "application"
+      ],
+      "quote": "These descriptions concern different relations between a person and a text.",
+      "rationale": "Contrasting possible histories separate originating, understanding, revising and expressing an argument.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P028",
+      "block_id": "P028",
+      "code_ids": [
+        "source_interpretation",
+        "distinction",
+        "qualification"
+      ],
+      "quote": "They do not determine rightful academic credit or demonstrate learning.",
+      "rationale": "The Draxler findings about perceived ownership and attribution are distinguished from warranted credit and learning.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P029",
+      "block_id": "P029",
+      "code_ids": [
+        "source_interpretation",
+        "qualification",
+        "method_reflection"
+      ],
+      "quote": "The result neither vindicates unequal treatment nor proves that source should never matter.",
+      "rationale": "The controlled source-label contrast is interpreted within the postcard experiment's limits rather than transferred directly to assessed proposals.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P030",
+      "block_id": "P030",
+      "code_ids": [
+        "question",
+        "qualification",
+        "method_reflection"
+      ],
+      "quote": "this comparison does not isolate an interface effect.",
+      "rationale": "The passage identifies confounding differences between studies and poses a specific question about how disclosure interfaces shape evidence.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P031",
+      "block_id": "P031",
+      "code_ids": [
+        "distinction",
+        "application"
+      ],
+      "quote": "These can overlap, but an answer about one does not automatically settle the others.",
+      "rationale": "The paragraph distinguishes idea generation, drafting and misrepresentation and tests them against rewriting and acknowledgment examples.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P032",
+      "block_id": "P032",
+      "code_ids": [
+        "distinction",
+        "acknowledgment",
+        "objection",
+        "question"
+      ],
+      "quote": "I could accept that distinction without accepting that it answered my question.",
+      "rationale": "The account reports acceptance of the origin/understanding distinction while renewing the unresolved comparison about equivalent assistance.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P033",
+      "block_id": "P033",
+      "code_ids": [
+        "source_interpretation",
+        "objection",
+        "distinction"
+      ],
+      "quote": "The quality concern therefore could not, by itself, resolve the ownership and learning questions that had brought me to the policy.",
+      "rationale": "The author challenges the inference from expected AI-output quality to intellectual contribution and learning.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P034",
+      "block_id": "P034",
+      "code_ids": [
+        "distinction",
+        "qualification",
+        "question"
+      ],
+      "quote": "Nothing in this discussion establishes legal invalidity.",
+      "rationale": "The legal claim is explicitly withheld while the epistemological question remains under investigation.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P036",
+      "block_id": "P036",
+      "code_ids": [
+        "source_interpretation",
+        "qualification"
+      ],
+      "quote": "Encouraging human feedback does not amount to authorising a friend to devise an entire proposal on the applicant's behalf.",
+      "rationale": "The reported reading of proposal guidance supports the comparison while limiting what permission for human feedback entails.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P037",
+      "block_id": "P037",
+      "code_ids": [
+        "objection",
+        "acknowledgment",
+        "distinction"
+      ],
+      "quote": "It makes the distinction easier by changing the case under discussion.",
+      "rationale": "The author acknowledges a correct caution but objects that replacing comparable feedback with total substitution changes the comparison.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P038",
+      "block_id": "P038",
+      "code_ids": [
+        "objection",
+        "acknowledgment",
+        "reformulation"
+      ],
+      "quote": "Yet the qualification about human feedback and AI-generated arguments resurfaced, and I again objected that AI could supply the same kind of feedback.",
+      "rationale": "The retrospective account preserves acknowledgment, recurrence and renewed objection before a more substantive formulation; the article alone does not establish exact dialogue timing.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P039",
+      "block_id": "P039",
+      "code_ids": [],
+      "quote": "The assistant then supplied a hypothetical example from Science and Religion:",
+      "rationale": "This is a narrative lead-in. The substantive hypothetical question is coded in P040 rather than counting this announcement as a second application.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P040",
+      "block_id": "P040",
+      "code_ids": [
+        "question",
+        "distinction",
+        "application"
+      ],
+      "quote": "Does your argument distinguish methodological naturalism from metaphysical naturalism?",
+      "rationale": "The quoted question makes a conceptual distinction assessable in a hypothetical theological example; it is not an observed learner response.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P041",
+      "block_id": "P041",
+      "code_ids": [
+        "application",
+        "qualification"
+      ],
+      "quote": "No actual friend or professor had said this to me in the encounter being described; it was an illustration developed in the AI exchange.",
+      "rationale": "The paragraph examines what the hypothetical question might enable while explicitly separating it from an observed encounter.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P042",
+      "block_id": "P042",
+      "code_ids": [
+        "objection",
+        "reformulation",
+        "distinction"
+      ],
+      "quote": "I now had reason to ask whether the activities named on either side of that boundary could be separated in the way the wording seemed to require.",
+      "rationale": "The author reports a shift from locating the policy boundary to questioning its separation of feedback and idea generation.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P043",
+      "block_id": "P043",
+      "code_ids": [
+        "source_interpretation",
+        "application",
+        "qualification"
+      ],
+      "quote": "It therefore directs attention to uptake rather than the delivery of a comment alone.",
+      "rationale": "Carless and Boud's feedback framework is applied to the naturalism example, with its implications for permission explicitly limited.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P044",
+      "block_id": "P044",
+      "code_ids": [
+        "application",
+        "distinction"
+      ],
+      "quote": "An unchanged relay does not add that work.",
+      "rationale": "The hypothetical intermediary case separates relaying an AI suggestion from evaluating or contextualising it.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P045",
+      "block_id": "P045",
+      "code_ids": [
+        "qualification",
+        "distinction",
+        "question"
+      ],
+      "quote": "It is not a procedure for concealing assistance.",
+      "rationale": "The thought experiment's purpose is bounded, and different objects of institutional regulation are distinguished and questioned.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P046",
+      "block_id": "P046",
+      "code_ids": [
+        "source_interpretation",
+        "distinction",
+        "qualification"
+      ],
+      "quote": "contributing causally to a text, deserving credit for it and acquiring a capacity through producing it are different relations.",
+      "rationale": "A collective-creation framework broadens attribution while separating causal contribution, credit and learning and retaining its status as a normative proposal.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P047",
+      "block_id": "P047",
+      "code_ids": [
+        "source_interpretation",
+        "qualification",
+        "application"
+      ],
+      "quote": "This prevents me from equating agency with the number of corrections I make.",
+      "rationale": "The source's counterfactual account of control qualifies a correction-count proxy, illustrated by sound acceptance and mistaken alteration.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P048",
+      "block_id": "P048",
+      "code_ids": [
+        "qualification",
+        "objection"
+      ],
+      "quote": "The justification needs to identify the relevant difference and connect it to the purpose of the assessment.",
+      "rationale": "Possible differences between human and AI assistance are allowed, but their relevance must be argued rather than inferred from source identity alone.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P049",
+      "block_id": "P049",
+      "code_ids": [
+        "source_interpretation",
+        "distinction",
+        "qualification"
+      ],
+      "quote": "It also distinguishes relying on someone for a justified claim from allowing someone to perform the specific intellectual task an assessment asks me to demonstrate.",
+      "rationale": "Hardwig is used to distinguish responsible reliance from replacement of an assessed task without automatically authorising AI as an expert.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P050",
+      "block_id": "P050",
+      "code_ids": [
+        "source_interpretation",
+        "qualification",
+        "application"
+      ],
+      "quote": "A student in Science and Religion might reasonably rely on specialist physics while being expected to scrutinise the theological inference drawn from it.",
+      "rationale": "The source qualifies an overly strong independence criterion through a hypothetical division of specialist reliance and theological judgement.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P051",
+      "block_id": "P051",
+      "code_ids": [
+        "qualification",
+        "objection",
+        "method_reflection"
+      ],
+      "quote": "Holding the assistance constant in a thought experiment does not establish that all actual human and AI interactions are equivalent.",
+      "rationale": "The thought experiment's evidential scope is restricted while the objection to judging contribution from AI origin alone is maintained.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P052",
+      "block_id": "P052",
+      "code_ids": [
+        "objection",
+        "qualification",
+        "distinction"
+      ],
+      "quote": "An administrative reason for requiring a particular process should also be distinguished from a claim that learning through another process is impossible.",
+      "rationale": "A possible institutional objection is considered without acceptance as decisive, and procedural justification is separated from claims about learning possibility.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P053",
+      "block_id": "P053",
+      "code_ids": [
+        "qualification",
+        "source_interpretation",
+        "question"
+      ],
+      "quote": "A consistent reading is possible: support is allowed, substitution is prohibited.",
+      "rationale": "The author rejects an indiscriminate reading of the policy and locates the unresolved issue within its permitted support category.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P054",
+      "block_id": "P054",
+      "code_ids": [
+        "source_interpretation",
+        "application",
+        "qualification"
+      ],
+      "quote": "Here the restriction identifies an assessed event and applies across human and AI assistance.",
+      "rationale": "Interview rules provide a contrasting application that clarifies conditions of performance without resolving application-development boundaries.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P056",
+      "block_id": "P056",
+      "code_ids": [
+        "question",
+        "method_reflection"
+      ],
+      "quote": "Can a text that I helped produce become material from which I subsequently learn?",
+      "rationale": "The author's reported blogging sequence becomes an object of inquiry into later learning rather than a completed learning observation.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P057",
+      "block_id": "P057",
+      "code_ids": [
+        "source_interpretation",
+        "distinction",
+        "qualification"
+      ],
+      "quote": "A later demonstration of understanding cannot by itself establish independent production of an earlier text; neither does the production history exhaust what can happen during later study.",
+      "rationale": "The earlier publication's temporal positions are interpreted to separate what evidence at different times can establish.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P058",
+      "block_id": "P058",
+      "code_ids": [
+        "objection",
+        "question",
+        "distinction"
+      ],
+      "quote": "Those points addressed real issues, but they did not reach the centre of my question.",
+      "rationale": "The author redirects a response about publication status and permission toward later intellectual development.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P059",
+      "block_id": "P059",
+      "code_ids": [
+        "objection",
+        "qualification",
+        "method_reflection"
+      ],
+      "quote": "no refusal of such a project had been documented.",
+      "rationale": "The paragraph questions whether rules might shield assumptions from research while explicitly retaining the concern as conditional.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P060",
+      "block_id": "P060",
+      "code_ids": [
+        "question",
+        "distinction",
+        "application"
+      ],
+      "quote": "what evidence would distinguish understanding from familiarity with its wording.",
+      "rationale": "Examples of studying others' explanations frame a question about what the learner does, distinct from source authority and provenance.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P061",
+      "block_id": "P061",
+      "code_ids": [
+        "qualification",
+        "method_reflection",
+        "application"
+      ],
+      "quote": "These are candidate indicators, rather than an infallible test or a description of something I have already established empirically about my own practice.",
+      "rationale": "Possible demonstrations of understanding are proposed while their validation and observed occurrence are expressly withheld.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P062",
+      "block_id": "P062",
+      "code_ids": [
+        "source_interpretation",
+        "distinction",
+        "qualification"
+      ],
+      "quote": "The framework does not establish that a long chatbot conversation is educationally constructive, or that its findings transfer unchanged to theological inquiry.",
+      "rationale": "ICAP categories are interpreted as resources for examining activity, with limits on dialogue-based and cross-disciplinary inference.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P063",
+      "block_id": "P063",
+      "code_ids": [
+        "source_interpretation",
+        "reformulation",
+        "qualification",
+        "method_reflection"
+      ],
+      "quote": "Reading ICAP's definitions more closely changed what I could infer from the dialogue format itself.",
+      "rationale": "A reported change in interpretation follows closer reading of constructive interaction and of the limits of observable behaviour as cognitive evidence.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P064",
+      "block_id": "P064",
+      "code_ids": [
+        "objection",
+        "distinction",
+        "qualification"
+      ],
+      "quote": "Its origin, my subsequent understanding and my contribution to a later argument can all matter without becoming interchangeable.",
+      "rationale": "The author challenges both unexamined claims of digestion and automatic exclusion of learning from AI-assisted material.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P065",
+      "block_id": "P065",
+      "code_ids": [
+        "method_reflection",
+        "question",
+        "qualification"
+      ],
+      "quote": "neither necessarily records every hesitation, abandoned reading or reason for a decision.",
+      "rationale": "The limits of archives motivate a temporal comparison of demonstrated capacities without treating records as exhaustive cognition.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P066",
+      "block_id": "P066",
+      "code_ids": [
+        "source_interpretation",
+        "method_reflection",
+        "distinction"
+      ],
+      "quote": "A saved AI conversation is not such a protocol:",
+      "rationale": "The reading of think-aloud methods distinguishes contemporaneous protocols from saved chat and retrospective narrative, while retaining the archive's constraining role.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P068",
+      "block_id": "P068",
+      "code_ids": [
+        "source_interpretation",
+        "distinction",
+        "qualification"
+      ],
+      "quote": "a dialogue becoming clearer and a text becoming better do not establish that I have acquired a capacity I can later use.",
+      "rationale": "Performance/learning scholarship supplies an evidential distinction that qualifies the author's interpretation of improved dialogue and prose.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P069",
+      "block_id": "P069",
+      "code_ids": [
+        "source_interpretation",
+        "application",
+        "qualification"
+      ],
+      "quote": "Understanding could develop during the return and the explanation, rather than having been fully present at publication.",
+      "rationale": "Retrieval research is applied to the blogging sequence without treating later competence as proof of earlier understanding or origination.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P070",
+      "block_id": "P070",
+      "code_ids": [
+        "source_interpretation",
+        "qualification",
+        "distinction"
+      ],
+      "quote": "“AI was used” would be an insufficient description of the educational intervention.",
+      "rationale": "Different assistant conditions and outcomes in the mathematics experiment support distinguishing educational arrangements within the AI label.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P071",
+      "block_id": "P071",
+      "code_ids": [
+        "source_interpretation",
+        "qualification",
+        "method_reflection"
+      ],
+      "quote": "A higher assisted score therefore cannot simply be read as a proportional increase in learning.",
+      "rationale": "The study's sequence and unequal opportunities for answer checking limit interpretation of practice scores and statistical nonsignificance.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P072",
+      "block_id": "P072",
+      "code_ids": [
+        "source_interpretation",
+        "qualification",
+        "method_reflection"
+      ],
+      "quote": "its results do not isolate the contribution of a language model from that surrounding educational design",
+      "rationale": "The physics study is read as evidence about a structured intervention, with limits concerning attribution, retention and theological transfer.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P073",
+      "block_id": "P073",
+      "code_ids": [
+        "source_interpretation",
+        "method_reflection"
+      ],
+      "quote": "Its result supports examining the whole educational arrangement, including where the software constrains the model",
+      "rationale": "Implementation details locate human disciplinary and design contributions within the successful tutor intervention.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P074",
+      "block_id": "P074",
+      "code_ids": [
+        "question",
+        "distinction",
+        "method_reflection"
+      ],
+      "quote": "Does the assistance preserve opportunities to practise the capacity being assessed?",
+      "rationale": "Contrasting studies motivate distinct questions about supported practice, independent competence and competent collaboration.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P075",
+      "block_id": "P075",
+      "code_ids": [
+        "source_interpretation",
+        "qualification",
+        "distinction"
+      ],
+      "quote": "These differences do not identify the cause of the contrasting results.",
+      "rationale": "The studies' learning stages and objectives are separated without a causal claim that these differences explain their outcomes.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P076",
+      "block_id": "P076",
+      "code_ids": [
+        "source_interpretation",
+        "objection",
+        "application",
+        "method_reflection"
+      ],
+      "quote": "This is my proposed counterexample, not a result from their experiment.",
+      "rationale": "A hypothetical critical use of a complete answer challenges transfer of an engagement coding rule to the author's workflow.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P077",
+      "block_id": "P077",
+      "code_ids": [
+        "method_reflection",
+        "qualification",
+        "distinction"
+      ],
+      "quote": "Technical design is therefore part of the pedagogical argument.",
+      "rationale": "The paragraph distinguishes model, instructions, sources and interface as pedagogically relevant design components while bounding transfer to theology.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P079",
+      "block_id": "P079",
+      "code_ids": [
+        "reformulation",
+        "question",
+        "distinction"
+      ],
+      "quote": "which conclusions about the applicant does this particular piece of work justify?",
+      "rationale": "The earlier product/understanding distinction is redirected toward the evidential warrants of assessment.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P080",
+      "block_id": "P080",
+      "code_ids": [
+        "source_interpretation",
+        "method_reflection"
+      ],
+      "quote": "what capacity an application is intended to demonstrate and how permitted or prohibited assistance changes the evidence for that capacity.",
+      "rationale": "Messick's validity account is interpreted as a method for examining assessment purposes and the effect of assistance on evidence.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P081",
+      "block_id": "P081",
+      "code_ids": [
+        "source_interpretation",
+        "application",
+        "qualification"
+      ],
+      "quote": "Restriction and redesign should both be examined for what they reveal, what they obscure and what they inadvertently reward.",
+      "rationale": "Construct representation is applied to AI support, language demands and oral assessment while avoiding a universal conclusion about any one design.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P082",
+      "block_id": "P082",
+      "code_ids": [
+        "source_interpretation",
+        "application",
+        "method_reflection"
+      ],
+      "quote": "Inferring the student's understanding, their capacity to produce a similar argument independently, or their readiness for research each adds a further claim.",
+      "rationale": "Kane's inferential framework is applied to a theological paragraph to expose distinct assessment warrants.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P083",
+      "block_id": "P083",
+      "code_ids": [
+        "source_interpretation",
+        "distinction",
+        "qualification"
+      ],
+      "quote": "Kane's fuller argument adds a distinction between a defensible interpretation and a justified decision.",
+      "rationale": "The paragraph separates evidential interpretation from the justification of an institutional consequence.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P084",
+      "block_id": "P084",
+      "code_ids": [
+        "application",
+        "distinction"
+      ],
+      "quote": "The educational purpose is doing work in these judgments; the source label alone cannot carry the argument.",
+      "rationale": "Two hypothetical tasks distinguish independent formulation from critical engagement with a supplied question.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P085",
+      "block_id": "P085",
+      "code_ids": [
+        "source_interpretation",
+        "distinction",
+        "qualification"
+      ],
+      "quote": "Its subject is the detection of generated text, which is already different from determining who developed an idea or whether someone understands it.",
+      "rationale": "Detection research is bounded and distinguished from intellectual attribution and learning inference.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P086",
+      "block_id": "P086",
+      "code_ids": [
+        "source_interpretation",
+        "qualification",
+        "distinction"
+      ],
+      "quote": "A statistical classification, an assessment interpretation and a policy decision answer different questions",
+      "rationale": "The conditional detection theorem is distinguished from predictions about future systems and from normative assessment conclusions.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P087",
+      "block_id": "P087",
+      "code_ids": [
+        "source_interpretation",
+        "qualification",
+        "method_reflection"
+      ],
+      "quote": "This does not establish a failure rate for every present-day detector or every student population.",
+      "rationale": "Evidence of differential detection error is interpreted within its sampled scope and linked to the burden of assessment evidence.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P088",
+      "block_id": "P088",
+      "code_ids": [
+        "source_interpretation",
+        "qualification",
+        "method_reflection"
+      ],
+      "quote": "without being a matched experiment isolating native-language status from every difference between the datasets.",
+      "rationale": "Details of the detector comparison limit causal attribution and the transfer of its error rates to other contexts.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P089",
+      "block_id": "P089",
+      "code_ids": [
+        "objection",
+        "qualification",
+        "method_reflection"
+      ],
+      "quote": "a classifier of textual origin cannot, on its own, settle a claim about intellectual contribution.",
+      "rationale": "The author identifies distinct evidential limits of classifiers, interviews and process records for tracing contribution.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P090",
+      "block_id": "P090",
+      "code_ids": [
+        "application",
+        "qualification",
+        "method_reflection"
+      ],
+      "quote": "Better records could reduce uncertainty about the process without automatically resolving uncertainty about understanding.",
+      "rationale": "An explicitly hypothetical complete archive tests the inference from visible edits or acceptance to informed judgement.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P091",
+      "block_id": "P091",
+      "code_ids": [
+        "question",
+        "qualification",
+        "method_reflection"
+      ],
+      "quote": "These are plausible risks raised by the wording, not findings from a study of applicants governed by this particular policy",
+      "rationale": "The author frames potential assessment effects while distinguishing them from observed consequences or attributed motives.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P092",
+      "block_id": "P092",
+      "code_ids": [
+        "objection",
+        "qualification",
+        "question"
+      ],
+      "quote": "whether the boundary is sufficiently clear, educationally defensible and supported by evidence to bear the decisions placed upon it.",
+      "rationale": "The author limits the criticism to an evidential and conceptual boundary problem without rejecting every restriction.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P094",
+      "block_id": "P094",
+      "code_ids": [
+        "source_interpretation",
+        "qualification"
+      ],
+      "quote": "rather than proof that the admissions policy I examined has produced those same effects.",
+      "rationale": "A study of policy experiences gives bounded empirical context without establishing effects of the article's institutional example.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P095",
+      "block_id": "P095",
+      "code_ids": [
+        "source_interpretation",
+        "qualification",
+        "distinction",
+        "method_reflection"
+      ],
+      "quote": "Unclear wording, poor communication, inconsistent application and a contested educational purpose are different possible problems.",
+      "rationale": "Study-design details restrict causal/motive claims and separate potential sources of policy difficulty.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P096",
+      "block_id": "P096",
+      "code_ids": [
+        "source_interpretation",
+        "distinction"
+      ],
+      "quote": "A boundary can be unclear conceptually and also distribute practical uncertainty unequally.",
+      "rationale": "The Tsao reading adds the distribution of practical burdens to the earlier conceptual concern.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P097",
+      "block_id": "P097",
+      "code_ids": [
+        "distinction",
+        "qualification",
+        "application"
+      ],
+      "quote": "I therefore need to distinguish uncertainty that research cannot yet remove from ambiguity that a policy leaves its readers to negotiate.",
+      "rationale": "The paragraph separates research uncertainty from policy ambiguity and tests whether more wording necessarily resolves the latter.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P098",
+      "block_id": "P098",
+      "code_ids": [
+        "source_interpretation",
+        "qualification",
+        "question"
+      ],
+      "quote": "A scale does not, however, validate every boundary it contains or tell an assessor what a student has learned.",
+      "rationale": "The AI Assessment Scale is interpreted as a design resource while its boundaries and use for iterative cases remain open to justification.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P099",
+      "block_id": "P099",
+      "code_ids": [
+        "source_interpretation",
+        "distinction",
+        "qualification"
+      ],
+      "quote": "This is a different allocation of assessed work from the admissions example, rather than proof that either allocation is universally correct.",
+      "rationale": "Specific scale levels are compared with the guidance while preserving distinctions between ideas, generated wording and responsibility.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P101",
+      "block_id": "P101",
+      "code_ids": [
+        "question",
+        "application",
+        "method_reflection",
+        "qualification"
+      ],
+      "quote": "This remains a possible focus, rather than a research design already chosen or validated.",
+      "rationale": "The naturalism distinction is proposed as a bounded theological inquiry rather than an already completed or fixed design.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P102",
+      "block_id": "P102",
+      "code_ids": [
+        "objection",
+        "distinction",
+        "method_reflection"
+      ],
+      "quote": "Novelty and validity were separate questions.",
+      "rationale": "The author challenges an adaptation objection by distinguishing originality from the untested validity of disciplinary transfer.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P103",
+      "block_id": "P103",
+      "code_ids": [
+        "method_reflection",
+        "qualification",
+        "application"
+      ],
+      "quote": "They could not be obtained simply by relabelling a general measure of textual similarity as a measure of theological understanding.",
+      "rationale": "Candidate theological assessment criteria are distinguished from a generic similarity measure and require disciplinary justification.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P104",
+      "block_id": "P104",
+      "code_ids": [
+        "distinction",
+        "qualification"
+      ],
+      "quote": "Recognising that dependence does not make all sources equivalent.",
+      "rationale": "Theological receiving and responsible judgement are connected while source equivalence is rejected and authority remains a task for justification.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P105",
+      "block_id": "P105",
+      "code_ids": [
+        "source_interpretation",
+        "qualification",
+        "question"
+      ],
+      "quote": "what would warrant a judgment that such a partnership has developed theological understanding.",
+      "rationale": "Wang's partnership proposal motivates a narrower question about demonstrated theological understanding without being treated as proof of it.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P106",
+      "block_id": "P106",
+      "code_ids": [
+        "source_interpretation",
+        "qualification",
+        "method_reflection"
+      ],
+      "quote": "while stopping short of a controlled demonstration of improved theological understanding.",
+      "rationale": "Details of Wang's survey and practice accounts identify what they contribute and what educational claims they cannot establish.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P107",
+      "block_id": "P107",
+      "code_ids": [
+        "question",
+        "distinction",
+        "application",
+        "method_reflection"
+      ],
+      "quote": "I would need to compare it with relevant texts and distinguish quotation, reconstruction and imaginative extension.",
+      "rationale": "A simulated theological interlocutor illustrates source-status distinctions and the methods needed to assess its response.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P108",
+      "block_id": "P108",
+      "code_ids": [
+        "application",
+        "distinction",
+        "qualification"
+      ],
+      "quote": "These are proposed contrasts for examining understanding, not observations from a completed study.",
+      "rationale": "Hypothetical good and bad uses of the naturalism distinction make a theological inference assessable without claiming observed learning transitions.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P109",
+      "block_id": "P109",
+      "code_ids": [
+        "distinction",
+        "qualification",
+        "method_reflection"
+      ],
+      "quote": "it does not presume that agreement with a theological conclusion demonstrates understanding",
+      "rationale": "The passage differentiates educational aims and bounds the present target as interpretive and argumentative judgement rather than faith inference.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P110",
+      "block_id": "P110",
+      "code_ids": [
+        "distinction",
+        "method_reflection",
+        "qualification"
+      ],
+      "quote": "a model's internal behaviour would remain different evidence from a student's learning.",
+      "rationale": "Technical, HCI and VSD contributions are distinguished and connected without treating any one as sufficient for the whole educational claim.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P111",
+      "block_id": "P111",
+      "code_ids": [
+        "source_interpretation",
+        "application",
+        "method_reflection"
+      ],
+      "quote": "These investigations should constrain one another.",
+      "rationale": "VSD's conceptual, empirical and technical inquiries are applied to assessment design, including tensions in demanding complete logs.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P112",
+      "block_id": "P112",
+      "code_ids": [
+        "source_interpretation",
+        "reformulation",
+        "qualification"
+      ],
+      "quote": "The supplied VSD text made me reconsider how confidently I could import the framework.",
+      "rationale": "The addendum's criticism of value assumptions qualifies a reported plan to transfer VSD into theology.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P113",
+      "block_id": "P113",
+      "code_ids": [
+        "source_interpretation",
+        "application",
+        "qualification"
+      ],
+      "quote": "That is a design hypothesis, not an established effect in theological assessment.",
+      "rationale": "A browser-consent case is used analogically to question exhaustive disclosure while explicitly withholding an empirical claim about theology.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P114",
+      "block_id": "P114",
+      "code_ids": [
+        "method_reflection",
+        "application",
+        "qualification"
+      ],
+      "quote": "This is a possible extension emerging from the review, rather than a validated method for inferring authorship from a transcript.",
+      "rationale": "The author proposes computational comparison of interpretive assumptions while retaining its unvalidated and contestable status.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P115",
+      "block_id": "P115",
+      "code_ids": [
+        "source_interpretation",
+        "method_reflection",
+        "qualification"
+      ],
+      "quote": "It could not establish that the assumption is educationally justified merely by executing it consistently.",
+      "rationale": "Kane's account bounds computational inference and supports a proposed, limited MSt demonstration rather than automated validation.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P116",
+      "block_id": "P116",
+      "code_ids": [
+        "question",
+        "reformulation",
+        "method_reflection"
+      ],
+      "quote": "The next inquiry may need to examine those assumptions themselves:",
+      "rationale": "The earlier framework is redirected toward the assumptions connecting interaction evidence to educational and institutional judgements.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P118",
+      "block_id": "P118",
+      "code_ids": [
+        "method_reflection",
+        "objection",
+        "qualification"
+      ],
+      "quote": "Counting the words each participant produced would miss part of that causal history.",
+      "rationale": "The author reconstructs different participant contributions and objects to word-count attribution while withholding self-validation of the process.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P119",
+      "block_id": "P119",
+      "code_ids": [
+        "acknowledgment",
+        "objection",
+        "application"
+      ],
+      "quote": "Some progress consisted in identifying why an apparently careful reply was insufficient.",
+      "rationale": "The author accepts specific distinctions but questions their relevance, with the hypothetical naturalism example retained as a contribution to the argument.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P120",
+      "block_id": "P120",
+      "code_ids": [
+        "qualification",
+        "method_reflection"
+      ],
+      "quote": "the model's eventual agreement is not independent confirmation.",
+      "rationale": "The account restricts what persistence, changed replies and the transcript can establish about correctness, mechanism or motive.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P121",
+      "block_id": "P121",
+      "code_ids": [
+        "source_interpretation",
+        "qualification",
+        "question"
+      ],
+      "quote": "Yet disagreement would not automatically be evidence of better tutoring either.",
+      "rationale": "Sycophancy research motivates investigation of responsiveness to reasons without diagnosing the present exchange or treating dissent as sufficient evidence.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P122",
+      "block_id": "P122",
+      "code_ids": [
+        "source_interpretation",
+        "qualification",
+        "question",
+        "application"
+      ],
+      "quote": "In theology, where legitimate disagreement may concern premises as well as conclusions, responsiveness cannot mean enforcing one answer indiscriminately.",
+      "rationale": "The study's differentiated findings are applied to a theological tutoring question without assuming that alignment inevitably causes agreement.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P123",
+      "block_id": "P123",
+      "code_ids": [
+        "method_reflection",
+        "qualification"
+      ],
+      "quote": "It also leaves room for a polished account to make the development look more coherent than it felt while it was happening.",
+      "rationale": "The author examines retrospective narrative and AI participation as evidential and authorship limitations.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P124",
+      "block_id": "P124",
+      "code_ids": [
+        "qualification",
+        "question"
+      ],
+      "quote": "Agreement had given the concern a clearer formulation, but it had not produced a rule that classified every case.",
+      "rationale": "The retrospective account retains the comparison and criteria as unsettled despite the model's agreement.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P125",
+      "block_id": "P125",
+      "code_ids": [
+        "qualification",
+        "method_reflection"
+      ],
+      "quote": "felt ownership, fluent explanation and a preserved dialogue each provide incomplete evidence.",
+      "rationale": "The concluding synthesis limits attractive claims about the author's practice and calls for evidence matched to a specific educational claim.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P126",
+      "block_id": "P126",
+      "code_ids": [
+        "distinction",
+        "reformulation",
+        "qualification"
+      ],
+      "quote": "They can become warranted at different times.",
+      "rationale": "The author revises the temporal account by separating later learning, independent capacity and origination, each with its own evidential history.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P127",
+      "block_id": "P127",
+      "code_ids": [
+        "reformulation",
+        "question",
+        "distinction"
+      ],
+      "quote": "What changed was the question I wanted to pursue.",
+      "rationale": "The conclusion reports a shift from technical legitimacy to the adequacy of educational categories, separating origins from subsequent development.",
+      "review_status": "proposed_by_assistant"
+    },
+    {
+      "id": "AM-P128",
+      "block_id": "P128",
+      "code_ids": [
+        "question",
+        "qualification"
+      ],
+      "quote": "I want to leave the comparison open at precisely that point.",
+      "rationale": "The final comparison is reopened through conditional questions rather than resolved by the author's proposed account.",
+      "review_status": "proposed_by_assistant"
+    }
+  ]
+}

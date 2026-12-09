@@ -32,8 +32,8 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Verify lexical comparison selection
-        run: node --test tests/visualization.test.mjs
+      - name: Verify interactive analysis behaviour
+        run: node --test tests/*.test.mjs
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
       - name: Upload static site

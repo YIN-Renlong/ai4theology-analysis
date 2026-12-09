@@ -18,9 +18,11 @@ import re
 import tempfile
 import unicodedata
 from contextual_analysis import contextual_analysis
+from inquiry_sources import load_sources
+from move_analysis import analyze_moves
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = "0.2.0"
+VERSION = "0.3.0"
 BASIS = {"retrospective_account", "later_literature", "hypothetical_example", "published_argument"}
 CONCLUSIONS = {"retained", "revised", "unresolved", "not_established"}
 JUSTIFICATIONS = {"elaborated", "qualified", "repaired", "not_established"}
@@ -380,6 +382,19 @@ def render_report(result):
         for concept in contextual['codebook']:
             count = sum(cell['count'] for cell in contextual['cells'] if cell['concept_id'] == concept['id'])
             lines.append('| ' + concept['label'] + ' | ' + str(count) + ' |')
+    if result.get('moves'):
+        moves = result['moves']
+        coverage = moves['article']['coverage']
+        lines += ["", "## Whole-article argumentative moves", "",
+                  f"{coverage['reviewed_passages']} of {coverage['body_passages']} body passages reviewed in this assistant-proposed coding; {coverage['coded_passages']} carry at least one code. Multiple codes can apply to a passage.", "",
+                  "| Code | Passages | Denominator |", "| --- | ---: | ---: |"]
+        labels = {item['id']: item['label'] for item in moves['codebook']}
+        lines.extend(f"| {labels[row['code_id']]} | {row['count']} | {row['denominator']} |" for row in moves['article']['code_counts'])
+        dialogue = moves['dialogue']
+        lines += ["", "## Selected original-exchange moves", "",
+                  f"{dialogue['coverage']['excerpts']} selected excerpts; {dialogue['coverage']['recorded_moves']} recorded moves and {dialogue['coverage']['hypothetical_moves']} hypothetical-content records. The selection is incomplete.", "",
+                  "Patterns describe consecutive entries in the selected recorded-move list, not necessarily adjacent actions in the full conversation. Omitted text and hypothetical content remain marked. No learning score or transition probability is inferred.", "",
+                  "Method: adapted from StuGPTViz (Chen et al., DOI: 10.1109/TVCG.2024.3456363), especially sections 4.2 and 5.3. Article-function coding and coding both dialogue participants are this project's adaptations. Response information-gain and task-grade metrics are not implemented."]
     lines += ["", "## Input SHA-256", ""]
     lines.extend("- `" + name + "`: `" + digest + "`" for name, digest in result["input_sha256"].items())
     return "\n".join(lines) + "\n"
@@ -388,11 +403,16 @@ def render_report(result):
 def export(root=ROOT, output=None):
     root = Path(root)
     output = Path(output) if output is not None else root / "site/data"
-    paths = {"analysis": root / "site/data/analysis.json", "codebook": root / "data/collaboration-codebook.json", "episodes": root / "data/collaboration-episodes.json", "contextual": root / "data/contextual-codebook.json"}
+    paths = {"analysis": root / "site/data/analysis.json", "codebook": root / "data/collaboration-codebook.json", "episodes": root / "data/collaboration-episodes.json", "contextual": root / "data/contextual-codebook.json",
+             "move_codebook": root / "data/move-codebook.json", "article_moves": root / "data/article-moves.json",
+             "dialogue_moves": root / "data/dialogue-moves.json", "inquiry": root / "data/inquiry-sources.json"}
     raw = {name: path.read_bytes() for name, path in paths.items()}
     data = {name: json.loads(payload) for name, payload in raw.items()}
     result = analyze(data["analysis"], data["codebook"], data["episodes"], {name: sha256(payload) for name, payload in raw.items()})
     result['contextual'] = contextual_analysis(data['analysis']['article']['blocks'], data['contextual'])
+    inquiry = load_sources(root, {block['id']: block for block in data['analysis']['article']['blocks']})
+    result['moves'] = analyze_moves(data['analysis'], data['move_codebook'], data['article_moves'], data['dialogue_moves'], inquiry)
+    result['method']['scope'] = 'One published article with complete provisional passage-function coding, six selected article-based episodes, and a separate analysis of selected original-exchange moves. These evidence units retain separate denominators and ordering.'
     episode_rows = [{"episode_id": episode["id"], "title": episode["title"], "basis": episode["basis"], "sequence_status": episode["sequence_status"],
                      "patterns": ";".join(episode["pattern_ids"]), "conclusion": episode["change"]["conclusion"], "justification": episode["change"]["justification"],
                      "source_ids": ";".join(episode["source_ids"]), "explanation": episode["change"]["explanation"], "review_status": episode["review_status"]} for episode in result["episodes"]]
@@ -407,7 +427,12 @@ def export(root=ROOT, output=None):
                                                   [{**item, **item['evidence']} for item in result['contextual']['records']]),
              "collaboration-episodes.csv": csv_text(["episode_id", "title", "basis", "sequence_status", "patterns", "conclusion", "justification", "source_ids", "explanation", "review_status"], episode_rows),
              "collaboration-relations.csv": csv_text(["relation_id", "source", "target", "type", "family", "source_ids", "rationale", "review_status"], relation_rows),
-             "collaboration-report.md": render_report(result)}
+             "collaboration-report.md": render_report(result),
+             "move-analysis.json": dumps(result['moves']), "move-codebook.json": dumps(data['move_codebook']),
+             "article-moves.csv": csv_text(['id', 'block_id', 'section', 'codes', 'quote', 'rationale', 'review_status'],
+                 [{**row, 'codes': ';'.join(row['code_ids'])} for row in result['moves']['article']['records']]),
+             "dialogue-moves.csv": csv_text(['id', 'episode_id', 'excerpt_id', 'message_id', 'actor', 'order', 'start', 'end', 'codes', 'basis', 'gap_before', 'text', 'rationale', 'review_status'],
+                 [{**row, 'codes': ';'.join(row['code_ids'])} for row in result['moves']['dialogue']['moves']])}
     # Input and all output representations are validated/computed before writes.
     output.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(prefix=".collaboration-", dir=output) as temporary:
