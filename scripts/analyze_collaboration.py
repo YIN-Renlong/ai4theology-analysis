@@ -22,7 +22,7 @@ from inquiry_sources import load_sources
 from move_analysis import analyze_moves
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = "0.3.0"
+VERSION = "0.4.0"
 BASIS = {"retrospective_account", "later_literature", "hypothetical_example", "published_argument"}
 CONCLUSIONS = {"retained", "revised", "unresolved", "not_established"}
 JUSTIFICATIONS = {"elaborated", "qualified", "repaired", "not_established"}
@@ -390,6 +390,12 @@ def render_report(result):
                   "| Code | Passages | Denominator |", "| --- | ---: | ---: |"]
         labels = {item['id']: item['label'] for item in moves['codebook']}
         lines.extend(f"| {labels[row['code_id']]} | {row['count']} | {row['denominator']} |" for row in moves['article']['code_counts'])
+        lines += ["", "### Binary matrix and normalised co-occurrence", "",
+                  moves['method']['binary_matrix'], "", moves['method']['cooccurrence'], "", moves['method']['section_proportions'], "",
+                  "| Function pair | Both | Either (union) | Jaccard |", "| --- | ---: | ---: | ---: |"]
+        for pair in sorted(moves['article']['cooccurrences'], key=lambda row: (-row['count'], row['code_ids'])):
+            score = 'undefined' if pair['jaccard'] is None else f"{pair['jaccard']:.4f}"
+            lines.append(f"| {' + '.join(labels[code] for code in pair['code_ids'])} | {pair['count']} | {pair['union_count']} | {score} |")
         dialogue = moves['dialogue']
         lines += ["", "## Selected original-exchange moves", "",
                   f"{dialogue['coverage']['excerpts']} selected excerpts; {dialogue['coverage']['recorded_moves']} recorded moves and {dialogue['coverage']['hypothetical_moves']} hypothetical-content records. The selection is incomplete.", "",
@@ -429,6 +435,13 @@ def export(root=ROOT, output=None):
              "collaboration-relations.csv": csv_text(["relation_id", "source", "target", "type", "family", "source_ids", "rationale", "review_status"], relation_rows),
              "collaboration-report.md": render_report(result),
              "move-analysis.json": dumps(result['moves']), "move-codebook.json": dumps(data['move_codebook']),
+             "article-function-matrix.csv": csv_text(['block_id', *result['moves']['article']['code_order']],
+                 [dict(zip(['block_id', *result['moves']['article']['code_order']], [block_id, *values]))
+                  for block_id, values in zip(result['moves']['article']['binary_matrix']['block_ids'], result['moves']['article']['binary_matrix']['values'])]),
+             "function-cooccurrences.csv": csv_text(['code_a', 'code_b', 'count_a', 'count_b', 'both_count', 'union_count', 'jaccard', 'block_ids'],
+                 [{'code_a': row['code_ids'][0], 'code_b': row['code_ids'][1], 'count_a': row['marginal_counts'][0],
+                   'count_b': row['marginal_counts'][1], 'both_count': row['count'], 'union_count': row['union_count'],
+                   'jaccard': row['jaccard'], 'block_ids': ';'.join(row['block_ids'])} for row in result['moves']['article']['cooccurrences']]),
              "article-moves.csv": csv_text(['id', 'block_id', 'section', 'codes', 'quote', 'rationale', 'review_status'],
                  [{**row, 'codes': ';'.join(row['code_ids'])} for row in result['moves']['article']['records']]),
              "dialogue-moves.csv": csv_text(['id', 'episode_id', 'excerpt_id', 'message_id', 'actor', 'order', 'start', 'end', 'codes', 'basis', 'gap_before', 'text', 'rationale', 'review_status'],

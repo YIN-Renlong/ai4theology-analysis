@@ -110,6 +110,19 @@ All supplied annotations remain **assistant-proposed**, with no independent code
 
 The build verifies input hashes for all three move-coding files and the original excerpt file, and rejects stale derived results. Public outputs are `site/data/move-analysis.json`, `move-codebook.json`, `article-moves.csv` and `dialogue-moves.csv`. The complete collaboration JSON and Markdown report incorporate these results. The UI provides section/code filters, inspectable co-occurrence counts, a dialogue sequence with exact wording, and source-linked pattern occurrences. The static page links the same exports when JavaScript is unavailable.
 
+## Linked computational views
+
+The next visual edition exposes the calculations through three coordinated article views and a separate dialogue path:
+
+- **Passage–function map:** a binary 118 × 9 matrix in publication order, with section boundaries. A cell opens the passage’s supplied coding and rationale. Filtering by function, pair or section updates the evidence list.
+- **Function overlap:** a symmetric matrix switches between raw co-occurrence counts and Jaccard overlap. For code columns `a` and `b`, `C = BᵀB` counts passages carrying both; `J[a,b] = C[a,b] / (n[a] + n[b] − C[a,b])`. The denominator is the union, not all passages. A zero union is undefined. The diagonal gives single-code counts (or Jaccard 1 for a nonempty code). Jaccard normalises overlap but does not correct for chance or demonstrate causation.
+- **Section distribution:** a selected function or intersection is compared as `matching passages / all body passages in the section`, so long sections do not automatically appear more concentrated. All section denominators include uncoded body passages.
+- **Recorded interaction path:** human and AI lanes preserve excerpt order and source gaps; coloured segments show the simultaneous functions assigned to each move. Pattern selection highlights the full occurrence or all occurrences on this path. The hypothetical excerpt remains visible but is excluded from recorded sequence counts. Equal visual steps represent excerpts, not elapsed time.
+
+This extends StuGPTViz’s linked overview–pattern–detail approach; its visual analytics are central to the inspiration. The article matrices, Jaccard normalisation and theological function codebook are our adaptations, not methods claimed as original StuGPTViz implementations. With one partially preserved episode, the path shows actual excerpts rather than an aggregated cohort tree. Original-source alignments connect selected dialogue to the article without treating article order as interaction chronology.
+
+The method drawer states formulas and counting rules. `article-function-matrix.csv` exports the binary matrix; `function-cooccurrences.csv` exports marginals, intersections, unions, Jaccard scores and supporting passage IDs. `move-analysis.json` also contains the matrix axes, section proportions, exact annotations and all selected sequence occurrences. Python computes the export; the browser recomputes the same descriptive quantities for section filters. No new source material or automated classifications are introduced by these views.
+
 ## Reproduce the collaboration analysis
 
 Run `python3 scripts/analyze_collaboration.py` after rebuilding the base data. This is a deterministic Python standard-library pipeline; it needs no API key and sends no article text to an external model. The GitHub Pages workflow runs it on every deployment. The edition builder rejects analytical results whose input hashes no longer match the source data or coding files.

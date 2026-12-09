@@ -233,11 +233,20 @@ def analyze_moves(analysis, codebook, article_data, dialogue_data, inquiry):
         raise ValueError("Article coding must cover every body passage; missing: "
                          + ", ".join(sorted(set(body) - set(by_block))))
     records = [by_block[block_id] for block_id in body]
+    code_ids = list(code_index)
+    binary_values = [[int(code in record["code_ids"]) for code in code_ids] for record in records]
+    marginal_counts = {code: sum(row[column] for row in binary_values)
+                       for column, code in enumerate(code_ids)}
     cooccurrences = []
     for first, second in combinations(code_index, 2):
-        block_ids = [record["block_id"] for record in records
-                     if first in record["code_ids"] and second in record["code_ids"]]
-        cooccurrences.append({"code_ids": [first, second], "count": len(block_ids), "block_ids": block_ids})
+        first_column, second_column = code_order[first], code_order[second]
+        block_ids = [record["block_id"] for record, row in zip(records, binary_values)
+                     if row[first_column] and row[second_column]]
+        marginals = [marginal_counts[first], marginal_counts[second]]
+        union_count = sum(marginals) - len(block_ids)
+        cooccurrences.append({"code_ids": [first, second], "count": len(block_ids), "block_ids": block_ids,
+                              "marginal_counts": marginals, "union_count": union_count,
+                              "jaccard": len(block_ids) / union_count if union_count else None})
     sections = {}
     for record in records:
         section = sections.setdefault(record["section"], {"section": record["section"], "block_ids": [],
@@ -245,6 +254,10 @@ def analyze_moves(analysis, codebook, article_data, dialogue_data, inquiry):
         section["block_ids"].append(record["block_id"])
         for code in record["code_ids"]:
             section["counts"][code] += 1
+    for section in sections.values():
+        section["denominator"] = len(section["block_ids"])
+        section["proportions"] = {code: count / section["denominator"]
+                                  for code, count in section["counts"].items()}
 
     excerpts = _source_excerpts(inquiry)
     episodes = _index(dialogue_data.get("episodes"), "dialogue episode")
@@ -297,6 +310,9 @@ def analyze_moves(analysis, codebook, article_data, dialogue_data, inquiry):
             "article_scope": article_data["scope_note"],
             "dialogue_scope": dialogue_data["scope_note"],
             "article_counts": "Each body passage counts once per assigned code. Reviewed passages have supplied coding records, not necessarily author approval. Empty code sets count towards coverage.",
+            "binary_matrix": "Our article-level extension represents supplied coding as a binary passage-by-code matrix B. Rows follow published body-passage order and columns follow code_order; 1 means an assigned code and 0 means unassigned. Column sums are code frequencies, and B^T B contains same-passage code co-occurrences. A zero does not independently establish absence of the rhetorical function.",
+            "cooccurrence": "Our extension reports Jaccard overlap: the number of passages coded with both functions divided by the number coded with either function (nA + nB - intersection). An empty union gives null, not zero similarity. This normalises observed overlap by the union of assignments; it does not correct for chance, establish temporal order or measure semantic similarity. These article-level calculations are not StuGPTViz's information-gain metric.",
+            "section_proportions": "Our extension divides each section's code count by all body passages in that section, including passages assigned no code. This makes sections of different lengths comparable descriptively. Codes may co-occur, so their proportions need not sum to one. Section order is publication order, not a measured learning trajectory.",
             "dialogue_counts": "Counts use selected recorded moves as their denominator. Hypothetical content is retained for inspection and excluded from recorded-move counts and sequence patterns.",
             "sequences": "Length-2/3 sliding windows follow recorded source order within each episode. Each position is a simultaneous code set; no order is inferred among its labels. Empty sets retain unclassified selected moves. Windows may overlap; counts are descriptive occurrences, not independent samples or transition probabilities.",
             "gaps": "Gap flags mark omitted or unverified source material. Pattern occurrences are gapped when a boundary omits material or skips hypothetical content. Selection adjacency does not establish complete conversational adjacency.",
@@ -307,6 +323,8 @@ def analyze_moves(analysis, codebook, article_data, dialogue_data, inquiry):
             "coverage": {"body_passages": len(body), "reviewed_passages": len(records),
                          "coded_passages": sum(bool(record["code_ids"]) for record in records)},
             "records": records,
+            "code_order": code_ids,
+            "binary_matrix": {"block_ids": list(body), "values": binary_values},
             "code_counts": _counts(records, code_index, "block_id", "block_ids"),
             "cooccurrences": cooccurrences,
             "sections": list(sections.values())

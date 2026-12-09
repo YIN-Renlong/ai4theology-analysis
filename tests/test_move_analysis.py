@@ -102,6 +102,55 @@ class MoveAnalysisTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, expected):
                     analyze_moves(self.analysis, self.codebook, bad, self.dialogue, self.inquiry)
 
+    def test_binary_matrix_preserves_passage_order_and_multilabel_assignments(self):
+        result = self.run_analysis()["article"]
+        self.assertEqual(result["code_order"], ["question", "qualification", "application"])
+        self.assertEqual(result["binary_matrix"], {"block_ids": ["P1", "P2", "P3"],
+                                                    "values": [[1, 1, 0], [1, 0, 0], [0, 0, 0]]})
+        values = result["binary_matrix"]["values"]
+        self.assertEqual(len(values), result["coverage"]["body_passages"])
+        self.assertTrue(all(len(row) == len(result["code_order"]) for row in values))
+        self.assertTrue(all(type(value) is int and value in (0, 1) for row in values for value in row))
+        counts = {row["code_id"]: row["count"] for row in result["code_counts"]}
+        for column, code in enumerate(result["code_order"]):
+            self.assertEqual(sum(row[column] for row in values), counts[code])
+        for pair in result["cooccurrences"]:
+            first, second = [result["code_order"].index(code) for code in pair["code_ids"]]
+            self.assertEqual(sum(row[first] * row[second] for row in values), pair["count"])
+
+    def test_jaccard_uses_union_with_explicit_marginal_counts(self):
+        result = self.run_analysis()["article"]
+        pairs = {tuple(row["code_ids"]): row for row in result["cooccurrences"]}
+        overlap = pairs[("question", "qualification")]
+        self.assertEqual(overlap["marginal_counts"], [2, 1])
+        self.assertEqual(overlap["union_count"], 2)
+        self.assertEqual(overlap["count"], 1)
+        self.assertEqual(overlap["jaccard"], 0.5)
+        disjoint = pairs[("question", "application")]
+        self.assertEqual(disjoint["marginal_counts"], [2, 0])
+        self.assertEqual(disjoint["union_count"], 2)
+        self.assertEqual(disjoint["jaccard"], 0.0)
+        self.codebook["codes"].append({**deepcopy(self.codebook["codes"][2]), "id": "unobserved"})
+        empty = next(row for row in self.run_analysis()["article"]["cooccurrences"]
+                     if row["code_ids"] == ["application", "unobserved"])
+        self.assertEqual(empty["marginal_counts"], [0, 0])
+        self.assertEqual(empty["union_count"], 0)
+        self.assertIsNone(empty["jaccard"])
+
+    def test_section_proportions_include_uncoded_passages_in_denominator(self):
+        self.analysis["article"]["blocks"][3]["section"] = "Opening"
+        result = self.run_analysis()["article"]["sections"]
+        self.assertEqual(len(result), 1)
+        section = result[0]
+        self.assertEqual(section["denominator"], 3)
+        self.assertEqual(section["block_ids"], ["P1", "P2", "P3"])
+        self.assertAlmostEqual(section["proportions"]["question"], 2 / 3)
+        self.assertAlmostEqual(section["proportions"]["qualification"], 1 / 3)
+        self.assertEqual(section["proportions"]["application"], 0)
+        self.article["records"][1]["code_ids"].append("qualification")
+        section = self.run_analysis()["article"]["sections"][0]
+        self.assertGreater(sum(section["proportions"].values()), 1)
+
     def test_ambiguous_or_missing_quote_rejected(self):
         for quote in ("not in the source", "i"):
             with self.subTest(quote=quote):
@@ -245,6 +294,11 @@ class MoveAnalysisTests(unittest.TestCase):
             self.assertTrue(all(row["count"] == 0 and row["denominator"] == 0 and row["proportion"] == 0.0
                                 for row in result[corpus]["code_counts"]))
         self.assertEqual(result["dialogue"]["patterns"], [])
+        self.assertEqual(result["article"]["binary_matrix"], {"block_ids": [], "values": []})
+        self.assertEqual(result["article"]["code_order"], ["question", "qualification", "application"])
+        self.assertEqual(result["article"]["sections"], [])
+        self.assertTrue(all(row["union_count"] == 0 and row["jaccard"] is None
+                            for row in result["article"]["cooccurrences"]))
         json.dumps(result, allow_nan=False)
 
 

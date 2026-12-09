@@ -1,6 +1,6 @@
 # Collaboration analysis
 
-Generated reproducibly by `scripts/analyze_collaboration.py` (0.3.0).
+Generated reproducibly by `scripts/analyze_collaboration.py` (0.4.0).
 
 This is a descriptive analysis of selected assistant-proposed annotations in one published article. It is not a measurement of learning or a complete conversation history.
 
@@ -191,6 +191,53 @@ This is selected close-reading coverage of one article, not exhaustive semantic 
 | Examining an application | 31 | 118 |
 | Examining method and evidence | 46 | 118 |
 | Acknowledging a point or mismatch | 5 | 118 |
+
+### Binary matrix and normalised co-occurrence
+
+Our article-level extension represents supplied coding as a binary passage-by-code matrix B. Rows follow published body-passage order and columns follow code_order; 1 means an assigned code and 0 means unassigned. Column sums are code frequencies, and B^T B contains same-passage code co-occurrences. A zero does not independently establish absence of the rhetorical function.
+
+Our extension reports Jaccard overlap: the number of passages coded with both functions divided by the number coded with either function (nA + nB - intersection). An empty union gives null, not zero similarity. This normalises observed overlap by the union of assignments; it does not correct for chance, establish temporal order or measure semantic similarity. These article-level calculations are not StuGPTViz's information-gain metric.
+
+Our extension divides each section's code count by all body passages in that section, including passages assigned no code. This makes sections of different lengths comparable descriptively. Codes may co-occur, so their proportions need not sum to one. Section order is publication order, not a measured learning trajectory.
+
+| Function pair | Both | Either (union) | Jaccard |
+| --- | ---: | ---: | ---: |
+| Qualifying a claim + Interpreting a source | 42 | 91 | 0.4615 |
+| Qualifying a claim + Examining method and evidence | 31 | 94 | 0.3298 |
+| Making a distinction + Qualifying a claim | 30 | 101 | 0.2970 |
+| Making a distinction + Interpreting a source | 22 | 84 | 0.2619 |
+| Qualifying a claim + Examining an application | 17 | 93 | 0.1828 |
+| Interpreting a source + Examining method and evidence | 16 | 84 | 0.1905 |
+| Formulating a question + Qualifying a claim | 14 | 92 | 0.1522 |
+| Interpreting a source + Examining an application | 13 | 72 | 0.1806 |
+| Making a distinction + Examining method and evidence | 11 | 87 | 0.1264 |
+| Formulating a question + Making a distinction | 11 | 68 | 0.1618 |
+| Examining an application + Examining method and evidence | 10 | 67 | 0.1493 |
+| Making a distinction + Examining an application | 10 | 73 | 0.1370 |
+| Making a distinction + Raising an objection | 9 | 64 | 0.1406 |
+| Raising an objection + Qualifying a claim | 9 | 91 | 0.0989 |
+| Formulating a question + Examining method and evidence | 9 | 64 | 0.1406 |
+| Making a distinction + Reformulating the inquiry | 7 | 58 | 0.1207 |
+| Raising an objection + Examining method and evidence | 7 | 60 | 0.1167 |
+| Qualifying a claim + Reformulating the inquiry | 6 | 86 | 0.0698 |
+| Formulating a question + Examining an application | 6 | 52 | 0.1154 |
+| Formulating a question + Interpreting a source | 6 | 75 | 0.0800 |
+| Raising an objection + Interpreting a source | 5 | 70 | 0.0714 |
+| Raising an objection + Acknowledging a point or mismatch | 4 | 22 | 0.1818 |
+| Formulating a question + Raising an objection | 4 | 44 | 0.0909 |
+| Interpreting a source + Reformulating the inquiry | 4 | 63 | 0.0635 |
+| Raising an objection + Examining an application | 3 | 49 | 0.0612 |
+| Formulating a question + Reformulating the inquiry | 3 | 37 | 0.0811 |
+| Reformulating the inquiry + Examining method and evidence | 3 | 56 | 0.0536 |
+| Making a distinction + Acknowledging a point or mismatch | 2 | 55 | 0.0364 |
+| Raising an objection + Reformulating the inquiry | 2 | 32 | 0.0625 |
+| Examining an application + Acknowledging a point or mismatch | 1 | 35 | 0.0286 |
+| Qualifying a claim + Acknowledging a point or mismatch | 1 | 83 | 0.0120 |
+| Formulating a question + Acknowledging a point or mismatch | 1 | 31 | 0.0323 |
+| Reformulating the inquiry + Acknowledging a point or mismatch | 1 | 17 | 0.0588 |
+| Examining method and evidence + Acknowledging a point or mismatch | 0 | 51 | 0.0000 |
+| Reformulating the inquiry + Examining an application | 0 | 44 | 0.0000 |
+| Interpreting a source + Acknowledging a point or mismatch | 0 | 59 | 0.0000 |
 
 ## Selected original-exchange moves
 
