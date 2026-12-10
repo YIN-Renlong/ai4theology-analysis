@@ -8,7 +8,7 @@ Live edition: https://yin-renlong.github.io/ai4theology-analysis/
 
 ## Development: conversation, drafts and article
 
-The [Development workspace](https://yin-renlong.github.io/ai4theology-analysis/development.html) adds the recorded inquiry behind the article while preserving the existing edition. Its main Analysis, Conversation and Article views provide:
+The [Development workspace](https://yin-renlong.github.io/ai4theology-analysis/development.html) adds the recorded inquiry behind the article while preserving the existing edition. Its Analysis, Conversation and Article sections appear together on one continuous page, with navigation links that jump to each section. They provide:
 
 - A 63-message chronology, with readable public excerpts, speaker/function filters, proposed conceptual relationships and selected interaction patterns.
 - Function counts and Jaccard co-occurrence, plus TF–IDF and sentence-embedding similarity matrices for the 42 eligible substantive excerpts. Each selected result opens its source text.

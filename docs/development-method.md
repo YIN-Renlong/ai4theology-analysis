@@ -1,6 +1,6 @@
 # Development workspace: scope and method
 
-The Development workspace examines the recorded inquiry that preceded *Whose Thinking Is Being Assessed?*. Its main views combine computational graphics, the conversation and the article. Five historical drafts remain in a secondary provenance archive under Method & data; draft comparison is not the main analytical route. The workspace complements the existing analysis of the completed article.
+The Development workspace examines the recorded inquiry that preceded *Whose Thinking Is Being Assessed?*. Its continuous page combines computational graphics, the conversation and the article in that order. Section navigation scrolls between them without hiding or resetting the other sections. Five historical drafts remain in a secondary provenance archive under Method & data; draft comparison is not the main analytical route. The workspace complements the existing analysis of the completed article.
 
 ## Corpus and units
 
