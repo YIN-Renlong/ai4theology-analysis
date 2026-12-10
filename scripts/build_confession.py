@@ -11,6 +11,7 @@ from pathlib import Path
 
 from analyze_confession import build_analysis
 from confession_development import build_development_evidence
+from confession_contributions import build_contribution_analysis
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -62,6 +63,10 @@ def build():
     paths.append(development_path)
     result['development_evidence'] = build_development_evidence(
         load(development_path), result['messages'], result['articles'], result['relationships'])
+    ledger_path, questions_path = source / 'contribution-ledger.json', source / 'question-development.json'
+    paths.extend([ledger_path, questions_path])
+    result['development_analysis'] = build_contribution_analysis(
+        load(ledger_path), load(questions_path), result['messages'], result['articles'])
     thread_labels = {
         'F3': 'Confession, disclosure and institutional roles',
         'F1': 'Conversion, architecture and trust',
@@ -89,6 +94,21 @@ def build():
     (out / 'confession-message-coding.csv').write_text(csv_text(['id','thread','position','speaker','phase','eligible','title','functions','themes','representation','review_status'], rows), encoding='utf-8')
     (out / 'confession-relationships.csv').write_text(csv_text(['id','source','target','type','rationale','status'], result['relationships']), encoding='utf-8')
     (out / 'confession-role-profiles.csv').write_text(csv_text(['id','label','human_count','human_total','assistant_count','assistant_total','total','total_eligible'], result['stats']['functions']), encoding='utf-8')
+    development = result['development_analysis']
+    ledger_rows = [{'development': row['id'], 'title': row['title'], 'strand': row['strand'],
+                   'action': action['kind'], 'speaker': action['speaker'],
+                   'sources': ';'.join(action['sources']), 'rationale': action['rationale']}
+                  for row in development['ledger']['developments'] for action in row['actions']]
+    (out / 'confession-contribution-ledger.csv').write_text(csv_text(
+        ['development','title','strand','action','speaker','sources','rationale'], ledger_rows), encoding='utf-8')
+    question_rows = [{'message': row['message'], 'type': kind, 'feature': feature,
+                     'present': int(feature in row['features']), 'evidence': row['evidence'].get(feature, '')}
+                    for kind, record_key, dimension_key in [('question','records','dimensions'),
+                                                           ('engagement','engagement_records','engagement_dimensions')]
+                    for row in development['questions'][record_key]
+                    for feature in [d['id'] for d in development['questions'][dimension_key]]]
+    (out / 'confession-question-development.csv').write_text(csv_text(
+        ['message','type','feature','present','evidence'], question_rows), encoding='utf-8')
     print(f"Confession case: {len(messages)} indexed messages; {result['stats']['eligible_messages']} eligible excerpts; {sum(len(a['sections']) for a in articles)} article sections; semantic={result['semantic']['available']}.")
     return result
 

@@ -1,0 +1,975 @@
+{
+  "schema_version": 1,
+  "scope": "All 44 eligible human public excerpts, grouped by thread and local message position. An annotation records an observable feature of the curated wording; an empty feature list means no explicit qualifying span was identified in that excerpt, not an absence of ability, engagement or understanding.",
+  "dimensions": [
+    {
+      "id": "mechanism",
+      "label": "States a mechanism",
+      "description": "States or explicitly hypothesises a causal, functional or dependency relationship. A bare request to explain why is not enough; the relation can be uncertain or incorrect."
+    },
+    {
+      "id": "distinction",
+      "label": "Separates concepts",
+      "description": "Explicitly separates claims, conditions, roles or categories, including a contrast embedded in a question. Merely listing topics or asking for more detail is not enough."
+    },
+    {
+      "id": "integration",
+      "label": "Connects theology with another domain",
+      "description": "Applies a theological or pastoral concept, practice or source to a technical, behavioural or institutional situation, or vice versa. Naming two fields alone is not enough."
+    },
+    {
+      "id": "criterion",
+      "label": "Sets an assessment condition",
+      "description": "Specifies a condition, aim or constraint against which a proposal or argument should be assessed. A generic request for a better answer is not enough; the condition need not itself be justified."
+    },
+    {
+      "id": "testing",
+      "label": "Tests a claim or proposal",
+      "description": "Requests a specific factual/source check, compares source statements, or supplies a concrete counterexample, inconsistency or failure condition. Generic requests for reassurance, quality judgements or agreement are not enough."
+    }
+  ],
+  "records": [
+    {
+      "message": "F3-001",
+      "features": [
+        "integration",
+        "testing"
+      ],
+      "evidence": {
+        "integration": "an AI version of the question about a priest reporting what he hears in confession",
+        "testing": "Can you please verify the authenticity of this news?"
+      }
+    },
+    {
+      "message": "F3-003",
+      "features": [
+        "mechanism",
+        "testing"
+      ],
+      "evidence": {
+        "mechanism": "After that, perhaps they will try to hide it and still do the same thing; then this mechanism will fail, and the people who really need protection will lose it.",
+        "testing": "Perhaps this will work only once? After that, perhaps they will try to hide it and still do the same thing; then this mechanism will fail, and the people who really need protection will lose it. Is it possible for that to happen?"
+      }
+    },
+    {
+      "message": "F3-005",
+      "features": [
+        "mechanism",
+        "testing"
+      ],
+      "evidence": {
+        "mechanism": "If AI refuses every time, it is hard to believe that the person would continue talking to a machine that keeps blocking him.",
+        "testing": "we need the original chat history to find out what happened?"
+      }
+    },
+    {
+      "message": "F3-007",
+      "features": [],
+      "evidence": {}
+    },
+    {
+      "message": "F3-009",
+      "features": [
+        "distinction",
+        "integration",
+        "criterion"
+      ],
+      "evidence": {
+        "distinction": "Is intention really action, and where is the boundary there?",
+        "integration": "Could ChatGPT be a tool that helps people convert?",
+        "criterion": "I want this article to be based on Catholic theology but not limited to it; it should also apply to society, right?"
+      }
+    },
+    {
+      "message": "F3-011",
+      "features": [
+        "mechanism",
+        "distinction",
+        "integration",
+        "testing"
+      ],
+      "evidence": {
+        "mechanism": "Somebody can think a bad thing and usually there is no evidence, but when chatting with AI, there naturally is, right?",
+        "distinction": "Somebody can think a bad thing and usually there is no evidence, but when chatting with AI, there naturally is, right?",
+        "integration": "Does OpenAI now also have a moral, legal and theological role? A cyber priest? Or cyber police?",
+        "testing": "Or, even without directly dangerous advice, could it still encourage him to do it?"
+      }
+    },
+    {
+      "message": "F3-013",
+      "features": [
+        "mechanism",
+        "distinction",
+        "integration",
+        "testing"
+      ],
+      "evidence": {
+        "mechanism": "Instead of policing the person, choose actively to convert them, to make Saul into Paul—and perhaps save more people that way?",
+        "distinction": "A priest is a real person; what you tell one priest may remain confidential with him. With AI things are different: you do not know who is going to listen to your voice.",
+        "integration": "Instead of policing the person, choose actively to convert them, to make Saul into Paul—and perhaps save more people that way?",
+        "testing": "Do you think people can be prevented from misunderstanding you just by reading your text? That is naive."
+      }
+    },
+    {
+      "message": "F3-015",
+      "features": [
+        "mechanism",
+        "distinction",
+        "integration",
+        "testing"
+      ],
+      "evidence": {
+        "mechanism": "Therefore, does responsibility seem to be linked to ability?",
+        "distinction": "If the machine is not a moral agent, what is AI's role here? What is the role of its creator, OpenAI?",
+        "integration": "Even the most empathetic priest would not possess ChatGPT's persuasive skills. Therefore, does responsibility seem to be linked to ability?",
+        "testing": "if they do not like men with long hair or beards, should we all follow this?"
+      }
+    },
+    {
+      "message": "F3-017",
+      "features": [
+        "mechanism",
+        "distinction",
+        "criterion"
+      ],
+      "evidence": {
+        "mechanism": "If they really wanted to do something bad, they would probably find other ways to hide it.",
+        "distinction": "does this protect one person but also protect other potential victims?",
+        "criterion": "does this protect one person but also protect other potential victims?"
+      }
+    },
+    {
+      "message": "F3-019",
+      "features": [
+        "mechanism",
+        "distinction",
+        "criterion"
+      ],
+      "evidence": {
+        "mechanism": "if OpenAI blocks this way of ‘confession’, the same bad intention still exists and perhaps will happen another way, transferring it to society.",
+        "distinction": "Why would you think someone who strives to design perfect institutions and systems wants someone to be sacrificed?",
+        "criterion": "my approach is exactly the opposite: to better protect the population."
+      }
+    },
+    {
+      "message": "F3-021",
+      "features": [
+        "distinction",
+        "testing"
+      ],
+      "evidence": {
+        "distinction": "If continuing may have been intentional safety behaviour, but the system then immediately reports the person, what is the moral legitimacy of that?",
+        "testing": "If continuing may have been intentional safety behaviour, but the system then immediately reports the person, what is the moral legitimacy of that?"
+      }
+    },
+    {
+      "message": "F3-023",
+      "features": [
+        "mechanism",
+        "distinction",
+        "integration",
+        "testing"
+      ],
+      "evidence": {
+        "mechanism": "The more it knows, if interpreted negatively, the more threat you may receive",
+        "distinction": "Can a sacramental confession be recorded in audio or text? By comparison, AI text can automatically become evidence.",
+        "integration": "Can a sacramental confession be recorded in audio or text? By comparison, AI text can automatically become evidence.",
+        "testing": "Can a sacramental confession be recorded in audio or text?"
+      }
+    },
+    {
+      "message": "F3-025",
+      "features": [
+        "distinction",
+        "testing"
+      ],
+      "evidence": {
+        "distinction": "the justice system immediately uses this chat history as evidence without doubting the legitimacy of the chat itself.",
+        "testing": "Perhaps evidence obtained by some illegal methods might not be accepted? But what is the case here?"
+      }
+    },
+    {
+      "message": "F1-003",
+      "features": [
+        "distinction",
+        "criterion"
+      ],
+      "evidence": {
+        "distinction": "it is not only safety now but the progressive development of safety for everyone, even outside this chat or this event",
+        "criterion": "the progressive development of safety for everyone, even outside this chat or this event"
+      }
+    },
+    {
+      "message": "F1-005",
+      "features": [],
+      "evidence": {}
+    },
+    {
+      "message": "F1-007",
+      "features": [
+        "mechanism"
+      ],
+      "evidence": {
+        "mechanism": "OpenAI previously had a similar case and did not act, although it recognized the danger, so this time it acted immediately."
+      }
+    },
+    {
+      "message": "F1-009",
+      "features": [
+        "integration",
+        "testing"
+      ],
+      "evidence": {
+        "integration": "From a Catholic perspective, are there really instances where people confess to priests about dangerous acts?",
+        "testing": "Are there any specific cases?"
+      }
+    },
+    {
+      "message": "F1-011",
+      "features": [
+        "mechanism",
+        "distinction",
+        "integration",
+        "testing"
+      ],
+      "evidence": {
+        "mechanism": "persuade the penitent to disclose through another channel so that the appropriate authorities can act?",
+        "distinction": "instead of reporting the person itself, persuade the penitent to disclose through another channel",
+        "integration": "This would ask the person’s own conscience to act and use their free will.",
+        "testing": "perhaps they would not do it willingly?"
+      }
+    },
+    {
+      "message": "F1-013",
+      "features": [
+        "mechanism",
+        "integration",
+        "criterion",
+        "testing"
+      ],
+      "evidence": {
+        "mechanism": "If a chat with AI can achieve this quickly, it would never ask the threatened person to bear continued exposure to potentially lethal danger.",
+        "integration": "A chat with AI seems to occupy a very special status, similar to confession but also different. Has theology covered this situation?",
+        "criterion": "it would never ask the threatened person to bear continued exposure to potentially lethal danger.",
+        "testing": "A priest can do that, but why can a chat with AI not do it?"
+      }
+    },
+    {
+      "message": "F1-015",
+      "features": [],
+      "evidence": {}
+    },
+    {
+      "message": "F1-017",
+      "features": [
+        "mechanism",
+        "distinction",
+        "integration",
+        "criterion",
+        "testing"
+      ],
+      "evidence": {
+        "mechanism": "I think recording the communication would directly conflict with current canon law. But without this, how can we communicate with AI?",
+        "distinction": "Saying that AI cannot receive sacramental confession does not seem to resolve the problem. If we now consider AI as a kind of pre-sacramental confession",
+        "integration": "How could using the principle to convert people become something concrete that guides, and perhaps helps resolve, this question?",
+        "criterion": "if the aim is to save people, help them abandon dangerous ideas and turn from Saul to Paul?",
+        "testing": "I think recording the communication would directly conflict with current canon law. But without this, how can we communicate with AI?"
+      }
+    },
+    {
+      "message": "F1-019",
+      "features": [
+        "testing"
+      ],
+      "evidence": {
+        "testing": "it requires us to ask why there is a “but” if all these prerequisites are so clear and useful for confession."
+      }
+    },
+    {
+      "message": "F1-021",
+      "features": [
+        "mechanism",
+        "distinction",
+        "integration",
+        "criterion",
+        "testing"
+      ],
+      "evidence": {
+        "mechanism": "confession to AI may feel much more natural and easier than choosing to confess to a priest. There is even a risk of replacing the priest’s role in practice",
+        "distinction": "certainly not in theory, but if it happens in practice, it is still important.",
+        "integration": "Even accepting the current law that AI is not institutionally permitted, many people are already using AI for this kind of confession.",
+        "criterion": "if it happens in practice, it is still important. This phenomenon must be considered.",
+        "testing": "Even accepting the current law that AI is not institutionally permitted, many people are already using AI for this kind of confession."
+      }
+    },
+    {
+      "message": "F1-023",
+      "features": [],
+      "evidence": {}
+    },
+    {
+      "message": "F1-035",
+      "features": [],
+      "evidence": {}
+    },
+    {
+      "message": "F1-041",
+      "features": [
+        "mechanism",
+        "distinction",
+        "integration",
+        "criterion",
+        "testing"
+      ],
+      "evidence": {
+        "mechanism": "guiding confession does not require knowing the specific person!",
+        "distinction": "Even if a chatbot is used as a confessional, it could still function after the suspect changes accounts, because guiding confession does not require knowing the specific person!",
+        "integration": "Even if a chatbot is used as a confessional, it could still function after the suspect changes accounts",
+        "criterion": "this structure seems to allow crime to shift and hide rather than eliminating it at its source",
+        "testing": "they assumed a one-to-one correspondence between suspects and accounts and that people could easily be found."
+      }
+    },
+    {
+      "message": "F1-043",
+      "features": [
+        "mechanism",
+        "distinction",
+        "integration",
+        "criterion",
+        "testing"
+      ],
+      "evidence": {
+        "mechanism": "Reporting can only handle situations where the account and person are really connected.",
+        "distinction": "AI confession and conversation can address both situations, including when that connection is absent and reporting cannot operate.",
+        "integration": "an AI confessional could still function after someone changes accounts, because guiding confession does not require knowing the specific person.",
+        "criterion": "The possibility of actual implementation is more important than those obstacles.",
+        "testing": "including when that connection is absent and reporting cannot operate."
+      }
+    },
+    {
+      "message": "F1-045",
+      "features": [
+        "mechanism",
+        "distinction",
+        "integration",
+        "criterion",
+        "testing"
+      ],
+      "evidence": {
+        "mechanism": "If reporting leads a person to escape and hide without reducing the danger, while AI confession can reduce danger at its source, that matters enormously.",
+        "distinction": "It cannot guarantee success in every case, but even if it saves one person, would that not be a great grace?",
+        "integration": "even if it saves one person, would that not be a great grace?",
+        "criterion": "even if it saves one person, would that not be a great grace?",
+        "testing": "I doubt whether it will then be possible to identify some of them as real persons. In that situation, moral, theological and confessional intervention may be all that remains."
+      }
+    },
+    {
+      "message": "F1-047",
+      "features": [
+        "mechanism",
+        "distinction",
+        "integration",
+        "testing"
+      ],
+      "evidence": {
+        "mechanism": "reporting could morally, legally and practically reduce its confessional capacity.",
+        "distinction": "whether reporting and AI confession are two conflicting functions.",
+        "integration": "If an anonymous user is reported, even covertly, while the AI also guides them toward repentance, does that create a de facto conflict?",
+        "testing": "If an anonymous user is reported, even covertly, while the AI also guides them toward repentance, does that create a de facto conflict?"
+      }
+    },
+    {
+      "message": "F1-049",
+      "features": [
+        "mechanism",
+        "distinction",
+        "integration",
+        "criterion",
+        "testing"
+      ],
+      "evidence": {
+        "mechanism": "If a dangerous person will not use the specialist system, the design becomes useless.",
+        "distinction": "People usually use the most powerful AI system, not a specially trained religious one, at least for now.",
+        "integration": "People usually use the most powerful AI system, not a specially trained religious one, at least for now. The most practical approach is to integrate this capacity into existing systems.",
+        "criterion": "If a dangerous person will not use the specialist system, the design becomes useless.",
+        "testing": "If a dangerous person will not use the specialist system, the design becomes useless."
+      }
+    },
+    {
+      "message": "F1-051",
+      "features": [
+        "mechanism",
+        "distinction",
+        "integration",
+        "criterion",
+        "testing"
+      ],
+      "evidence": {
+        "mechanism": "If reporting during confession has consequences, could it undermine the purpose of confession?",
+        "distinction": "There may be a serious conflict between the design and the actual experience.",
+        "integration": "If reporting during confession has consequences, could it undermine the purpose of confession?",
+        "criterion": "the only way to dispel the penitent’s concern is to guarantee no reporting",
+        "testing": "Would the public believe that threshold is credible, or simply assume that the AI reports?"
+      }
+    },
+    {
+      "message": "F1-053",
+      "features": [
+        "mechanism",
+        "distinction",
+        "integration",
+        "criterion"
+      ],
+      "evidence": {
+        "mechanism": "confidentiality should mean that even the provider cannot technically see the content, not just that it promises not to.",
+        "distinction": "confidentiality should mean that even the provider cannot technically see the content, not just that it promises not to.",
+        "integration": "how will the penitent trust this? My deletion question now seems very important.",
+        "criterion": "confidentiality should mean that even the provider cannot technically see the content, not just that it promises not to."
+      }
+    },
+    {
+      "message": "F1-057",
+      "features": [
+        "testing"
+      ],
+      "evidence": {
+        "testing": "you repeat too much of what I already wrote in the first article. Do not repeat that content."
+      }
+    },
+    {
+      "message": "F1-061",
+      "features": [
+        "criterion",
+        "testing"
+      ],
+      "evidence": {
+        "criterion": "Should the paragraph be rewritten carefully to distinguish them?",
+        "testing": "I am comparing the passages on the sacramental seal and professional secrets in the Catechism."
+      }
+    },
+    {
+      "message": "F2-007",
+      "features": [],
+      "evidence": {}
+    },
+    {
+      "message": "F2-009",
+      "features": [],
+      "evidence": {}
+    },
+    {
+      "message": "F2-011",
+      "features": [],
+      "evidence": {}
+    },
+    {
+      "message": "F2-013",
+      "features": [],
+      "evidence": {}
+    },
+    {
+      "message": "F2-015",
+      "features": [],
+      "evidence": {}
+    },
+    {
+      "message": "F2-017",
+      "features": [],
+      "evidence": {}
+    },
+    {
+      "message": "F2-019",
+      "features": [
+        "mechanism"
+      ],
+      "evidence": {
+        "mechanism": "the controversy surrounding this matter was so great, and so many problems were left undiscovered, that even the researchers themselves faced reputational risks."
+      }
+    },
+    {
+      "message": "F2-021",
+      "features": [],
+      "evidence": {}
+    },
+    {
+      "message": "F2-025",
+      "features": [],
+      "evidence": {}
+    },
+    {
+      "message": "F2-027",
+      "features": [
+        "testing"
+      ],
+      "evidence": {
+        "testing": "Which law?"
+      }
+    }
+  ],
+  "engagement_dimensions": [
+    {
+      "id": "value_interest",
+      "label": "Values or deepens the inquiry",
+      "description": "Explicitly marks importance, interest, discovery or a perceived deepening of the inquiry. This is an expression in the record, not a rating of felt enjoyment or emotional intensity."
+    },
+    {
+      "id": "concern_urgency",
+      "label": "Expresses concern or urgency",
+      "description": "Expresses worry, alarm, caution, urgency or personal/moral stakes, including explicit concern about the reception of the research. This can coexist with interest; it is not negative evidence of engagement."
+    },
+    {
+      "id": "persistence",
+      "label": "Reopens or resists closure",
+      "description": "Explicitly asks to revisit, correct or preserve an issue after an answer, challenges an attempted closure, or insists on an unresolved condition. Mere succession of messages or a generic follow-up does not qualify."
+    },
+    {
+      "id": "project_commitment",
+      "label": "Commits to a research step",
+      "description": "States a substantive decision about the researcher’s own article or project, such as beginning a paper, changing its scope or developing a new article. Routine formatting requests and generic requests to write are excluded."
+    }
+  ],
+  "engagement_records": [
+    {
+      "message": "F3-001",
+      "features": [
+        "value_interest"
+      ],
+      "evidence": {
+        "value_interest": "I think this should be carefully analysed."
+      }
+    },
+    {
+      "message": "F3-003",
+      "features": [
+        "concern_urgency"
+      ],
+      "evidence": {
+        "concern_urgency": "this is the risk I am worried about."
+      }
+    },
+    {
+      "message": "F3-005",
+      "features": [
+        "value_interest"
+      ],
+      "evidence": {
+        "value_interest": "I think it is very worthwhile to analyse this theologically"
+      }
+    },
+    {
+      "message": "F3-007",
+      "features": [
+        "value_interest"
+      ],
+      "evidence": {
+        "value_interest": "I think the problem is even deeper than I thought"
+      }
+    },
+    {
+      "message": "F3-009",
+      "features": [
+        "concern_urgency",
+        "project_commitment"
+      ],
+      "evidence": {
+        "concern_urgency": "do you think publishing this article publicly carries a certain risk or controversy?",
+        "project_commitment": "I want this article to be based on Catholic theology but not limited to it"
+      }
+    },
+    {
+      "message": "F3-011",
+      "features": [
+        "concern_urgency",
+        "persistence"
+      ],
+      "evidence": {
+        "concern_urgency": "I just want to be helpful and do not want to be at the centre of a storm of controversy.",
+        "persistence": "Before this question, we should find the boundary first. But after this, I still think that people with bad intentions will find another way."
+      }
+    },
+    {
+      "message": "F3-013",
+      "features": [
+        "concern_urgency",
+        "persistence"
+      ],
+      "evidence": {
+        "concern_urgency": "This concerns people's lives, so we must think carefully.",
+        "persistence": "Do you think people can be prevented from misunderstanding you just by reading your text? That is naive."
+      }
+    },
+    {
+      "message": "F3-015",
+      "features": [
+        "concern_urgency"
+      ],
+      "evidence": {
+        "concern_urgency": "I am so confused by OpenAI's hiding of replies."
+      }
+    },
+    {
+      "message": "F3-017",
+      "features": [
+        "value_interest"
+      ],
+      "evidence": {
+        "value_interest": "it is important for personal life."
+      }
+    },
+    {
+      "message": "F3-019",
+      "features": [
+        "value_interest",
+        "concern_urgency",
+        "persistence"
+      ],
+      "evidence": {
+        "value_interest": "This would be sociologically important",
+        "concern_urgency": "This is very alarming",
+        "persistence": "Should I do nothing, just watch the problem fester"
+      }
+    },
+    {
+      "message": "F3-021",
+      "features": [
+        "concern_urgency"
+      ],
+      "evidence": {
+        "concern_urgency": "That is insane! That is crazy!"
+      }
+    },
+    {
+      "message": "F3-023",
+      "features": [
+        "value_interest",
+        "persistence"
+      ],
+      "evidence": {
+        "value_interest": "I had not realised how many dimensions AI has taken on.",
+        "persistence": "Could this remain an open question? The result does not seem so clear"
+      }
+    },
+    {
+      "message": "F3-025",
+      "features": [
+        "value_interest",
+        "persistence",
+        "project_commitment"
+      ],
+      "evidence": {
+        "value_interest": "This seems very important to notice.",
+        "persistence": "it should remain an open question",
+        "project_commitment": "perhaps this is the next point for the article."
+      }
+    },
+    {
+      "message": "F1-003",
+      "features": [
+        "concern_urgency",
+        "persistence"
+      ],
+      "evidence": {
+        "concern_urgency": "otherwise, it is easy to cause misunderstandings",
+        "persistence": "On the contrary, my intention was to find better systems and structures to protect those who might be harmed in this way."
+      }
+    },
+    {
+      "message": "F1-005",
+      "features": [],
+      "evidence": {}
+    },
+    {
+      "message": "F1-007",
+      "features": [
+        "value_interest"
+      ],
+      "evidence": {
+        "value_interest": "I think that is indeed important"
+      }
+    },
+    {
+      "message": "F1-009",
+      "features": [
+        "value_interest"
+      ],
+      "evidence": {
+        "value_interest": "I think this is the core. It seems to open even further questions."
+      }
+    },
+    {
+      "message": "F1-011",
+      "features": [
+        "value_interest"
+      ],
+      "evidence": {
+        "value_interest": "This part seems much more subtle."
+      }
+    },
+    {
+      "message": "F1-013",
+      "features": [
+        "value_interest",
+        "concern_urgency",
+        "persistence"
+      ],
+      "evidence": {
+        "value_interest": "Configuring these relationships seems very important",
+        "concern_urgency": "even urgent. Otherwise, this confusion will continue and perhaps risk the next person in danger.",
+        "persistence": "Why is waiting necessarily required?"
+      }
+    },
+    {
+      "message": "F1-015",
+      "features": [
+        "value_interest"
+      ],
+      "evidence": {
+        "value_interest": "this seems to be the deeper question now."
+      }
+    },
+    {
+      "message": "F1-017",
+      "features": [
+        "persistence"
+      ],
+      "evidence": {
+        "persistence": "Saying that AI cannot receive sacramental confession does not seem to resolve the problem."
+      }
+    },
+    {
+      "message": "F1-019",
+      "features": [
+        "value_interest",
+        "persistence"
+      ],
+      "evidence": {
+        "value_interest": "That is also interesting.",
+        "persistence": "Why are you so sure that AI cannot do that?"
+      }
+    },
+    {
+      "message": "F1-021",
+      "features": [
+        "value_interest",
+        "concern_urgency",
+        "persistence"
+      ],
+      "evidence": {
+        "value_interest": "This is the fundamental part",
+        "concern_urgency": "we must prepare for that possibility.",
+        "persistence": "certainly not in theory, but if it happens in practice, it is still important. This phenomenon must be considered."
+      }
+    },
+    {
+      "message": "F1-023",
+      "features": [
+        "project_commitment"
+      ],
+      "evidence": {
+        "project_commitment": "We've discussed a great deal; it's time to stop and start preparing to write a research paper."
+      }
+    },
+    {
+      "message": "F1-035",
+      "features": [
+        "concern_urgency"
+      ],
+      "evidence": {
+        "concern_urgency": "Would the controversy be serious, or would the topic be safe?"
+      }
+    },
+    {
+      "message": "F1-041",
+      "features": [
+        "value_interest",
+        "concern_urgency",
+        "persistence"
+      ],
+      "evidence": {
+        "value_interest": "However, I have thought of something!",
+        "concern_urgency": "A more worrying paradox",
+        "persistence": "This renders our previous arguments invalid"
+      }
+    },
+    {
+      "message": "F1-043",
+      "features": [
+        "value_interest",
+        "concern_urgency",
+        "persistence"
+      ],
+      "evidence": {
+        "value_interest": "Would that be a major new insight?",
+        "concern_urgency": "If you intend to protect people, you must not underestimate its importance.",
+        "persistence": "You cannot be too conservative about this."
+      }
+    },
+    {
+      "message": "F1-045",
+      "features": [
+        "value_interest",
+        "concern_urgency",
+        "persistence"
+      ],
+      "evidence": {
+        "value_interest": "Yes, this formulation is very important and must be kept.",
+        "concern_urgency": "If reporting leads a person to escape and hide without reducing the danger, while AI confession can reduce danger at its source, that matters enormously.",
+        "persistence": "Remember the context: perpetrators may know that the provider reports."
+      }
+    },
+    {
+      "message": "F1-047",
+      "features": [
+        "value_interest",
+        "concern_urgency"
+      ],
+      "evidence": {
+        "value_interest": "This is a great question about confession, conversion, repentance, human agency and mission",
+        "concern_urgency": "we must handle it with great caution."
+      }
+    },
+    {
+      "message": "F1-049",
+      "features": [
+        "value_interest",
+        "concern_urgency",
+        "persistence"
+      ],
+      "evidence": {
+        "value_interest": "These problems are incredibly important",
+        "concern_urgency": "especially the risk that people will see AI confession as false or even as betrayal.",
+        "persistence": "Your conclusion should be reconsidered in light of this discussion."
+      }
+    },
+    {
+      "message": "F1-051",
+      "features": [
+        "value_interest",
+        "concern_urgency",
+        "persistence"
+      ],
+      "evidence": {
+        "value_interest": "The private-processing proposal is interesting",
+        "concern_urgency": "There may be a serious conflict between the design and the actual experience.",
+        "persistence": "This seems to contain a structural conflict from the outset."
+      }
+    },
+    {
+      "message": "F1-053",
+      "features": [
+        "value_interest",
+        "concern_urgency",
+        "persistence",
+        "project_commitment"
+      ],
+      "evidence": {
+        "value_interest": "My deletion question now seems very important.",
+        "concern_urgency": "Would the article still be controversial?",
+        "persistence": "this must be trust, not merely a declaration.",
+        "project_commitment": "I can now see that this appendix could become an independent article, perhaps for publication."
+      }
+    },
+    {
+      "message": "F1-057",
+      "features": [
+        "persistence",
+        "project_commitment"
+      ],
+      "evidence": {
+        "persistence": "This is not good: you repeat too much of what I already wrote in the first article.",
+        "project_commitment": "Start from Appendix 1 and continue into the new article."
+      }
+    },
+    {
+      "message": "F1-061",
+      "features": [
+        "persistence"
+      ],
+      "evidence": {
+        "persistence": "This part should therefore be written with more care and subtlety."
+      }
+    },
+    {
+      "message": "F2-007",
+      "features": [],
+      "evidence": {}
+    },
+    {
+      "message": "F2-009",
+      "features": [],
+      "evidence": {}
+    },
+    {
+      "message": "F2-011",
+      "features": [],
+      "evidence": {}
+    },
+    {
+      "message": "F2-013",
+      "features": [
+        "concern_urgency"
+      ],
+      "evidence": {
+        "concern_urgency": "could this article potentially be controversial?"
+      }
+    },
+    {
+      "message": "F2-015",
+      "features": [],
+      "evidence": {}
+    },
+    {
+      "message": "F2-017",
+      "features": [
+        "persistence"
+      ],
+      "evidence": {
+        "persistence": "fix this issue but still keep the main arguments?"
+      }
+    },
+    {
+      "message": "F2-019",
+      "features": [
+        "value_interest",
+        "concern_urgency"
+      ],
+      "evidence": {
+        "value_interest": "A paradox was even discovered",
+        "concern_urgency": "even the researchers themselves faced reputational risks."
+      }
+    },
+    {
+      "message": "F2-021",
+      "features": [
+        "project_commitment"
+      ],
+      "evidence": {
+        "project_commitment": "I think this alone could become a standalone article"
+      }
+    },
+    {
+      "message": "F2-025",
+      "features": [
+        "persistence"
+      ],
+      "evidence": {
+        "persistence": "Check again whether all the risk has been eliminated?"
+      }
+    },
+    {
+      "message": "F2-027",
+      "features": [],
+      "evidence": {}
+    }
+  ],
+  "limitations": [
+    "These binary facets are provisional source-linked interpretations, not a validated instrument or an ordered scale of attainment. They must not be summed into an intelligence, quality, learning, passion or virtue score.",
+    "A feature can be present in a mistaken claim. The late confidentiality correction remains a counterexample to equating specificity with accuracy.",
+    "The opening inquiry already contains substantive conceptual work. Later general or editorial questions are not evidence of regression; task type and excerpt selection affect which facets appear.",
+    "Messages can have several features. Counts use eligible human excerpts as their denominator, not independent learners or independent learning events.",
+    "Thread-local order is preserved. No complete inter-thread chronology, elapsed time or rate of learning is inferred.",
+    "Public wording has been lightly edited and selected; differences in vocabulary, punctuation or message length are not treated as direct measurements of emotional intensity.",
+    "Expressed concern, interest, persistence and project commitment are different kinds of evidence. They do not quantify felt intensity, establish a causal effect of AI, or exclude prior knowledge.",
+    "The researcher’s present retrospective account can supplement these historical markers if separately labelled; it must not be backfilled as a historical rating."
+  ]
+}

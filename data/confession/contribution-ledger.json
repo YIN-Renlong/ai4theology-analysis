@@ -1,0 +1,881 @@
+{
+  "schema_version": 1,
+  "scope": "Twelve selected argument developments in the already-public confession excerpts. The unit is a developing argument, not a message, word, person or share of authorship.",
+  "selection_rule": "The ledger covers each of the six existing development trails and adds contrasting developments in which AI first supplies a distinction or corrects a human claim. Units are selected for an inspectable change between an earlier problem or proposal and a later formulation. They are not an exhaustive or random sample. Related units can reuse source messages; their counts must not be added as independent discoveries.",
+  "actions": [
+    {
+      "id": "introduce_relation",
+      "label": "States a conceptual relationship",
+      "description": "Makes a substantive relationship or distinction explicit within the selected development. A question can do this when it states the relationship it asks about. A generic request for explanation, later naming, and repetition alone do not qualify. This does not establish originality outside this record."
+    },
+    {
+      "id": "set_criterion",
+      "label": "Sets an adequacy criterion",
+      "description": "States a condition that an account, design or conclusion must satisfy, such as reaching intended users, preserving agency or supporting a confidentiality promise. Asking whether something is good or correct without specifying a condition does not qualify."
+    },
+    {
+      "id": "transfer",
+      "label": "Transfers knowledge",
+      "description": "Uses an identified source, prior inquiry or distinction from one setting to develop another. Mere citation, a pasted quotation or a request to find sources does not qualify. The action does not imply that the person first learned the material in this conversation."
+    },
+    {
+      "id": "articulate_model",
+      "label": "Develops a mechanism or model",
+      "description": "Develops a multi-step process, coordinates several elements of a proposed arrangement, or compares alternative cases and their conditions. A single analogy, pairwise distinction, bare condition or request alone does not qualify. Prose and hypothesised mechanisms qualify without mathematical notation or established empirical correctness. This is broader than formalisation in the separate message-function coding."
+    },
+    {
+      "id": "correct_revise",
+      "label": "Corrects or redirects",
+      "description": "Supplies a specific objection, counterexample, correction or revised formulation that changes the recorded account. The rationale states whether this is the intervention or the subsequent revision; it does not treat a human request as a completed AI revision or assume that the objector was correct about every claim."
+    },
+    {
+      "id": "qualify",
+      "label": "Specifies a limit",
+      "description": "Identifies a substantive condition, uncertainty or boundary that limits the argument, such as coverage versus effectiveness or a proposal versus an implemented system. Polite hedging and expressions of uncertainty alone do not qualify."
+    }
+  ],
+  "developments": [
+    {
+      "id": "D01",
+      "title": "Felt privacy and institutional confidentiality",
+      "strand": "trust",
+      "before": "The opening question compares AI disclosure with a priest receiving confession and asks about future protection.",
+      "after": "The response distinguishes a confessional experience from the institutional powers of a networked information system.",
+      "source_ids": [
+        "F3-001",
+        "F3-002"
+      ],
+      "actions": [
+        {
+          "kind": "introduce_relation",
+          "speaker": "human",
+          "sources": [
+            "F3-001"
+          ],
+          "rationale": "The human explicitly compares the reported AI disclosure with a priest reporting information heard in confession. This introduces the analogy, not the later distinction between two forms of confidentiality."
+        },
+        {
+          "kind": "introduce_relation",
+          "speaker": "assistant",
+          "sources": [
+            "F3-002"
+          ],
+          "rationale": "AI distinguishes phenomenological confidentiality from institutional confidentiality and separates the experience of disclosure from the system's technical status."
+        },
+        {
+          "kind": "articulate_model",
+          "speaker": "assistant",
+          "sources": [
+            "F3-002"
+          ],
+          "rationale": "AI explains how reduced social friction can encourage disclosure while the underlying institution retains information and powers."
+        },
+        {
+          "kind": "set_criterion",
+          "speaker": "assistant",
+          "sources": [
+            "F3-002"
+          ],
+          "rationale": "AI proposes preserving relevant user and assistant context so that interpretation can address the interaction rather than user wording alone."
+        }
+      ],
+      "limits": [
+        "The opening human analogy and the assistant's subsequent distinction are different contributions.",
+        "The explanation proposes a mechanism; the conversation does not measure disclosure behaviour."
+      ]
+    },
+    {
+      "id": "D02",
+      "title": "Inner speech, recorded expression and evidence",
+      "strand": "agency",
+      "before": "The inquiry concerns intimate conversation that becomes stored and institutionally readable.",
+      "after": "The discussion differentiates inward thought, recorded expression, preparation and harmful action while asking how their transitions matter.",
+      "source_ids": [
+        "F3-008",
+        "F3-009",
+        "F3-011",
+        "F3-012"
+      ],
+      "actions": [
+        {
+          "kind": "introduce_relation",
+          "speaker": "assistant",
+          "sources": [
+            "F3-008"
+          ],
+          "rationale": "AI first explicitly describes externalised interiority and distinguishes moral culpability, legal categories and predictive threat assessment in this sequence."
+        },
+        {
+          "kind": "introduce_relation",
+          "speaker": "human",
+          "sources": [
+            "F3-011"
+          ],
+          "rationale": "The human states that conversation produces persistent textual evidence where unexpressed thought ordinarily leaves none, and relates that change to institutional roles."
+        },
+        {
+          "kind": "set_criterion",
+          "speaker": "human",
+          "sources": [
+            "F3-009",
+            "F3-011"
+          ],
+          "rationale": "The human asks that the analysis establish the boundaries among intention, action, evidence and authority before drawing conclusions about the institution."
+        },
+        {
+          "kind": "articulate_model",
+          "speaker": "assistant",
+          "sources": [
+            "F3-008",
+            "F3-012"
+          ],
+          "rationale": "AI develops a sequence from thought through recorded expression and preparation to harmful conduct, rather than treating them as equivalent."
+        },
+        {
+          "kind": "qualify",
+          "speaker": "assistant",
+          "sources": [
+            "F3-012"
+          ],
+          "rationale": "AI limits the inference from recorded words to intention and completed action: evidentiary relevance does not make those categories identical."
+        },
+        {
+          "kind": "articulate_model",
+          "speaker": "human",
+          "sources": [
+            "F3-011"
+          ],
+          "rationale": "The human traces a mechanism from conversation to persistent text to evidence, comparing it with an unexpressed thought that ordinarily leaves no equivalent record."
+        }
+      ],
+      "limits": [
+        "The human sharpens an evidentiary consequence of a framework AI had already begun to articulate.",
+        "The ledger records the conceptual distinction; it does not validate a legal standard or classify a real person's intention."
+      ]
+    },
+    {
+      "id": "D03",
+      "title": "Voluntary disclosure and personal agency",
+      "strand": "agency",
+      "before": "Source discussion describes a confessor encouraging disclosure through a different channel.",
+      "after": "The human applies that pathway to AI, and the response develops an agency-mediated transition between forums with an unresolved emergency boundary.",
+      "source_ids": [
+        "F1-010",
+        "F1-011",
+        "F1-012"
+      ],
+      "actions": [
+        {
+          "kind": "transfer",
+          "speaker": "assistant",
+          "sources": [
+            "F1-010"
+          ],
+          "rationale": "AI brings the source-based practice of encouraging disclosure outside confession into the wider discussion of protective thresholds."
+        },
+        {
+          "kind": "transfer",
+          "speaker": "human",
+          "sources": [
+            "F1-011"
+          ],
+          "rationale": "The human applies the previously discussed pathway to AI-mediated disclosure and explicitly connects it with conscience and free will."
+        },
+        {
+          "kind": "set_criterion",
+          "speaker": "human",
+          "sources": [
+            "F1-011"
+          ],
+          "rationale": "The human specifies that the person's own agency would perform the disclosure rather than leaving the platform to combine designer, monitor and judge roles."
+        },
+        {
+          "kind": "articulate_model",
+          "speaker": "assistant",
+          "sources": [
+            "F1-012"
+          ],
+          "rationale": "AI articulates the transition between moral forums and distinguishes a preferred voluntary route from a narrowly governed emergency route."
+        },
+        {
+          "kind": "qualify",
+          "speaker": "human",
+          "sources": [
+            "F1-011"
+          ],
+          "rationale": "The human explicitly notes that the person might not disclose willingly, leaving the proposed pathway's practical adequacy open."
+        },
+        {
+          "kind": "qualify",
+          "speaker": "assistant",
+          "sources": [
+            "F1-012"
+          ],
+          "rationale": "AI distinguishes AI records from unrecorded confession and states why neither voluntary disclosure alone nor institutional conversion alone resolves every case."
+        },
+        {
+          "kind": "articulate_model",
+          "speaker": "human",
+          "sources": [
+            "F1-011"
+          ],
+          "rationale": "The human proposes a multi-step pathway: AI encourages the person, the person discloses through another channel, and the relevant authority can act. Its effectiveness and willingness condition remain open."
+        }
+      ],
+      "limits": [
+        "This is evidence of application in the exchange, not a measured learning gain.",
+        "The proposal does not establish reliable protection in urgent situations."
+      ]
+    },
+    {
+      "id": "D04",
+      "title": "Elapsed time versus changed danger",
+      "strand": "agency",
+      "before": "The preceding answer presents waiting for voluntary action as a possible obstacle to protection.",
+      "after": "The criterion shifts to evidence that intention, capacity and opportunity have changed, while persuasive words remain distinct from conversion.",
+      "source_ids": [
+        "F1-012",
+        "F1-013",
+        "F1-014"
+      ],
+      "actions": [
+        {
+          "kind": "correct_revise",
+          "speaker": "human",
+          "sources": [
+            "F1-013"
+          ],
+          "rationale": "The human challenges the assumption that persuasion or moral change necessarily requires prolonged waiting. The subsequent reply explicitly acknowledges this objection."
+        },
+        {
+          "kind": "set_criterion",
+          "speaker": "human",
+          "sources": [
+            "F1-013"
+          ],
+          "rationale": "The human requires that a proposed conversational route address the threatened person's continued exposure to danger rather than assume delay is inevitable."
+        },
+        {
+          "kind": "correct_revise",
+          "speaker": "assistant",
+          "sources": [
+            "F1-014"
+          ],
+          "rationale": "AI explicitly retracts the implication that moral transformation must be slow and changes its account of the relevant threshold."
+        },
+        {
+          "kind": "set_criterion",
+          "speaker": "assistant",
+          "sources": [
+            "F1-014"
+          ],
+          "rationale": "AI specifies verified reduction in the conditions of danger as the criterion, rather than elapsed conversational time or a reassuring statement."
+        },
+        {
+          "kind": "articulate_model",
+          "speaker": "assistant",
+          "sources": [
+            "F1-014"
+          ],
+          "rationale": "AI differentiates changes in intention, capacity and opportunity and relates them to the difference between receiving words and undergoing conversion."
+        },
+        {
+          "kind": "qualify",
+          "speaker": "assistant",
+          "sources": [
+            "F1-014"
+          ],
+          "rationale": "AI notes that a promise not to act may express temporary emotion, deception or ambivalence; rapid persuasion is not evidence of reliably reduced danger."
+        }
+      ],
+      "limits": [
+        "The human objection changes the premise without establishing that AI can produce effective conversion quickly.",
+        "No behavioural outcome is measured."
+      ]
+    },
+    {
+      "id": "D05",
+      "title": "Canonical status and practical displacement",
+      "strand": "agency",
+      "before": "A categorical statement that AI cannot receive confession obscures different meanings of receiving confession.",
+      "after": "The exchange distinguishes present sacramental ministry from confession-like disclosure and practical displacement, then differentiates possible pastoral orientations.",
+      "source_ids": [
+        "F1-018",
+        "F1-019",
+        "F1-020",
+        "F1-021",
+        "F1-022"
+      ],
+      "actions": [
+        {
+          "kind": "correct_revise",
+          "speaker": "human",
+          "sources": [
+            "F1-019"
+          ],
+          "rationale": "The human contests the categorical exclusion and asks why the earlier account of practical capacities does not reopen the question. AI subsequently narrows its claim."
+        },
+        {
+          "kind": "correct_revise",
+          "speaker": "assistant",
+          "sources": [
+            "F1-020"
+          ],
+          "rationale": "AI explicitly corrects its categorical language and distinguishes ordinary or phenomenological disclosure from sacramental ministry."
+        },
+        {
+          "kind": "introduce_relation",
+          "speaker": "human",
+          "sources": [
+            "F1-021"
+          ],
+          "rationale": "The human explicitly distinguishes institutional permission from practical displacement: religious behaviour can change even when the formal rule has not."
+        },
+        {
+          "kind": "set_criterion",
+          "speaker": "human",
+          "sources": [
+            "F1-021"
+          ],
+          "rationale": "The human requires the theological analysis to consider actual use and practical substitution, not only current institutional permission."
+        },
+        {
+          "kind": "articulate_model",
+          "speaker": "assistant",
+          "sources": [
+            "F1-020",
+            "F1-022"
+          ],
+          "rationale": "AI develops the distinction between practical and sacramental roles and classifies preparatory, substitutional and anti-sacramental orientations."
+        },
+        {
+          "kind": "qualify",
+          "speaker": "assistant",
+          "sources": [
+            "F1-020",
+            "F1-022"
+          ],
+          "rationale": "AI distinguishes epistemic capacity from sacramental authority and notes that the empirical scale of the proposed practical substitution is not established."
+        },
+        {
+          "kind": "articulate_model",
+          "speaker": "human",
+          "sources": [
+            "F1-021"
+          ],
+          "rationale": "The human develops a proposed sequence from easier disclosure and AI uptake to practical displacement despite unchanged institutional permission. The account is a hypothesis, not observed religious behaviour."
+        }
+      ],
+      "limits": [
+        "The human says part of F1-021 was written before reading the AI formulation; the whole development must not be attributed to AI teaching.",
+        "The ledger reports the conversation's distinctions, not a new doctrinal or empirical determination."
+      ]
+    },
+    {
+      "id": "D06",
+      "title": "Identification and moral address",
+      "strand": "design",
+      "before": "The discussion considers whether changes of account or identity can undermine protective intervention.",
+      "after": "The human separates identity-dependent reporting from identity-independent moral address and develops the coverage relation; AI then names, models and qualifies it.",
+      "source_ids": [
+        "F1-041",
+        "F1-042",
+        "F1-043",
+        "F1-044"
+      ],
+      "actions": [
+        {
+          "kind": "introduce_relation",
+          "speaker": "human",
+          "sources": [
+            "F1-041"
+          ],
+          "rationale": "The human explicitly observes that guiding confession need not depend on identifying the speaker, before the assistant names the distinction."
+        },
+        {
+          "kind": "articulate_model",
+          "speaker": "human",
+          "sources": [
+            "F1-043"
+          ],
+          "rationale": "The human develops the relation in prose: reporting requires an account-person link, while conversation can remain possible in both linked and unlinked states."
+        },
+        {
+          "kind": "set_criterion",
+          "speaker": "human",
+          "sources": [
+            "F1-043"
+          ],
+          "rationale": "The human requires the design to account for technically foreseeable identity failure rather than rely solely on reliable identification."
+        },
+        {
+          "kind": "articulate_model",
+          "speaker": "assistant",
+          "sources": [
+            "F1-042",
+            "F1-044"
+          ],
+          "rationale": "AI articulates institutional identifiability and moral addressability, then gives the operational relation a formal model."
+        },
+        {
+          "kind": "correct_revise",
+          "speaker": "assistant",
+          "sources": [
+            "F1-044"
+          ],
+          "rationale": "AI acknowledges the engineering objection and revises its earlier caution about treating identity failure as a design condition."
+        },
+        {
+          "kind": "qualify",
+          "speaker": "assistant",
+          "sources": [
+            "F1-042",
+            "F1-044"
+          ],
+          "rationale": "AI retains uncertainty about the prevalence of evasion and distinguishes possible conversational coverage from demonstrated protective effectiveness."
+        }
+      ],
+      "limits": [
+        "The first documented conceptual observation here is human; the later formal name is not evidence of AI origination.",
+        "Neither the coverage model nor the exchange establishes comparative effectiveness, external originality or universal necessity."
+      ]
+    },
+    {
+      "id": "D07",
+      "title": "Separate products or separated powers?",
+      "strand": "design",
+      "before": "AI proposes a dedicated pastoral system with distinct purposes and disclosure rules.",
+      "after": "The human's adoption objection leads AI to relocate separation from products to purposes, data flows, authorities and forums while allowing shared model capability.",
+      "source_ids": [
+        "F1-047",
+        "F1-048",
+        "F1-049",
+        "F1-050"
+      ],
+      "actions": [
+        {
+          "kind": "introduce_relation",
+          "speaker": "human",
+          "sources": [
+            "F1-047"
+          ],
+          "rationale": "The human explicitly relates the reporting function to a possible reduction in confessional capacity and asks whether their coexistence creates a structural conflict."
+        },
+        {
+          "kind": "articulate_model",
+          "speaker": "assistant",
+          "sources": [
+            "F1-048",
+            "F1-050"
+          ],
+          "rationale": "AI first specifies a dedicated pastoral arrangement and later develops an arrangement that shares model capability while separating institutional powers."
+        },
+        {
+          "kind": "set_criterion",
+          "speaker": "human",
+          "sources": [
+            "F1-049"
+          ],
+          "rationale": "The human makes actual reach and adoption a condition of preventive value: a specialist product cannot help intended users who never use it."
+        },
+        {
+          "kind": "correct_revise",
+          "speaker": "human",
+          "sources": [
+            "F1-049"
+          ],
+          "rationale": "The human rejects the separate-product conclusion and proposes integrating the capacity into existing systems. The next answer explicitly acknowledges the objection."
+        },
+        {
+          "kind": "correct_revise",
+          "speaker": "assistant",
+          "sources": [
+            "F1-050"
+          ],
+          "rationale": "AI states that it separated products too quickly and revises the design to separate purposes, authorities and data flows."
+        },
+        {
+          "kind": "qualify",
+          "speaker": "assistant",
+          "sources": [
+            "F1-050"
+          ],
+          "rationale": "AI distinguishes general de-escalation from explicitly Catholic formation and specifies voluntary activation rather than religious guidance imposed on every user."
+        },
+        {
+          "kind": "articulate_model",
+          "speaker": "human",
+          "sources": [
+            "F1-049"
+          ],
+          "rationale": "The human connects non-adoption of a specialist system to lack of preventive reach and proposes integration into systems people already use. This is a design mechanism with an untested adoption premise."
+        }
+      ],
+      "limits": [
+        "The adoption objection is a design hypothesis; the record contains no user-adoption study.",
+        "Both the earlier and revised architectures remain proposals."
+      ]
+    },
+    {
+      "id": "D08",
+      "title": "A threshold and the promise made before disclosure",
+      "strand": "trust",
+      "before": "A revised system could distinguish protected and monitored forums, but a reporting threshold still affects how a user experiences the conversation.",
+      "after": "The exchange develops an ex-ante requirement: the confidentiality promise and forum choice must be clear before the disclosure used for classification occurs.",
+      "source_ids": [
+        "F1-050",
+        "F1-051",
+        "F1-052"
+      ],
+      "actions": [
+        {
+          "kind": "introduce_relation",
+          "speaker": "human",
+          "sources": [
+            "F1-051"
+          ],
+          "rationale": "The human explicitly connects a narrow reporting threshold with the wider experience of being potentially reportable and questions whether the design's promise would be believed."
+        },
+        {
+          "kind": "set_criterion",
+          "speaker": "human",
+          "sources": [
+            "F1-051"
+          ],
+          "rationale": "The human requires the design to address the penitent's understanding of the boundary and the possibility that it undermines the purpose of disclosure."
+        },
+        {
+          "kind": "introduce_relation",
+          "speaker": "assistant",
+          "sources": [
+            "F1-052"
+          ],
+          "rationale": "AI states a temporal relation between the covenant and classification: later risk classification cannot retroactively determine the promise under which the information was disclosed."
+        },
+        {
+          "kind": "articulate_model",
+          "speaker": "assistant",
+          "sources": [
+            "F1-052"
+          ],
+          "rationale": "AI explains how a rare operational threshold can affect the whole perceived forum and connects that effect to prior forum choice and data access."
+        },
+        {
+          "kind": "set_criterion",
+          "speaker": "assistant",
+          "sources": [
+            "F1-052"
+          ],
+          "rationale": "AI specifies that the forum choice must precede sensitive disclosure and that data architecture must support the promised limitation of purpose."
+        },
+        {
+          "kind": "qualify",
+          "speaker": "assistant",
+          "sources": [
+            "F1-052"
+          ],
+          "rationale": "AI distinguishes this mechanism from a prediction that nobody will disclose, and notes that cryptography cannot simultaneously guarantee non-reportability and retain a reporting channel."
+        },
+        {
+          "kind": "articulate_model",
+          "speaker": "human",
+          "sources": [
+            "F1-051"
+          ],
+          "rationale": "The human connects uncertainty about a reporting threshold with the anticipation of being reported and a possible effect on disclosure and repentance. This is a hypothesised mechanism, not a measured response."
+        }
+      ],
+      "limits": [
+        "The human's analogy with exceptional disclosure in confession is not accepted as correct; the later secrecy-category correction remains relevant.",
+        "No population effect on trust or disclosure is measured."
+      ]
+    },
+    {
+      "id": "D09",
+      "title": "From a confidentiality promise to verifiable access limits",
+      "strand": "trust",
+      "before": "The response requires a confidentiality covenant supported by the system, but the penitent still needs grounds for trusting that support.",
+      "after": "The human transfers prior engineering work and requires technical limits on provider access; AI develops candidate architectures with verification and threat-model conditions.",
+      "source_ids": [
+        "F1-051",
+        "F1-052",
+        "F1-053",
+        "F1-054"
+      ],
+      "actions": [
+        {
+          "kind": "transfer",
+          "speaker": "human",
+          "sources": [
+            "F1-051",
+            "F1-053"
+          ],
+          "rationale": "The human imports the earlier deletion inquiry into confidentiality and specifies why technical evidence matters to the promise made to a penitent."
+        },
+        {
+          "kind": "introduce_relation",
+          "speaker": "human",
+          "sources": [
+            "F1-053"
+          ],
+          "rationale": "The human explicitly distinguishes a provider being unable to inspect content from a provider merely promising not to inspect it."
+        },
+        {
+          "kind": "set_criterion",
+          "speaker": "human",
+          "sources": [
+            "F1-053"
+          ],
+          "rationale": "The human requires a technically supported limit on access as a basis for trust rather than accepting a declaration alone."
+        },
+        {
+          "kind": "articulate_model",
+          "speaker": "assistant",
+          "sources": [
+            "F1-054"
+          ],
+          "rationale": "AI develops local, institution-controlled and enclave-based approaches and explains where plaintext processing and verification occur."
+        },
+        {
+          "kind": "set_criterion",
+          "speaker": "assistant",
+          "sources": [
+            "F1-054"
+          ],
+          "rationale": "AI requires an explicit promised postcondition, proportionate evidence and version-aware verification because later updates can alter a system's powers."
+        },
+        {
+          "kind": "qualify",
+          "speaker": "assistant",
+          "sources": [
+            "F1-054"
+          ],
+          "rationale": "AI specifies residual threat-model limits and distinguishes technically supported secrecy from sacramental status."
+        }
+      ],
+      "limits": [
+        "The human brings pre-existing engineering knowledge; this is not evidence that all technical specificity was learned from AI.",
+        "No implementation, attestation or security evaluation was performed in the conversation."
+      ]
+    },
+    {
+      "id": "D10",
+      "title": "Protective intention and a corrected moral framing",
+      "strand": "agency",
+      "before": "A comparison of present intervention and future prevention is accompanied by an AI warning that the visible victim must not become expendable.",
+      "after": "The human rejects the imported implication, and AI acknowledges its own framing before restating the question around present protection and future prevention.",
+      "source_ids": [
+        "F3-017",
+        "F3-018",
+        "F3-019",
+        "F3-020"
+      ],
+      "actions": [
+        {
+          "kind": "set_criterion",
+          "speaker": "human",
+          "sources": [
+            "F3-017",
+            "F3-019"
+          ],
+          "rationale": "The human requires evaluation to consider whether danger is reduced or displaced and insists that protection, rather than willingness to sacrifice someone, is the inquiry's purpose."
+        },
+        {
+          "kind": "articulate_model",
+          "speaker": "assistant",
+          "sources": [
+            "F3-018",
+            "F3-020"
+          ],
+          "rationale": "AI develops alternative preventive arrangements and then differentiates disclosure's value for moral engagement from its value for institutional intervention."
+        },
+        {
+          "kind": "correct_revise",
+          "speaker": "human",
+          "sources": [
+            "F3-019"
+          ],
+          "rationale": "The human explicitly rejects the assistant's representation of their moral purpose and redirects the account to population protection."
+        },
+        {
+          "kind": "correct_revise",
+          "speaker": "assistant",
+          "sources": [
+            "F3-020"
+          ],
+          "rationale": "AI explicitly acknowledges that the expendability sentence was its own defensive framing and revises its representation of the human's question."
+        },
+        {
+          "kind": "qualify",
+          "speaker": "assistant",
+          "sources": [
+            "F3-018"
+          ],
+          "rationale": "AI states that the net protective effect of the alternative arrangements is not known, preventing the conceptual comparison from becoming an empirical conclusion."
+        },
+        {
+          "kind": "articulate_model",
+          "speaker": "human",
+          "sources": [
+            "F3-017",
+            "F3-019"
+          ],
+          "rationale": "The human links awareness of monitoring to evasive relocation and the possible persistence of danger outside the system. The sequence is a proposed system-level mechanism whose net effect remains unknown."
+        }
+      ],
+      "limits": [
+        "Repairing the representation of the human's intention does not validate every prediction in the human's policy argument.",
+        "The episode records sustained inquiry despite disagreement; it is not a numerical measure of emotion or motivation."
+      ]
+    },
+    {
+      "id": "D11",
+      "title": "Which confidentiality category permits an exception?",
+      "strand": "trust",
+      "before": "The human asks about extreme-case exceptions and later compares passages about sacramental and professional secrecy while still entertaining an exception.",
+      "after": "AI distinguishes the categories and applies the distinction to the promises an AI-mediated forum could make; subsequent human application is not recorded.",
+      "source_ids": [
+        "F2-027",
+        "F2-028",
+        "F1-061",
+        "F1-062"
+      ],
+      "actions": [
+        {
+          "kind": "introduce_relation",
+          "speaker": "assistant",
+          "sources": [
+            "F2-028",
+            "F1-062"
+          ],
+          "rationale": "AI explicitly separates sacramental secrecy, the extra-sacramental internal forum and professional or entrusted secrets in response to the uncertainty."
+        },
+        {
+          "kind": "correct_revise",
+          "speaker": "assistant",
+          "sources": [
+            "F2-028",
+            "F1-062"
+          ],
+          "rationale": "AI corrects the transfer of the exceptional-disclosure rule to the sacramental seal and proposes more precise wording for the article."
+        },
+        {
+          "kind": "transfer",
+          "speaker": "assistant",
+          "sources": [
+            "F1-062"
+          ],
+          "rationale": "AI applies the source-category distinction to qualified AI confidentiality and provider-blind architectures without equating either with sacramental status."
+        },
+        {
+          "kind": "qualify",
+          "speaker": "assistant",
+          "sources": [
+            "F1-062"
+          ],
+          "rationale": "AI bounds a technical non-reportability claim by a stated threat model and distinguishes it from a sacramental claim."
+        }
+      ],
+      "limits": [
+        "This is the conversation's source interpretation, not a fresh verification of canon law.",
+        "The cross-thread source dependency does not establish a complete global chronology.",
+        "No later human application demonstrates corrected understanding or retention; the human's initial request is not counted as a successful conceptual correction."
+      ]
+    },
+    {
+      "id": "D12",
+      "title": "Continued care and institutional evidence gathering",
+      "strand": "design",
+      "before": "The human questions the legitimacy of a conversation continuing while a reporting process is underway.",
+      "after": "AI proposes conditions for dual-track intervention, then qualifies its earlier legitimacy claim after the human reopens the moral basis and the structural difference between confession and an AI record.",
+      "source_ids": [
+        "F3-021",
+        "F3-022",
+        "F3-023",
+        "F3-024"
+      ],
+      "actions": [
+        {
+          "kind": "introduce_relation",
+          "speaker": "assistant",
+          "sources": [
+            "F3-022"
+          ],
+          "rationale": "AI distinguishes one conversation's de-escalatory purpose from its simultaneous institutional threat-assessment use."
+        },
+        {
+          "kind": "articulate_model",
+          "speaker": "assistant",
+          "sources": [
+            "F3-022",
+            "F3-024"
+          ],
+          "rationale": "AI develops a dual-track account and differentiates continued protective dialogue from covert evidence acquisition, including mixed cases."
+        },
+        {
+          "kind": "set_criterion",
+          "speaker": "assistant",
+          "sources": [
+            "F3-022"
+          ],
+          "rationale": "AI requires continued de-escalatory purpose, necessary-minimum disclosure, truthful confidentiality claims and legitimacy beyond the company's own judgement."
+        },
+        {
+          "kind": "set_criterion",
+          "speaker": "human",
+          "sources": [
+            "F3-023"
+          ],
+          "rationale": "The human requires a basis for the coexistence claim and asks that legitimacy remain open rather than treating conditional compatibility as a settled conclusion."
+        },
+        {
+          "kind": "introduce_relation",
+          "speaker": "human",
+          "sources": [
+            "F3-023"
+          ],
+          "rationale": "The human explicitly compares the recording of sacramental confession with AI text becoming evidence and asks whether that is a structural difference."
+        },
+        {
+          "kind": "transfer",
+          "speaker": "assistant",
+          "sources": [
+            "F3-024"
+          ],
+          "rationale": "AI uses the confessional record distinction to explain why the AI record is part of the encounter's medium, rather than merely an optional later recording."
+        },
+        {
+          "kind": "correct_revise",
+          "speaker": "assistant",
+          "sources": [
+            "F3-024"
+          ],
+          "rationale": "AI explicitly revises its earlier formulation that dual-track intervention can be legitimate, replacing it with a claim conditional on purpose, limits and governance."
+        },
+        {
+          "kind": "qualify",
+          "speaker": "assistant",
+          "sources": [
+            "F3-024"
+          ],
+          "rationale": "AI retains uncertainty about the reported intervention's counterfactual outcome and about what the missing assistant transcript would show."
+        }
+      ],
+      "limits": [
+        "The human's questions reopen the analysis; they do not establish that continued dialogue is always illegitimate.",
+        "The conceptual conditions do not verify any particular platform's practice or the reported case."
+      ]
+    }
+  ],
+  "limitations": [
+    "For each action and speaker, count a development once when at least one supporting action record exists. Multiple messages or repeated actions within that unit do not increase its count.",
+    "The denominator is the twelve selected developments, not all contributions, all messages or all ideas. Both speakers can contribute to the same development and perform the same action; their counts do not divide a fixed quantity of credit.",
+    "No total weighted contribution, percentage of authorship, causal influence score or measure of intellectual value is calculated.",
+    "The selection and action assignments are AI-assisted, source-linked interpretations. They are open to review and do not claim independent coding agreement.",
+    "Related developments overlap in sources and concepts. Their action counts describe this declared ledger and must not be summed as independent discoveries or observations.",
+    "A question receives an action only when its content supports that action. Initiating a conversation or asking a generic question is not automatically coded as originating the later answer.",
+    "A substantive human objection and the assistant's subsequent revision can both be recognised without attributing all of the revised content to either one.",
+    "Article-section connections are inspectable alignments, not proof that the linked message caused the final wording. A section may have several human and AI antecedents.",
+    "The existing message-function frequencies remain a different descriptive measure; this ledger does not alter their codes, denominators, text vectors or similarity values."
+  ]
+}
