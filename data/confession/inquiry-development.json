@@ -1,0 +1,2016 @@
+{
+  "schema_version": 1,
+  "scope": "A selected, source-linked inventory of substantive contributions within the three public conversation threads. The units are bounded propositions or research decisions, not all messages, words, ideas or intellectual work.",
+  "selection_rule": "Select identifiable contributions that open or redirect a substantive question, supply a relationship or criterion, or make a consequential elaboration or correction. Include human and assistant contributions, contested proposals, and terminal contributions without observable uptake. Group repeated formulations of the same proposition within one unit; separate a later formalisation, qualification or design change when its work differs. Generic praise, bare requests for explanation, routine formatting and copied quotations are not new conceptual contributions. This is an interpretive selected inventory, not a random sample or exhaustive census.",
+  "limitations": [
+    "All annotations are provisional and AI-assisted; no independent human coding agreement is claimed.",
+    "First documented formulation is local to the supplied record and bounded branch, not proof of external originality. Existing cross-thread order remains provisional unless a dependency is explicit.",
+    "A response, acceptance, article appearance or high uptake count does not prove truth, quality, learning, emotional intensity or causal influence.",
+    "Observed follow-up means a later relevant interlocutor contribution creates an opportunity for uptake; none_in_record and uncertain are excluded from uptake-rate denominators. Same-speaker elaboration alone does not establish interlocutor uptake.",
+    "Outcome labels may overlap. Each contribution counts at most once for each outcome regardless of the number of supporting messages. Counts are not shares of authorship.",
+    "Article links require an inspectable proposition match and remain interpretive. They are not obtained by source-ID overlap alone and do not confer sole ownership of the final passage.",
+    "The underlying public excerpts are lightly edited or selected. Excerpting, phase boundaries and selection of bounded contributions can affect the counts.",
+    "Dialogue roles affect the opportunity for uptake: the assistant usually answers a human question, while the human may redirect an assistant answer. Even with the same coding rules, rates do not compare equal-opportunity capacities of human and AI."
+  ],
+  "direction_kinds": [
+    {
+      "id": "new_question",
+      "label": "Opens a substantive question",
+      "description": "Introduces a specified problem or research question in the bounded branch, rather than a generic request for more explanation. New means documented here, not new to the field."
+    },
+    {
+      "id": "new_relation",
+      "label": "Introduces a relationship",
+      "description": "Makes a substantive relation or distinction explicit in this branch. An interrogative sentence may qualify; later naming alone does not create a second origin."
+    },
+    {
+      "id": "new_criterion",
+      "label": "Introduces an assessment condition",
+      "description": "Specifies a condition that an argument or proposal should meet. The condition may itself remain contested; this is not a validity score."
+    },
+    {
+      "id": "reframe",
+      "label": "Redirects the inquiry",
+      "description": "Changes the problem, comparison, proposed arrangement or chosen research objective, with the prior context identified."
+    },
+    {
+      "id": "reopen",
+      "label": "Returns with a new issue",
+      "description": "Revisits an earlier problem with a further question, test, distinction or condition rather than merely repeating a request."
+    }
+  ],
+  "outcome_kinds": [
+    {
+      "id": "accepted",
+      "label": "Explicitly accepted",
+      "description": "A later interlocutor explicitly accepts or selects the particular proposition or research direction. Generic praise is not enough; acceptance does not establish correctness."
+    },
+    {
+      "id": "developed",
+      "label": "Developed or applied",
+      "description": "A later interlocutor uses the particular proposition, distinction, criterion or objection in a further explanation, comparison, proposal or research step. A reply on the same topic is insufficient."
+    },
+    {
+      "id": "qualified",
+      "label": "Qualified",
+      "description": "A later interlocutor supplies a limit, condition or evidentiary boundary that changes the scope of the contribution."
+    },
+    {
+      "id": "revision",
+      "label": "Prompts a recorded revision",
+      "description": "A later response visibly changes an earlier formulation or arrangement in relation to the intervention. This is a documented process interpretation, not an experimental causal estimate or proof the intervention was wholly correct."
+    },
+    {
+      "id": "challenged",
+      "label": "Challenged",
+      "description": "A later interlocutor explicitly contests the proposition, premise or proposed arrangement. Challenge can itself be productive and is not a negative contribution score."
+    }
+  ],
+  "contributions": [
+    {
+      "id": "C01",
+      "label": "A confessional analogy opens a protection question",
+      "speaker": "human",
+      "source_ids": [
+        "F3-001"
+      ],
+      "proposition": "The reported disclosure case raises a confessional analogy and a question about future user behaviour and protection.",
+      "evidence": [
+        {
+          "source": "F3-001",
+          "quote": "Is it really an AI version of the question about a priest reporting what he hears in confession?"
+        }
+      ],
+      "direction_kinds": [
+        "new_question",
+        "new_relation"
+      ],
+      "context_sources": [],
+      "followup": {
+        "status": "observed",
+        "source_ids": [
+          "F3-002"
+        ],
+        "rationale": "The later cited interlocutor contribution addresses this specific proposition or proposed direction; uptake is coded separately below."
+      },
+      "outcomes": [
+        {
+          "kind": "developed",
+          "source_ids": [
+            "F3-002"
+          ],
+          "rationale": "The assistant develops the analogy by distinguishing experienced privacy from the institution’s actual information powers."
+        }
+      ],
+      "article_links": [
+        {
+          "section_id": "A1-S03",
+          "relationship": "transformed",
+          "rationale": "The article retains the analogy as an affordance while distinguishing it from a corresponding covenant."
+        }
+      ],
+      "limits": "This records a documented contribution and subsequent use within the selected archive, not originality beyond it or independent confirmation of its truth."
+    },
+    {
+      "id": "C02",
+      "label": "Experienced privacy differs from institutional confidentiality",
+      "speaker": "assistant",
+      "source_ids": [
+        "F3-002"
+      ],
+      "proposition": "A conversational experience resembling confession does not establish an institutionally protected forum.",
+      "evidence": [
+        {
+          "source": "F3-002",
+          "quote": "That difference between phenomenological confidentiality and institutional confidentiality is, I think, one of the central ethical problems of conversational AI."
+        }
+      ],
+      "direction_kinds": [
+        "new_relation"
+      ],
+      "context_sources": [
+        "F3-001"
+      ],
+      "followup": {
+        "status": "observed",
+        "source_ids": [
+          "F3-003"
+        ],
+        "rationale": "The later cited interlocutor contribution addresses this specific proposition or proposed direction; uptake is coded separately below."
+      },
+      "outcomes": [
+        {
+          "kind": "developed",
+          "source_ids": [
+            "F3-003"
+          ],
+          "rationale": "The human takes the disclosure risk into a concrete hypothesis about how publicity could change subsequent behaviour."
+        }
+      ],
+      "article_links": [
+        {
+          "section_id": "A1-S03",
+          "relationship": "retained",
+          "rationale": "The distinction is retained in the article’s confessional-affordance-without-covenant formulation."
+        }
+      ],
+      "limits": "This records a documented contribution and subsequent use within the selected archive, not originality beyond it or independent confirmation of its truth."
+    },
+    {
+      "id": "C03",
+      "label": "Protection must consider adaptation after publicity",
+      "speaker": "human",
+      "source_ids": [
+        "F3-003"
+      ],
+      "proposition": "If awareness of reporting changes how people disclose, danger may move beyond the visible system rather than disappear.",
+      "evidence": [
+        {
+          "source": "F3-003",
+          "quote": "Perhaps this will work only once? After that, perhaps they will try to hide it and still do the same thing; then this mechanism will fail, and the people who really need protection will lose it."
+        }
+      ],
+      "direction_kinds": [
+        "new_criterion",
+        "reframe"
+      ],
+      "context_sources": [
+        "F3-002"
+      ],
+      "followup": {
+        "status": "observed",
+        "source_ids": [
+          "F3-014",
+          "F3-018"
+        ],
+        "rationale": "The later cited interlocutor contribution addresses this specific proposition or proposed direction; uptake is coded separately below."
+      },
+      "outcomes": [
+        {
+          "kind": "developed",
+          "source_ids": [
+            "F3-014",
+            "F3-018"
+          ],
+          "rationale": "The assistant later frames disclosure and prevention as a feedback problem and distinguishes multiple preventive architectures."
+        },
+        {
+          "kind": "qualified",
+          "source_ids": [
+            "F3-014",
+            "F3-018"
+          ],
+          "rationale": "The assistant keeps the scale and net effect of the proposed adaptation mechanism open to empirical investigation."
+        }
+      ],
+      "article_links": [
+        {
+          "section_id": "A1-S06",
+          "relationship": "transformed",
+          "rationale": "The proposed adaptation mechanism becomes part of a feedback account rather than a universal prediction."
+        },
+        {
+          "section_id": "A1-S27",
+          "relationship": "qualified",
+          "rationale": "The article makes disclosure displacement one outcome for future research, not an established net harm."
+        }
+      ],
+      "limits": "The original claim is a hypothesis; no prevalence or population-level protective effect is measured. The later response follows intervening discussion and is a documented thematic development rather than proof of a single causal trigger."
+    },
+    {
+      "id": "C04",
+      "label": "Missing replies do not establish concealment",
+      "speaker": "assistant",
+      "source_ids": [
+        "F3-004"
+      ],
+      "proposition": "The absence of assistant replies warrants an evidentiary question rather than an allegation of deliberate concealment.",
+      "evidence": [
+        {
+          "source": "F3-004",
+          "quote": "But until we see the actual responses, neither ‘ChatGPT behaved perfectly’ nor ‘OpenAI is hiding incriminating replies’ is warranted."
+        }
+      ],
+      "direction_kinds": [
+        "new_criterion"
+      ],
+      "context_sources": [
+        "F3-003"
+      ],
+      "followup": {
+        "status": "observed",
+        "source_ids": [
+          "F3-005"
+        ],
+        "rationale": "The later cited interlocutor contribution addresses this specific proposition or proposed direction; uptake is coded separately below."
+      },
+      "outcomes": [
+        {
+          "kind": "developed",
+          "source_ids": [
+            "F3-005"
+          ],
+          "rationale": "The human asks for the original history and investigates what kinds of response might explain continued conversation."
+        }
+      ],
+      "article_links": [
+        {
+          "section_id": "A1-S09",
+          "relationship": "retained",
+          "rationale": "The article preserves the need for conversational context without treating absence as proof of wrongdoing."
+        }
+      ],
+      "limits": "The human requests evidence in the next turn but later repeats suspicion in F3-015; this does not establish lasting acceptance of the correction."
+    },
+    {
+      "id": "C05",
+      "label": "Refusal can preserve conversational engagement",
+      "speaker": "assistant",
+      "source_ids": [
+        "F3-006"
+      ],
+      "proposition": "Refusing harmful assistance and ending the interpersonal-seeming exchange are different actions.",
+      "evidence": [
+        {
+          "source": "F3-006",
+          "quote": "That is a refusal of harmful assistance. But it is not conversational rejection."
+        }
+      ],
+      "direction_kinds": [
+        "new_relation"
+      ],
+      "context_sources": [
+        "F3-005"
+      ],
+      "followup": {
+        "status": "observed",
+        "source_ids": [
+          "F3-009"
+        ],
+        "rationale": "The human later asks whether AI can support conversion, providing a related response opportunity, but no explicit use of the refusal-versus-conversational-rejection distinction is visible in that selected passage."
+      },
+      "outcomes": [],
+      "article_links": [],
+      "limits": "A later conversion question does not by itself demonstrate uptake of this precise distinction. No claim is made that the actual reported assistant responses have been recovered."
+    },
+    {
+      "id": "C06",
+      "label": "Inner speech becomes an institutional object",
+      "speaker": "assistant",
+      "source_ids": [
+        "F3-008"
+      ],
+      "proposition": "Intimate speech can remain experientially private while becoming stored and machine-readable; moral culpability, law and risk prediction differ.",
+      "evidence": [
+        {
+          "source": "F3-008",
+          "quote": "They remain phenomenologically intimate—the person may feel that they are ‘thinking aloud’—while simultaneously becoming externalized, stored, machine-readable data."
+        }
+      ],
+      "direction_kinds": [
+        "new_relation"
+      ],
+      "context_sources": [
+        "F3-007"
+      ],
+      "followup": {
+        "status": "observed",
+        "source_ids": [
+          "F3-009",
+          "F3-011"
+        ],
+        "rationale": "The later cited interlocutor contribution addresses this specific proposition or proposed direction; uptake is coded separately below."
+      },
+      "outcomes": [
+        {
+          "kind": "developed",
+          "source_ids": [
+            "F3-009",
+            "F3-011"
+          ],
+          "rationale": "The human asks about intention, action, institutional roles and the evidentiary consequence of recording words."
+        }
+      ],
+      "article_links": [
+        {
+          "section_id": "A1-S07",
+          "relationship": "retained",
+          "rationale": "The article retains externalised interiority, although its first-person narration does not establish human origination."
+        },
+        {
+          "section_id": "A1-S08",
+          "relationship": "transformed",
+          "rationale": "The record-to-evidence relation becomes a fuller interpretive chain."
+        }
+      ],
+      "limits": "This records a documented contribution and subsequent use within the selected archive, not originality beyond it or independent confirmation of its truth."
+    },
+    {
+      "id": "C07",
+      "label": "Textual persistence changes the evidentiary situation",
+      "speaker": "human",
+      "source_ids": [
+        "F3-011"
+      ],
+      "proposition": "The human distinguishes unexpressed thought from the durable textual evidence created during AI conversation.",
+      "evidence": [
+        {
+          "source": "F3-011",
+          "quote": "Somebody can think a bad thing and usually there is no evidence, but when chatting with AI, there naturally is, right?"
+        }
+      ],
+      "direction_kinds": [
+        "new_relation",
+        "new_criterion"
+      ],
+      "context_sources": [
+        "F3-008",
+        "F3-009",
+        "F3-010"
+      ],
+      "followup": {
+        "status": "observed",
+        "source_ids": [
+          "F3-012"
+        ],
+        "rationale": "The later cited interlocutor contribution addresses this specific proposition or proposed direction; uptake is coded separately below."
+      },
+      "outcomes": [
+        {
+          "kind": "developed",
+          "source_ids": [
+            "F3-012"
+          ],
+          "rationale": "The assistant develops the chain from thought to recorded expression, preparation and action."
+        },
+        {
+          "kind": "qualified",
+          "source_ids": [
+            "F3-012"
+          ],
+          "rationale": "The response distinguishes evidence of intention from intention and from a completed harmful act."
+        }
+      ],
+      "article_links": [
+        {
+          "section_id": "A1-S08",
+          "relationship": "transformed",
+          "rationale": "The article develops the observation into an interpretive chain through institutional actors."
+        }
+      ],
+      "limits": "This records a documented contribution and subsequent use within the selected archive, not originality beyond it or independent confirmation of its truth."
+    },
+    {
+      "id": "C08",
+      "label": "Preventive design must consider moral change",
+      "speaker": "human",
+      "source_ids": [
+        "F3-013"
+      ],
+      "proposition": "The human connects an already developing prevention-through-conversion question to the biblical Saul-to-Paul comparison and tests the problem through a trolley analogy.",
+      "evidence": [
+        {
+          "source": "F3-013",
+          "quote": "Instead of policing the person, choose actively to convert them, to make Saul into Paul—and perhaps save more people that way?"
+        }
+      ],
+      "direction_kinds": [
+        "new_relation",
+        "reframe"
+      ],
+      "context_sources": [
+        "F3-009",
+        "F3-010",
+        "F3-012"
+      ],
+      "followup": {
+        "status": "observed",
+        "source_ids": [
+          "F3-014"
+        ],
+        "rationale": "The later cited interlocutor contribution addresses this specific proposition or proposed direction; uptake is coded separately below."
+      },
+      "outcomes": [
+        {
+          "kind": "developed",
+          "source_ids": [
+            "F3-014"
+          ],
+          "rationale": "The assistant develops a redesign question: protecting the endangered person while preserving opportunities for reconsideration and help."
+        },
+        {
+          "kind": "challenged",
+          "source_ids": [
+            "F3-014"
+          ],
+          "rationale": "The assistant challenges the human’s accompanying trolley analogy because the policy can change future behaviour."
+        }
+      ],
+      "article_links": [
+        {
+          "section_id": "A1-S06",
+          "relationship": "transformed",
+          "rationale": "The article replaces a fixed binary choice with a dynamic design problem."
+        },
+        {
+          "section_id": "A1-S16",
+          "relationship": "transformed",
+          "rationale": "The inquiry continues into active conversion-oriented safety and its responsibilities."
+        }
+      ],
+      "limits": "This extends a conversion question already present in F3-009 and F3-010; it is not coded as first invention of conversion. The proposed effectiveness remains untested."
+    },
+    {
+      "id": "C09",
+      "label": "The problem involves feedback and redesign",
+      "speaker": "assistant",
+      "source_ids": [
+        "F3-014"
+      ],
+      "proposition": "An intervention changes the conditions of subsequent decisions, so the ethical inquiry can seek a redesigned arrangement rather than accept a fixed two-track choice.",
+      "evidence": [
+        {
+          "source": "F3-014",
+          "quote": "Your problem is much harder because the decision changes the system itself."
+        }
+      ],
+      "direction_kinds": [
+        "reframe",
+        "new_relation"
+      ],
+      "context_sources": [
+        "F3-013"
+      ],
+      "followup": {
+        "status": "observed",
+        "source_ids": [
+          "F3-017"
+        ],
+        "rationale": "The later cited interlocutor contribution addresses this specific proposition or proposed direction; uptake is coded separately below."
+      },
+      "outcomes": [
+        {
+          "kind": "developed",
+          "source_ids": [
+            "F3-017"
+          ],
+          "rationale": "The human asks how alternative preventive possibilities should be compared and measured, and where danger may be transferred."
+        }
+      ],
+      "article_links": [
+        {
+          "section_id": "A1-S06",
+          "relationship": "retained",
+          "rationale": "The article explicitly retains the correction from a fixed trolley analogy to systemic feedback."
+        }
+      ],
+      "limits": "This records a documented contribution and subsequent use within the selected archive, not originality beyond it or independent confirmation of its truth."
+    },
+    {
+      "id": "C10",
+      "label": "Rejecting a false opposition preserves the protective aim",
+      "speaker": "human",
+      "source_ids": [
+        "F3-019"
+      ],
+      "proposition": "The human rejects an imported implication of sacrificing a visible victim and restates the aim as protection across the system.",
+      "evidence": [
+        {
+          "source": "F3-019",
+          "quote": "Why would you think someone who strives to design perfect institutions and systems wants someone to be sacrificed?"
+        }
+      ],
+      "direction_kinds": [
+        "reframe"
+      ],
+      "context_sources": [
+        "F3-017",
+        "F3-018"
+      ],
+      "followup": {
+        "status": "observed",
+        "source_ids": [
+          "F3-020"
+        ],
+        "rationale": "The later cited interlocutor contribution addresses this specific proposition or proposed direction; uptake is coded separately below."
+      },
+      "outcomes": [
+        {
+          "kind": "accepted",
+          "source_ids": [
+            "F3-020"
+          ],
+          "rationale": "The assistant explicitly identifies the expendability framing as its own mistake."
+        },
+        {
+          "kind": "revision",
+          "source_ids": [
+            "F3-020"
+          ],
+          "rationale": "The assistant restates the problem as protecting the present person without destroying possible channels of future prevention."
+        }
+      ],
+      "article_links": [
+        {
+          "section_id": "A1-S04",
+          "relationship": "retained",
+          "rationale": "The article records this correction and centres victims in both present and future directions."
+        }
+      ],
+      "limits": "This records a documented contribution and subsequent use within the selected archive, not originality beyond it or independent confirmation of its truth."
+    },
+    {
+      "id": "C11",
+      "label": "Institutional roles are recombined behind one interface",
+      "speaker": "assistant",
+      "source_ids": [
+        "F3-020"
+      ],
+      "proposition": "The assistant synthesises the inquiry as confessional affordance without covenant and as the recombination of offices with different powers and duties.",
+      "evidence": [
+        {
+          "source": "F3-020",
+          "quote": "They have different duties, epistemic standards, confidentiality rules and authorities precisely because combining all those roles in one actor creates enormous power."
+        }
+      ],
+      "direction_kinds": [
+        "new_relation",
+        "reframe"
+      ],
+      "context_sources": [
+        "F3-019"
+      ],
+      "followup": {
+        "status": "observed",
+        "source_ids": [
+          "F3-021",
+          "F3-023"
+        ],
+        "rationale": "The later cited interlocutor contribution addresses this specific proposition or proposed direction; uptake is coded separately below."
+      },
+      "outcomes": [
+        {
+          "kind": "developed",
+          "source_ids": [
+            "F3-021",
+            "F3-023"
+          ],
+          "rationale": "The human probes simultaneous engagement and reporting, then asks whether the recombined structure changes the legitimacy of the whole encounter."
+        }
+      ],
+      "article_links": [
+        {
+          "section_id": "A1-S03",
+          "relationship": "retained",
+          "rationale": "The affordance/covenant distinction is a central article formulation."
+        },
+        {
+          "section_id": "A1-S12",
+          "relationship": "retained",
+          "rationale": "The article retains institutional role compression as a defined problem."
+        }
+      ],
+      "limits": "This is synthesis and explicit naming of a relationship developed through earlier questions; it is not sole AI ownership of the whole inquiry."
+    },
+    {
+      "id": "C12",
+      "label": "Continuing care while reporting needs justification",
+      "speaker": "human",
+      "source_ids": [
+        "F3-021"
+      ],
+      "proposition": "The human asks what legitimates a conversation that continues as a safety intervention while also being reported.",
+      "evidence": [
+        {
+          "source": "F3-021",
+          "quote": "If continuing may have been intentional safety behaviour, but the system then immediately reports the person, what is the moral legitimacy of that?"
+        }
+      ],
+      "direction_kinds": [
+        "new_question",
+        "reopen"
+      ],
+      "context_sources": [
+        "F3-020"
+      ],
+      "followup": {
+        "status": "observed",
+        "source_ids": [
+          "F3-022"
+        ],
+        "rationale": "The later cited interlocutor contribution addresses this specific proposition or proposed direction; uptake is coded separately below."
+      },
+      "outcomes": [
+        {
+          "kind": "developed",
+          "source_ids": [
+            "F3-022"
+          ],
+          "rationale": "The assistant specifies conditions for dual-track intervention, especially limits on evidence gathering and disclosure."
+        }
+      ],
+      "article_links": [
+        {
+          "section_id": "A1-S11",
+          "relationship": "transformed",
+          "rationale": "The question becomes a tension between de-escalation and surveillance, with purpose as the central distinction."
+        }
+      ],
+      "limits": "This records a documented contribution and subsequent use within the selected archive, not originality beyond it or independent confirmation of its truth."
+    },
+    {
+      "id": "C13",
+      "label": "Dual-track intervention requires limits on purpose",
+      "speaker": "assistant",
+      "source_ids": [
+        "F3-022"
+      ],
+      "proposition": "Continued conversation must remain de-escalatory rather than become covert evidence maximisation.",
+      "evidence": [
+        {
+          "source": "F3-022",
+          "quote": "Once escalation has begun, the model should not transform into a covert evidence-maximization agent."
+        }
+      ],
+      "direction_kinds": [
+        "new_criterion",
+        "new_relation"
+      ],
+      "context_sources": [
+        "F3-021"
+      ],
+      "followup": {
+        "status": "observed",
+        "source_ids": [
+          "F3-023"
+        ],
+        "rationale": "The later cited interlocutor contribution addresses this specific proposition or proposed direction; uptake is coded separately below."
+      },
+      "outcomes": [
+        {
+          "kind": "challenged",
+          "source_ids": [
+            "F3-023"
+          ],
+          "rationale": "The human asks for the fundamental basis of this proposed compatibility and requests that the legitimacy question remain open."
+        }
+      ],
+      "article_links": [
+        {
+          "section_id": "A1-S11",
+          "relationship": "qualified",
+          "rationale": "The article preserves the purpose distinction while retaining the unresolved tension."
+        }
+      ],
+      "limits": "The response proposes conditions; their sufficiency is contested in the next human contribution. A defensible condition is not established by the assistant’s assertion alone."
+    },
+    {
+      "id": "C14",
+      "label": "Keep the legitimacy question open and inspect recording",
+      "speaker": "human",
+      "source_ids": [
+        "F3-023"
+      ],
+      "proposition": "The human resists treating dual-track legitimacy as settled and asks whether sacramental recording differs structurally from AI text.",
+      "evidence": [
+        {
+          "source": "F3-023",
+          "quote": "Can a sacramental confession be recorded in audio or text? By comparison, AI text can automatically become evidence. Is this also a structural difference?"
+        }
+      ],
+      "direction_kinds": [
+        "new_question",
+        "reopen"
+      ],
+      "context_sources": [
+        "F3-022"
+      ],
+      "followup": {
+        "status": "observed",
+        "source_ids": [
+          "F3-024"
+        ],
+        "rationale": "The later cited interlocutor contribution addresses this specific proposition or proposed direction; uptake is coded separately below."
+      },
+      "outcomes": [
+        {
+          "kind": "revision",
+          "source_ids": [
+            "F3-024"
+          ],
+          "rationale": "The assistant narrows its earlier legitimacy claim and insists that purpose and missing conversational evidence remain unresolved."
+        },
+        {
+          "kind": "developed",
+          "source_ids": [
+            "F3-024"
+          ],
+          "rationale": "The assistant contrasts an encounter resistant to reproducible recording with AI interaction that uses text as its medium."
+        }
+      ],
+      "article_links": [
+        {
+          "section_id": "A1-S19",
+          "relationship": "transformed",
+          "rationale": "The article contrasts different information architectures rather than only different disclosure policies."
+        }
+      ],
+      "limits": "This records a documented contribution and subsequent use within the selected archive, not originality beyond it or independent confirmation of its truth."
+    },
+    {
+      "id": "C15",
+      "label": "The record is the medium of an AI encounter",
+      "speaker": "assistant",
+      "source_ids": [
+        "F3-024"
+      ],
+      "proposition": "The assistant develops the structural difference between resisting a reproducible confessional record and conversing through a native digital record.",
+      "evidence": [
+        {
+          "source": "F3-024",
+          "quote": "In AI, the text is not an accidental by-product of the encounter. The record is the medium of the encounter."
+        }
+      ],
+      "direction_kinds": [
+        "new_relation"
+      ],
+      "context_sources": [
+        "F3-023"
+      ],
+      "followup": {
+        "status": "observed",
+        "source_ids": [
+          "F3-025"
+        ],
+        "rationale": "The later cited interlocutor contribution addresses this specific proposition or proposed direction; uptake is coded separately below."
+      },
+      "outcomes": [
+        {
+          "kind": "developed",
+          "source_ids": [
+            "F3-025"
+          ],
+          "rationale": "The human carries the recording distinction into a question about the legitimacy of evidentiary acquisition and the moral status of the encounter."
+        }
+      ],
+      "article_links": [
+        {
+          "section_id": "A1-S19",
+          "relationship": "retained",
+          "rationale": "The article retains the contrast between disclosure restrictions and resistance to technical record creation."
+        }
+      ],
+      "limits": "This records a documented contribution and subsequent use within the selected archive, not originality beyond it or independent confirmation of its truth."
+    },
+    {
+      "id": "C16",
+      "label": "Protection includes the threatened person’s subsequent agency",
+      "speaker": "assistant",
+      "source_ids": [
+        "F1-006"
+      ],
+      "proposition": "The assistant introduces the question of what happens after detection and argues that report counts are not sufficient measures of protection.",
+      "evidence": [
+        {
+          "source": "F1-006",
+          "quote": "The measure of success should be her actual reduction of risk—not simply whether a report was filed."
+        }
+      ],
+      "direction_kinds": [
+        "new_question",
+        "new_criterion"
+      ],
+      "context_sources": [
+        "F1-005"
+      ],
+      "followup": {
+        "status": "observed",
+        "source_ids": [
+          "F1-007"
+        ],
+        "rationale": "The later cited interlocutor contribution addresses this specific proposition or proposed direction; uptake is coded separately below."
+      },
+      "outcomes": [
+        {
+          "kind": "accepted",
+          "source_ids": [
+            "F1-007"
+          ],
+          "rationale": "The human explicitly calls this important and asks what the next protective step should be."
+        },
+        {
+          "kind": "developed",
+          "source_ids": [
+            "F1-007",
+            "F1-008"
+          ],
+          "rationale": "The request for the next step leads to a more specific protective-handoff arrangement."
+        }
+      ],
+      "article_links": [
+        {
+          "section_id": "A1-S02",
+          "relationship": "retained",
+          "rationale": "The article retains post-detection protection and agency and later places it near the beginning."
+        }
+      ],
+      "limits": "This records a documented contribution and subsequent use within the selected archive, not originality beyond it or independent confirmation of its truth."
+    },
+    {
+      "id": "C17",
+      "label": "A single reporting threshold hides different transitions",
+      "speaker": "assistant",
+      "source_ids": [
+        "F1-010"
+      ],
+      "proposition": "The assistant separates de-escalation, review, contact, reporting and evidentiary use, then supplies guidance about voluntary disclosure outside confession.",
+      "evidence": [
+        {
+          "source": "F1-010",
+          "quote": "“Report or do not report” compresses several morally different decisions into one binary choice."
+        }
+      ],
+      "direction_kinds": [
+        "new_relation",
+        "new_criterion"
+      ],
+      "context_sources": [
+        "F1-009"
+      ],
+      "followup": {
+        "status": "observed",
+        "source_ids": [
+          "F1-011"
+        ],
+        "rationale": "The later cited interlocutor contribution addresses this specific proposition or proposed direction; uptake is coded separately below."
+      },
+      "outcomes": [
+        {
+          "kind": "developed",
+          "source_ids": [
+            "F1-011"
+          ],
+          "rationale": "The human selects the voluntary-disclosure guidance and transfers it to AI through conscience and free agency."
+        }
+      ],
+      "article_links": [
+        {
+          "section_id": "A1-S01",
+          "relationship": "retained",
+          "rationale": "The article retains the question of how different thresholds and authorities are constructed."
+        },
+        {
+          "section_id": "A1-S18",
+          "relationship": "transformed",
+          "rationale": "The source account becomes material for an argument about active agency-preserving disclosure."
+        }
+      ],
+      "limits": "The human develops one part of a multi-part response; this is not evidence that every threshold distinction was adopted or understood."
+    },
+    {
+      "id": "C18",
+      "label": "Voluntary disclosure can preserve personal agency",
+      "speaker": "human",
+      "source_ids": [
+        "F1-011"
+      ],
+      "proposition": "The human proposes that AI encourage the person to disclose through another channel so an appropriate authority can act.",
+      "evidence": [
+        {
+          "source": "F1-011",
+          "quote": "This would ask the person’s own conscience to act and use their free will."
+        }
+      ],
+      "direction_kinds": [
+        "new_relation",
+        "new_criterion"
+      ],
+      "context_sources": [
+        "F1-010"
+      ],
+      "followup": {
+        "status": "observed",
+        "source_ids": [
+          "F1-012"
+        ],
+        "rationale": "The later cited interlocutor contribution addresses this specific proposition or proposed direction; uptake is coded separately below."
+      },
+      "outcomes": [
+        {
+          "kind": "developed",
+          "source_ids": [
+            "F1-012"
+          ],
+          "rationale": "The assistant names an agency-mediated transition between moral forums and develops a preferred voluntary path."
+        },
+        {
+          "kind": "qualified",
+          "source_ids": [
+            "F1-012"
+          ],
+          "rationale": "The assistant identifies immediate-danger circumstances in which voluntary action might be insufficient."
+        }
+      ],
+      "article_links": [
+        {
+          "section_id": "A1-S18",
+          "relationship": "retained",
+          "rationale": "The article retains the active invitation to disclosure as a preventive possibility."
+        },
+        {
+          "section_id": "A1-S17",
+          "relationship": "transformed",
+          "rationale": "Agency becomes an evaluative condition for persuasive system design."
+        }
+      ],
+      "limits": "This records a documented contribution and subsequent use within the selected archive, not originality beyond it or independent confirmation of its truth."
+    },
+    {
+      "id": "C19",
+      "label": "Agency-mediated transition is a preferred path with limits",
+      "speaker": "assistant",
+      "source_ids": [
+        "F1-012"
+      ],
+      "proposition": "The assistant articulates the human’s voluntary-disclosure proposal as movement between forums and qualifies it in relation to danger.",
+      "evidence": [
+        {
+          "source": "F1-012",
+          "quote": "agency-mediated disclosure as the preferred path; narrowly governed emergency override when waiting for voluntary action would expose another person to unacceptable danger."
+        }
+      ],
+      "direction_kinds": [],
+      "context_sources": [
+        "F1-010",
+        "F1-011"
+      ],
+      "followup": {
+        "status": "observed",
+        "source_ids": [
+          "F1-013"
+        ],
+        "rationale": "The later cited interlocutor contribution addresses this specific proposition or proposed direction; uptake is coded separately below."
+      },
+      "outcomes": [
+        {
+          "kind": "challenged",
+          "source_ids": [
+            "F1-013"
+          ],
+          "rationale": "The human challenges the implied assumption that moral persuasion necessarily requires extended waiting."
+        }
+      ],
+      "article_links": [
+        {
+          "section_id": "A1-S17",
+          "relationship": "qualified",
+          "rationale": "The article retains agency-preserving persuasion alongside limits on influence and duties of protection."
+        }
+      ],
+      "limits": "Formal naming is distinguished from the human’s preceding transfer. The immediate follow-up challenges a premise; it does not affirm the whole arrangement."
+    },
+    {
+      "id": "C20",
+      "label": "Speed of persuasion cannot be assumed in advance",
+      "speaker": "human",
+      "source_ids": [
+        "F1-013"
+      ],
+      "proposition": "The human contests the assumption that AI-mediated moral dialogue must be too slow to reduce immediate danger.",
+      "evidence": [
+        {
+          "source": "F1-013",
+          "quote": "Why is waiting necessarily required?"
+        }
+      ],
+      "direction_kinds": [
+        "reframe",
+        "new_criterion"
+      ],
+      "context_sources": [
+        "F1-012"
+      ],
+      "followup": {
+        "status": "observed",
+        "source_ids": [
+          "F1-014"
+        ],
+        "rationale": "The later cited interlocutor contribution addresses this specific proposition or proposed direction; uptake is coded separately below."
+      },
+      "outcomes": [
+        {
+          "kind": "accepted",
+          "source_ids": [
+            "F1-014"
+          ],
+          "rationale": "The assistant explicitly acknowledges that necessary slowness was not established."
+        },
+        {
+          "kind": "revision",
+          "source_ids": [
+            "F1-014"
+          ],
+          "rationale": "The assessment changes from elapsed time to evidence that the conditions of danger have changed."
+        }
+      ],
+      "article_links": [
+        {
+          "section_id": "A1-S16",
+          "relationship": "retained",
+          "rationale": "The article retains the challenge about rapid and continuous intervention."
+        },
+        {
+          "section_id": "A1-S17",
+          "relationship": "transformed",
+          "rationale": "The next account assesses responsible agency and concrete change rather than verbal persuasion alone."
+        }
+      ],
+      "limits": "The challenge removes an unsupported assumption; it does not establish that AI persuades more effectively or safely than people."
+    },
+    {
+      "id": "C21",
+      "label": "Assess changed danger rather than persuasive language",
+      "speaker": "assistant",
+      "source_ids": [
+        "F1-014"
+      ],
+      "proposition": "The assistant distinguishes an immediate convincing response from verifiable change in intention, capacity and opportunity.",
+      "evidence": [
+        {
+          "source": "F1-014",
+          "quote": "The threshold should not be measured merely by elapsed time, but by verified change in the conditions that made violence possible."
+        }
+      ],
+      "direction_kinds": [
+        "new_criterion",
+        "reframe"
+      ],
+      "context_sources": [
+        "F1-013"
+      ],
+      "followup": {
+        "status": "observed",
+        "source_ids": [
+          "F1-015"
+        ],
+        "rationale": "A later human response explicitly addresses this answer and moves into canonical responsibilities, providing an opportunity to address the criterion, but no specific uptake of that criterion is coded."
+      },
+      "outcomes": [],
+      "article_links": [
+        {
+          "section_id": "A1-S17",
+          "relationship": "transformed",
+          "rationale": "The article assesses whether influence enlarges responsible agency and directs concrete action."
+        }
+      ],
+      "limits": "F1-015 explicitly pursues the accompanying canonical relationship question, but it does not visibly apply this specific verified-danger criterion. The follow-up opportunity is observed without assigning uptake."
+    },
+    {
+      "id": "C22",
+      "label": "Practical displacement can precede doctrinal permission",
+      "speaker": "human",
+      "source_ids": [
+        "F1-021"
+      ],
+      "proposition": "The human argues that practical AI-mediated confession must be studied even when current sacramental status excludes AI ministry.",
+      "evidence": [
+        {
+          "source": "F1-021",
+          "quote": "There is even a risk of replacing the priest’s role in practice—certainly not in theory, but if it happens in practice, it is still important."
+        }
+      ],
+      "direction_kinds": [
+        "new_relation",
+        "reframe"
+      ],
+      "context_sources": [
+        "F1-018",
+        "F1-019",
+        "F1-020"
+      ],
+      "followup": {
+        "status": "observed",
+        "source_ids": [
+          "F1-022"
+        ],
+        "rationale": "The later cited interlocutor contribution addresses this specific proposition or proposed direction; uptake is coded separately below."
+      },
+      "outcomes": [
+        {
+          "kind": "accepted",
+          "source_ids": [
+            "F1-022"
+          ],
+          "rationale": "The assistant explicitly restates the distinction between practical confessor and canonical minister."
+        },
+        {
+          "kind": "developed",
+          "source_ids": [
+            "F1-022"
+          ],
+          "rationale": "The assistant differentiates preparatory, substitutional and anti-sacramental orientations."
+        }
+      ],
+      "article_links": [
+        {
+          "section_id": "A1-S21",
+          "relationship": "retained",
+          "rationale": "The article retains the distinction between practical changes in religious behaviour and doctrinal recognition."
+        }
+      ],
+      "limits": "The practical possibility is distinguished from measured prevalence; the record does not establish how many people substitute AI for sacramental confession."
+    },
+    {
+      "id": "C23",
+      "label": "AI-mediated confession can have different orientations",
+      "speaker": "assistant",
+      "source_ids": [
+        "F1-022"
+      ],
+      "proposition": "The assistant distinguishes preparation for sacramental reconciliation, practical substitution and synthetic closure.",
+      "evidence": [
+        {
+          "source": "F1-022",
+          "quote": "Consequently, AI is not automatically teleologically sacramental merely because religious subjects are discussed."
+        }
+      ],
+      "direction_kinds": [
+        "new_relation",
+        "new_criterion"
+      ],
+      "context_sources": [
+        "F1-021"
+      ],
+      "followup": {
+        "status": "observed",
+        "source_ids": [
+          "F1-023"
+        ],
+        "rationale": "The human explicitly closes this phase and requests a history of the inquiry. This is an observable response opportunity, but no specific application of the three orientations is visible."
+      },
+      "outcomes": [],
+      "article_links": [
+        {
+          "section_id": "A1-S21",
+          "relationship": "transformed",
+          "rationale": "The article retains the possibility that AI shapes conscience and a later confession before priestly encounter."
+        }
+      ],
+      "limits": "The next human turn requests synthesis of the inquiry, not a demonstrable application of all three orientations; article retention is analysed separately from interlocutor uptake."
+    },
+    {
+      "id": "C24",
+      "label": "Moral address can survive broken identification",
+      "speaker": "human",
+      "source_ids": [
+        "F1-041"
+      ],
+      "proposition": "The human states that guidance can continue without knowing a particular civil identity even when identity-dependent reporting cannot.",
+      "evidence": [
+        {
+          "source": "F1-041",
+          "quote": "Even if a chatbot is used as a confessional, it could still function after the suspect changes accounts, because guiding confession does not require knowing the specific person!"
+        }
+      ],
+      "direction_kinds": [
+        "new_relation",
+        "new_question"
+      ],
+      "context_sources": [
+        "F1-004"
+      ],
+      "followup": {
+        "status": "observed",
+        "source_ids": [
+          "F1-042"
+        ],
+        "rationale": "The later cited interlocutor contribution addresses this specific proposition or proposed direction; uptake is coded separately below."
+      },
+      "outcomes": [
+        {
+          "kind": "developed",
+          "source_ids": [
+            "F1-042"
+          ],
+          "rationale": "The assistant names institutional identifiability and moral addressability as different requirements."
+        },
+        {
+          "kind": "qualified",
+          "source_ids": [
+            "F1-042"
+          ],
+          "rationale": "The assistant qualifies prevalence, necessity and claims about unseen victims."
+        }
+      ],
+      "article_links": [
+        {
+          "section_id": "A2-S02",
+          "relationship": "retained",
+          "rationale": "The identity-invariance relation remains in the article after naming and mathematical elaboration."
+        },
+        {
+          "section_id": "A2-S03",
+          "relationship": "transformed",
+          "rationale": "The relation becomes a conditional resilience argument linking engineering and theology."
+        }
+      ],
+      "limits": "This records a documented contribution and subsequent use within the selected archive, not originality beyond it or independent confirmation of its truth."
+    },
+    {
+      "id": "C25",
+      "label": "Coverage and necessity remain conditional",
+      "speaker": "assistant",
+      "source_ids": [
+        "F1-042"
+      ],
+      "proposition": "The assistant articulates the identity relation while distinguishing foreseeable adaptation from measured prevalence and established necessity.",
+      "evidence": [
+        {
+          "source": "F1-042",
+          "quote": "Until these premises are tested, I would call it a case for the possible architectural necessity of identity-independent de-escalation, rather than proof that an “AI confession system” is already necessary."
+        }
+      ],
+      "direction_kinds": [
+        "new_criterion"
+      ],
+      "context_sources": [
+        "F1-041"
+      ],
+      "followup": {
+        "status": "observed",
+        "source_ids": [
+          "F1-043"
+        ],
+        "rationale": "The later cited interlocutor contribution addresses this specific proposition or proposed direction; uptake is coded separately below."
+      },
+      "outcomes": [
+        {
+          "kind": "challenged",
+          "source_ids": [
+            "F1-043"
+          ],
+          "rationale": "The human argues that the analysis underweights foreseeable engineering failure even when prevalence is unknown."
+        }
+      ],
+      "article_links": [
+        {
+          "section_id": "A2-S01",
+          "relationship": "qualified",
+          "rationale": "The article treats adaptation as a credible pathway rather than an empirically universal sequence."
+        },
+        {
+          "section_id": "A2-S14",
+          "relationship": "retained",
+          "rationale": "Residual risks remain explicit rather than resolved through a superiority claim."
+        }
+      ],
+      "limits": "This is a qualification of the human-originated relation, not a second claim to originating it."
+    },
+    {
+      "id": "C26",
+      "label": "Foreseeable identification failure should shape the design",
+      "speaker": "human",
+      "source_ids": [
+        "F1-043"
+      ],
+      "proposition": "The human compares the operational domains of reporting and conversation and argues that foreseeable loss of identification is a design condition.",
+      "evidence": [
+        {
+          "source": "F1-043",
+          "quote": "Reporting can only handle situations where the account and person are really connected. AI confession and conversation can address both situations, including when that connection is absent and reporting cannot operate."
+        }
+      ],
+      "direction_kinds": [
+        "new_criterion",
+        "reframe"
+      ],
+      "context_sources": [
+        "F1-041",
+        "F1-042"
+      ],
+      "followup": {
+        "status": "observed",
+        "source_ids": [
+          "F1-044"
+        ],
+        "rationale": "The later cited interlocutor contribution addresses this specific proposition or proposed direction; uptake is coded separately below."
+      },
+      "outcomes": [
+        {
+          "kind": "accepted",
+          "source_ids": [
+            "F1-044"
+          ],
+          "rationale": "The assistant acknowledges that its prevalence-first framing was too weak from an engineering perspective."
+        },
+        {
+          "kind": "revision",
+          "source_ids": [
+            "F1-044"
+          ],
+          "rationale": "The revised answer treats some adaptation as a design assumption while retaining uncertainty about its prevalence."
+        },
+        {
+          "kind": "developed",
+          "source_ids": [
+            "F1-044"
+          ],
+          "rationale": "The assistant formalises the coverage relation using sets and mappings."
+        }
+      ],
+      "article_links": [
+        {
+          "section_id": "A2-S01",
+          "relationship": "qualified",
+          "rationale": "The article distinguishes a foreseeable pathway from universal empirical prevalence."
+        },
+        {
+          "section_id": "A2-S03",
+          "relationship": "transformed",
+          "rationale": "The relation becomes a resilience requirement, conditional on the proposed moral intervention’s limits."
+        }
+      ],
+      "limits": "This records a documented contribution and subsequent use within the selected archive, not originality beyond it or independent confirmation of its truth."
+    },
+    {
+      "id": "C27",
+      "label": "Formalise coverage without treating it as efficacy",
+      "speaker": "assistant",
+      "source_ids": [
+        "F1-044"
+      ],
+      "proposition": "The assistant represents reporting and conversational intervention over different operational domains and distinguishes reach from guaranteed protection.",
+      "evidence": [
+        {
+          "source": "F1-044",
+          "quote": "This does not mean confessional de-escalation is globally superior. It cannot physically restrain someone who refuses to change. It means its operational domain is larger."
+        }
+      ],
+      "direction_kinds": [],
+      "context_sources": [
+        "F1-041",
+        "F1-043"
+      ],
+      "followup": {
+        "status": "observed",
+        "source_ids": [
+          "F1-045"
+        ],
+        "rationale": "The later cited interlocutor contribution addresses this specific proposition or proposed direction; uptake is coded separately below."
+      },
+      "outcomes": [
+        {
+          "kind": "accepted",
+          "source_ids": [
+            "F1-045"
+          ],
+          "rationale": "The human explicitly asks to retain this formulation and its coverage chart."
+        },
+        {
+          "kind": "developed",
+          "source_ids": [
+            "F1-045"
+          ],
+          "rationale": "The human connects the model to grace, conversion and a request for biblical interpretation."
+        }
+      ],
+      "article_links": [
+        {
+          "section_id": "A2-S02",
+          "relationship": "transformed",
+          "rationale": "The article preserves the relation after formalisation."
+        },
+        {
+          "section_id": "A2-S03",
+          "relationship": "qualified",
+          "rationale": "The theological resilience argument remains distinct from a demonstrated effectiveness result."
+        }
+      ],
+      "limits": "The human already supplied the conceptual domain comparison. Mathematical articulation and its limits are counted as the assistant’s contribution, not origination of that comparison."
+    },
+    {
+      "id": "C28",
+      "label": "A protective design must reach its intended users",
+      "speaker": "human",
+      "source_ids": [
+        "F1-049"
+      ],
+      "proposition": "The human objects that a separate specialist pastoral product may fail if the intended users remain on general-purpose systems.",
+      "evidence": [
+        {
+          "source": "F1-049",
+          "quote": "If a dangerous person will not use the specialist system, the design becomes useless."
+        }
+      ],
+      "direction_kinds": [
+        "new_criterion",
+        "reframe"
+      ],
+      "context_sources": [
+        "F1-047",
+        "F1-048"
+      ],
+      "followup": {
+        "status": "observed",
+        "source_ids": [
+          "F1-050"
+        ],
+        "rationale": "The later cited interlocutor contribution addresses this specific proposition or proposed direction; uptake is coded separately below."
+      },
+      "outcomes": [
+        {
+          "kind": "accepted",
+          "source_ids": [
+            "F1-050"
+          ],
+          "rationale": "The assistant explicitly acknowledges the adoption objection."
+        },
+        {
+          "kind": "revision",
+          "source_ids": [
+            "F1-050"
+          ],
+          "rationale": "Product separation becomes separation of purposes, data flows, authorities and forums with potentially shared model capability."
+        }
+      ],
+      "article_links": [
+        {
+          "section_id": "A2-S06",
+          "relationship": "retained",
+          "rationale": "The article retains the adoption objection and develops an opt-in pastoral arrangement using mainstream capabilities."
+        }
+      ],
+      "limits": "This is a design objection and hypothesis about adoption, not a completed user study proving that specialist systems cannot succeed."
+    },
+    {
+      "id": "C29",
+      "label": "Separate institutional powers while sharing capability",
+      "speaker": "assistant",
+      "source_ids": [
+        "F1-050"
+      ],
+      "proposition": "The assistant revises the design to separate purposes and authorities instead of assuming distinct products.",
+      "evidence": [
+        {
+          "source": "F1-050",
+          "quote": "It should be between purposes, data flows, authorities and forums—even when both functions use the same frontier-model capability."
+        }
+      ],
+      "direction_kinds": [
+        "new_relation"
+      ],
+      "context_sources": [
+        "F1-048",
+        "F1-049"
+      ],
+      "followup": {
+        "status": "observed",
+        "source_ids": [
+          "F1-051"
+        ],
+        "rationale": "The later cited interlocutor contribution addresses this specific proposition or proposed direction; uptake is coded separately below."
+      },
+      "outcomes": [
+        {
+          "kind": "challenged",
+          "source_ids": [
+            "F1-051"
+          ],
+          "rationale": "The human asks whether this revised arrangement can credibly promise a protected forum if reporting thresholds still operate."
+        },
+        {
+          "kind": "developed",
+          "source_ids": [
+            "F1-051"
+          ],
+          "rationale": "The human brings prior deletion work into the problem of private processing and actual access."
+        }
+      ],
+      "article_links": [
+        {
+          "section_id": "A2-S06",
+          "relationship": "retained",
+          "rationale": "The article retains shared capability with separated institutional purposes."
+        },
+        {
+          "section_id": "A2-S10",
+          "relationship": "transformed",
+          "rationale": "The arrangement develops into a constitutional account of distributed powers."
+        }
+      ],
+      "limits": "This records a documented contribution and subsequent use within the selected archive, not originality beyond it or independent confirmation of its truth."
+    },
+    {
+      "id": "C30",
+      "label": "A reporting threshold may undermine the experience of trust",
+      "speaker": "human",
+      "source_ids": [
+        "F1-051"
+      ],
+      "proposition": "The human asks whether a technically narrow threshold is credible to a person deciding whether to disclose.",
+      "evidence": [
+        {
+          "source": "F1-051",
+          "quote": "Would the public believe that threshold is credible, or simply assume that the AI reports? There may be a serious conflict between the design and the actual experience."
+        }
+      ],
+      "direction_kinds": [
+        "new_question",
+        "new_criterion",
+        "reopen"
+      ],
+      "context_sources": [
+        "F1-018",
+        "F1-050"
+      ],
+      "followup": {
+        "status": "observed",
+        "source_ids": [
+          "F1-052"
+        ],
+        "rationale": "The later cited interlocutor contribution addresses this specific proposition or proposed direction; uptake is coded separately below."
+      },
+      "outcomes": [
+        {
+          "kind": "developed",
+          "source_ids": [
+            "F1-052"
+          ],
+          "rationale": "The assistant articulates a threshold whose possibility can affect the entire experience and requires the covenant to precede classification."
+        },
+        {
+          "kind": "qualified",
+          "source_ids": [
+            "F1-052"
+          ],
+          "rationale": "The answer distinguishes private processing from absolute non-reportability."
+        }
+      ],
+      "article_links": [
+        {
+          "section_id": "A2-S05",
+          "relationship": "qualified",
+          "rationale": "The final article retains the threshold problem with corrected distinctions between kinds of confidentiality."
+        }
+      ],
+      "limits": "The human also makes an uncertain exception claim about Vatican policy that is later corrected. This contribution credits the threshold-trust question, not that source claim."
+    },
+    {
+      "id": "C31",
+      "label": "The confidentiality covenant must precede classification",
+      "speaker": "assistant",
+      "source_ids": [
+        "F1-052"
+      ],
+      "proposition": "The assistant formulates a temporal and institutional requirement: later risk classification cannot silently redefine the promise under which disclosure occurred.",
+      "evidence": [
+        {
+          "source": "F1-052",
+          "quote": "The confidentiality covenant must precede risk classification."
+        }
+      ],
+      "direction_kinds": [
+        "new_criterion",
+        "new_relation"
+      ],
+      "context_sources": [
+        "F1-051"
+      ],
+      "followup": {
+        "status": "observed",
+        "source_ids": [
+          "F1-053"
+        ],
+        "rationale": "The later cited interlocutor contribution addresses this specific proposition or proposed direction; uptake is coded separately below."
+      },
+      "outcomes": [
+        {
+          "kind": "developed",
+          "source_ids": [
+            "F1-053"
+          ],
+          "rationale": "The human accepts the need for support but asks how the penitent could know that the promise is technically credible."
+        },
+        {
+          "kind": "challenged",
+          "source_ids": [
+            "F1-053"
+          ],
+          "rationale": "The human refuses to let the stated covenant alone settle trust."
+        }
+      ],
+      "article_links": [
+        {
+          "section_id": "A2-S05",
+          "relationship": "qualified",
+          "rationale": "The article retains prior declaration and corrects confidentiality categories."
+        },
+        {
+          "section_id": "A2-S15",
+          "relationship": "retained",
+          "rationale": "The concluding questions ask what covenant existed before disclosure."
+        }
+      ],
+      "limits": "This records a documented contribution and subsequent use within the selected archive, not originality beyond it or independent confirmation of its truth."
+    },
+    {
+      "id": "C32",
+      "label": "A promise needs technically supported grounds for trust",
+      "speaker": "human",
+      "source_ids": [
+        "F1-053"
+      ],
+      "proposition": "The human asks how the penitent could know that confidentiality is technically supported, transfers prior deletion research, and chooses this verification problem as the basis of an independent article.",
+      "evidence": [
+        {
+          "source": "F1-053",
+          "quote": "confidentiality should mean that even the provider cannot technically see the content, not just that it promises not to."
+        }
+      ],
+      "direction_kinds": [
+        "new_question",
+        "reframe",
+        "reopen"
+      ],
+      "context_sources": [
+        "F1-018",
+        "F1-051",
+        "F1-052"
+      ],
+      "followup": {
+        "status": "observed",
+        "source_ids": [
+          "F1-054"
+        ],
+        "rationale": "The later cited interlocutor contribution addresses this specific proposition or proposed direction; uptake is coded separately below."
+      },
+      "outcomes": [
+        {
+          "kind": "developed",
+          "source_ids": [
+            "F1-054"
+          ],
+          "rationale": "The assistant develops candidate local, institution-controlled and enclave arrangements with verification conditions."
+        },
+        {
+          "kind": "qualified",
+          "source_ids": [
+            "F1-054"
+          ],
+          "rationale": "The assistant specifies residual threats, changing model versions and the distinction from sacramental status."
+        }
+      ],
+      "article_links": [
+        {
+          "section_id": "A2-S07",
+          "relationship": "retained",
+          "rationale": "The article makes knowable system powers central to the trust question."
+        },
+        {
+          "section_id": "A2-S08",
+          "relationship": "transformed",
+          "rationale": "The proposal becomes bounded verification distributed among technical and institutional arrangements."
+        },
+        {
+          "section_id": "A2-S15",
+          "relationship": "retained",
+          "rationale": "The conclusion asks who holds keys, code and powers of disclosure."
+        }
+      ],
+      "limits": "F1-018 had already required architecture and independent audit, and F1-052 already required data architecture to support the promise. The human’s distinctive increment is the penitent’s verification question, transfer of prior engineering work and selection of a new article; this is not first invention of architectural confidentiality or proof that the engineering knowledge was learned here."
+    },
+    {
+      "id": "C33",
+      "label": "Technical confidentiality is bounded and version-sensitive",
+      "speaker": "assistant",
+      "source_ids": [
+        "F1-054"
+      ],
+      "proposition": "The assistant supplies candidate architectures and a session-specific verification criterion: confidentiality must remain attestable when model versions and logging behaviour change, with residual threats still explicit.",
+      "evidence": [
+        {
+          "source": "F1-054",
+          "quote": "Therefore, confidentiality must be versioned and attestable for every session."
+        }
+      ],
+      "direction_kinds": [
+        "new_criterion"
+      ],
+      "context_sources": [
+        "F1-053"
+      ],
+      "followup": {
+        "status": "none_in_record",
+        "source_ids": [],
+        "rationale": "No later relevant interlocutor response is available in this thread for this selected proposition."
+      },
+      "outcomes": [],
+      "article_links": [
+        {
+          "section_id": "A2-S08",
+          "relationship": "retained",
+          "rationale": "The article retains version integrity and bounded evidence of a promised state."
+        },
+        {
+          "section_id": "A2-S10",
+          "relationship": "transformed",
+          "rationale": "Technical dependencies enter the proposed distribution of constitutional powers."
+        }
+      ],
+      "limits": "No recorded later human contribution applies this particular technical model. Its appearance in AI-assisted article prose is not evidence of human mastery, and no architecture was implemented or security-tested."
+    },
+    {
+      "id": "C34",
+      "label": "The inquiry’s reception becomes a second research problem",
+      "speaker": "human",
+      "source_ids": [
+        "F2-019"
+      ],
+      "proposition": "The human asks whether reputational risk surrounding the topic can affect researchers’ willingness to investigate it.",
+      "evidence": [
+        {
+          "source": "F2-019",
+          "quote": "the controversy surrounding this matter was so great, and so many problems were left undiscovered, that even the researchers themselves faced reputational risks."
+        }
+      ],
+      "direction_kinds": [
+        "new_question",
+        "new_relation",
+        "reframe"
+      ],
+      "context_sources": [
+        "F2-014",
+        "F2-016"
+      ],
+      "followup": {
+        "status": "observed",
+        "source_ids": [
+          "F2-020"
+        ],
+        "rationale": "The later cited interlocutor contribution addresses this specific proposition or proposed direction; uptake is coded separately below."
+      },
+      "outcomes": [
+        {
+          "kind": "developed",
+          "source_ids": [
+            "F2-020"
+          ],
+          "rationale": "The assistant develops moral compression and a possible second-order chilling mechanism."
+        },
+        {
+          "kind": "qualified",
+          "source_ids": [
+            "F2-020"
+          ],
+          "rationale": "The assistant distinguishes the researcher’s experience from evidence of suppression across a field."
+        }
+      ],
+      "article_links": [],
+      "limits": "This is a question about a possible mechanism, not evidence that an academic field suppresses the research. It is not forced into the two final confession articles when their selected sections do not establish retention."
+    },
+    {
+      "id": "C35",
+      "label": "Develop a second-order research-risk mechanism with an evidential limit",
+      "speaker": "assistant",
+      "source_ids": [
+        "F2-020"
+      ],
+      "proposition": "The assistant develops a possible link between moral compression and research avoidance while limiting the inference from this case.",
+      "evidence": [
+        {
+          "source": "F2-020",
+          "quote": "Once framed that way, the reputational cost of research becomes asymmetric. Publishing a mistaken argument for greater intervention may appear morally safer than investigating whether intervention has hidden costs. Consequently, some errors become easier to study than others."
+        },
+        {
+          "source": "F2-020",
+          "quote": "The article has evidence that you experienced an anticipatory reputational pressure; it does not yet prove that an entire academic field is systematically suppressing such research."
+        }
+      ],
+      "direction_kinds": [
+        "new_relation",
+        "new_criterion"
+      ],
+      "context_sources": [
+        "F2-019"
+      ],
+      "followup": {
+        "status": "observed",
+        "source_ids": [
+          "F2-021"
+        ],
+        "rationale": "The human selects the developed researcher-risk problem as a possible separate article; this is an observable response opportunity for the proposed inquiry, not evidence that the human has adopted every qualification."
+      },
+      "outcomes": [
+        {
+          "kind": "accepted",
+          "source_ids": [
+            "F2-021"
+          ],
+          "rationale": "The human selects the developed researcher-risk problem for a possible separate article. This accepts the research direction, not the empirical mechanism as established or the evidential-limit formulation specifically."
+        }
+      ],
+      "article_links": [],
+      "limits": "The next turn commits to a possible inquiry; it does not validate the hypothesised prevalence or causal relationship, and does not explicitly apply the assistant’s limit on inference from experience to field-wide suppression."
+    },
+    {
+      "id": "C36",
+      "label": "Commit to a separate inquiry about research conditions",
+      "speaker": "human",
+      "source_ids": [
+        "F2-021"
+      ],
+      "proposition": "The human selects the emerging researcher-level question as a possible independent article.",
+      "evidence": [
+        {
+          "source": "F2-021",
+          "quote": "I think this alone could become a standalone article—could it?"
+        }
+      ],
+      "direction_kinds": [
+        "reframe"
+      ],
+      "context_sources": [
+        "F2-019",
+        "F2-020"
+      ],
+      "followup": {
+        "status": "observed",
+        "source_ids": [
+          "F2-022"
+        ],
+        "rationale": "The later cited interlocutor contribution addresses this specific proposition or proposed direction; uptake is coded separately below."
+      },
+      "outcomes": [
+        {
+          "kind": "developed",
+          "source_ids": [
+            "F2-022"
+          ],
+          "rationale": "The assistant separates a conceptual hypothesis from empirical interviews, surveys or publication analysis and outlines the new inquiry."
+        }
+      ],
+      "article_links": [],
+      "limits": "This records a substantive project choice. It does not assert that a third article was completed or that the research mechanism was proven."
+    },
+    {
+      "id": "C37",
+      "label": "Different kinds of confidentiality have different rules",
+      "speaker": "assistant",
+      "source_ids": [
+        "F2-028"
+      ],
+      "proposition": "The assistant distinguishes the sacramental seal from other confidential conversations and corrects a source-reference detail.",
+      "evidence": [
+        {
+          "source": "F2-028",
+          "quote": "The crucial distinction is with an ordinary confidential conversation, pastoral counselling or spiritual direction."
+        }
+      ],
+      "direction_kinds": [],
+      "context_sources": [
+        "F2-027"
+      ],
+      "followup": {
+        "status": "uncertain",
+        "source_ids": [
+          "F1-061"
+        ],
+        "rationale": "F1-061 revisits the source categories, but the cross-thread ordering is provisional. It is excluded from the observed-follow-up rate denominator."
+      },
+      "outcomes": [],
+      "article_links": [
+        {
+          "section_id": "A2-S05",
+          "relationship": "retained",
+          "rationale": "The final article distinguishes qualified confidentiality and provider-blind arrangements from sacramental secrecy."
+        }
+      ],
+      "limits": "A later cross-thread return is plausible, but exact cross-thread sequence and the human’s assimilation of the distinction are not established. The record contains no later human message in F2."
+    },
+    {
+      "id": "C38",
+      "label": "Reopen the source categories before accepting the draft",
+      "speaker": "human",
+      "source_ids": [
+        "F1-061"
+      ],
+      "proposition": "The human requests precise treatment of exceptional disclosure while still holding an uncertain interpretation of the relevant categories.",
+      "evidence": [
+        {
+          "source": "F1-061",
+          "quote": "I am comparing the passages on the sacramental seal and professional secrets in the Catechism. Should the paragraph be rewritten carefully to distinguish them?"
+        }
+      ],
+      "direction_kinds": [
+        "reopen"
+      ],
+      "context_sources": [
+        "F1-060"
+      ],
+      "followup": {
+        "status": "observed",
+        "source_ids": [
+          "F1-062"
+        ],
+        "rationale": "The later cited interlocutor contribution addresses this specific proposition or proposed direction; uptake is coded separately below."
+      },
+      "outcomes": [
+        {
+          "kind": "qualified",
+          "source_ids": [
+            "F1-062"
+          ],
+          "rationale": "The assistant locates the exception in professional secrets rather than sacramental secrecy and supplies a differentiated formulation."
+        },
+        {
+          "kind": "challenged",
+          "source_ids": [
+            "F1-062"
+          ],
+          "rationale": "The assistant corrects the human’s apparent extension of exceptional disclosure to the sacramental seal."
+        }
+      ],
+      "article_links": [
+        {
+          "section_id": "A2-S05",
+          "relationship": "qualified",
+          "rationale": "The final section reflects the corrected distinctions; the human question should not be counted as already supplying the correct answer."
+        }
+      ],
+      "limits": "This is a request for source precision, not evidence that the human already understood the correction or later applied it."
+    },
+    {
+      "id": "C39",
+      "label": "Correct the exception without equating technical secrecy with a sacrament",
+      "speaker": "assistant",
+      "source_ids": [
+        "F1-062"
+      ],
+      "proposition": "The assistant corrects the source categories and supplies a formulation distinguishing a qualified promise, bounded provider blindness and the sacramental seal.",
+      "evidence": [
+        {
+          "source": "F1-062",
+          "quote": "The crucial correction is: the “exceptional cases” in Catechism §2491 concern professional secrets and other confidential information—not the sacramental seal."
+        }
+      ],
+      "direction_kinds": [],
+      "context_sources": [
+        "F1-061"
+      ],
+      "followup": {
+        "status": "none_in_record",
+        "source_ids": [],
+        "rationale": "No later relevant interlocutor response is available in this thread for this selected proposition."
+      },
+      "outcomes": [],
+      "article_links": [
+        {
+          "section_id": "A2-S05",
+          "relationship": "retained",
+          "rationale": "The final article retains the distinction and the warning against treating an AI forum as sacramentally sealed."
+        }
+      ],
+      "limits": "This is a terminal correction in the available thread, with no later observed human assent or application. Its article retention does not establish learning."
+    }
+  ]
+}

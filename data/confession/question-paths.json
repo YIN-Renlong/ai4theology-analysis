@@ -1,0 +1,1415 @@
+{
+  "schema_version": 1,
+  "scope": "Five selected, thread-local question paths in the public confession corpus. They connect documented conceptual elaboration, expressed involvement and interpretive article integration; they do not exhaust every contribution or form a global timeline.",
+  "selection_rule": "Paths were selected to cover confidentiality and engineering, identity and theological conversion, agency and protection, systemic safety and moral framing, and the researcher’s subsequent commitment. Events retain both speakers and include clarification requests, uncertainty and later correction rather than only apparent breakthroughs.",
+  "limitations": [
+    "These are AI-assisted, source-grounded annotations, not independent human validation. Every quoted evidence span must occur literally in the corresponding public excerpt.",
+    "Events use local message order. Gaps contain other conversation or editorial work, and no elapsed duration or complete global order is inferred.",
+    "A relationship ID denotes one explicit conceptual relation within a selected path. Repeated IDs record recurrence; a first selected appearance is not proof of originality in the full archive or literature.",
+    "A relationship may be proposed, questioned, challenged or qualified. Its annotation does not verify its truth, theological adequacy or empirical effectiveness.",
+    "Counts of relationships describe elaboration in selected passages, not insight, intelligence, mastery, emotional intensity or a causal effect of AI.",
+    "Pursuit marks identify explicit statements or actions. No mark means that the selected excerpt supplies no coded evidence, not that the participant lacked interest or commitment.",
+    "Article links are substantive interpretive alignments, not sole authorship or proof that a source caused final wording. A proposed project may have no demonstrated article outcome.",
+    "The retrospective account comes from the researcher’s later report. It is kept separate from historical per-message evidence and supplies no invented numerical ratings."
+  ],
+  "paths": [
+    {
+      "id": "Q01",
+      "title": "From a privacy promise to verifiable confidentiality",
+      "thread": "F1",
+      "summary": "A question about recording develops into requirements for adoption, prior disclosure of limits, technical evidence and versioned trust. The human identifies an independent article, while a later canonical correction remains an open learning opportunity.",
+      "events": [
+        {
+          "id": "Q01-E01",
+          "message": "F1-017",
+          "label": "Can a promise resolve the recording problem?",
+          "state": "The human asks how a confession-like purpose can be supported when communication may leave an institutional record.",
+          "relationships": [
+            {
+              "id": "Q01-R01",
+              "label": "Recording and the confidentiality promise",
+              "quote": "I think recording the communication would directly conflict with current canon law. But without this, how can we communicate with AI?"
+            },
+            {
+              "id": "Q01-R02",
+              "label": "A privacy declaration requires trust",
+              "quote": "Perhaps the only possibility is a Vatican-trained AI explicitly saying that confession will not be recorded, and people would need to trust it."
+            }
+          ],
+          "pursuit": [
+            {
+              "kind": "return",
+              "quote": "Saying that AI cannot receive sacramental confession does not seem to resolve the problem.",
+              "rationale": "The human rejects a categorical answer as insufficient for the practical and institutional question."
+            }
+          ]
+        },
+        {
+          "id": "Q01-E02",
+          "message": "F1-018",
+          "label": "Processing, retention and institutional access separate",
+          "state": "AI distinguishes processing from keeping a transcript and connects the privacy promise to architecture and audit.",
+          "relationships": [
+            {
+              "id": "Q01-R03",
+              "label": "Processing need not entail durable retention",
+              "quote": "A machine must process the words, but processing and recording are separable:"
+            },
+            {
+              "id": "Q01-R04",
+              "label": "Architecture and audit support a privacy promise",
+              "quote": "Its architecture would have to make durable recording and secondary use technically difficult and independently auditable."
+            },
+            {
+              "id": "Q01-R05",
+              "label": "Provider access constrains provider reporting",
+              "quote": "if the institution truly does not possess the content, it cannot secretly report it."
+            }
+          ],
+          "pursuit": []
+        },
+        {
+          "id": "Q01-E03",
+          "message": "F1-049",
+          "label": "An unused specialist product cannot reach its users",
+          "state": "The human challenges the separate-product proposal and makes likely adoption a condition of an effective design.",
+          "relationships": [
+            {
+              "id": "Q01-R06",
+              "label": "Adoption conditions practical reach",
+              "quote": "If a dangerous person will not use the specialist system, the design becomes useless."
+            }
+          ],
+          "pursuit": [
+            {
+              "kind": "valuing",
+              "quote": "These problems are incredibly important, especially the risk that people will see AI confession as false or even as betrayal.",
+              "rationale": "The value statement concerns trust and possible betrayal, rather than an undifferentiated positive sentiment."
+            },
+            {
+              "kind": "challenge",
+              "quote": "Your conclusion should be reconsidered in light of this discussion.",
+              "rationale": "The human explicitly asks for revision after introducing the adoption objection."
+            }
+          ]
+        },
+        {
+          "id": "Q01-E04",
+          "message": "F1-050",
+          "label": "Separate purposes and powers, not necessarily products",
+          "state": "AI acknowledges the adoption objection and revises its proposed institutional arrangement.",
+          "relationships": [
+            {
+              "id": "Q01-R07",
+              "label": "Shared capability need not imply shared authority",
+              "quote": "It should be between purposes, data flows, authorities and forums—even when both functions use the same frontier-model capability."
+            },
+            {
+              "id": "Q01-R08",
+              "label": "Monitoring changes what it can observe",
+              "quote": "This means observability is endogenous: the monitoring system changes the behaviour it is trying to observe."
+            }
+          ],
+          "pursuit": []
+        },
+        {
+          "id": "Q01-E05",
+          "message": "F1-051",
+          "label": "Will users believe the threshold?",
+          "state": "The human asks whether the arrangement will be credible before disclosure and introduces prior work on deletion as a resource.",
+          "relationships": [
+            {
+              "id": "Q01-R09",
+              "label": "Expected reporting can affect disclosure",
+              "quote": "If reporting during confession has consequences, could it undermine the purpose of confession? Whether people would genuinely repent or use the system this way becomes a large question."
+            },
+            {
+              "id": "Q01-R05",
+              "label": "Provider access constrains provider reporting",
+              "quote": "If only the user can see the chat, the result could be very different."
+            }
+          ],
+          "pursuit": [
+            {
+              "kind": "return",
+              "quote": "There may be a serious conflict between the design and the actual experience.",
+              "rationale": "The human reopens trust after the revised technical/institutional proposal."
+            },
+            {
+              "kind": "source",
+              "quote": "I have written an article on deletion in another context that may be relevant.",
+              "rationale": "The human brings prior engineering work into the new confidentiality question."
+            }
+          ]
+        },
+        {
+          "id": "Q01-E06",
+          "message": "F1-052",
+          "label": "The promise must precede classification",
+          "state": "AI distinguishes an operationally narrow threshold from its possible effect on every preceding disclosure.",
+          "relationships": [
+            {
+              "id": "Q01-R09",
+              "label": "Expected reporting can affect disclosure",
+              "quote": "Because users cannot know in advance whether their words will cross it, the possibility of reporting shadows every disclosure made before it."
+            },
+            {
+              "id": "Q01-R10",
+              "label": "The confidentiality promise precedes risk classification",
+              "quote": "The confidentiality covenant must precede risk classification. Risk classification cannot retroactively determine what promise governed the disclosure through which the risk became knowable."
+            },
+            {
+              "id": "Q01-R04",
+              "label": "Architecture and audit support a privacy promise",
+              "quote": "Data architecture must support purpose limitation; policy language alone cannot."
+            }
+          ],
+          "pursuit": []
+        },
+        {
+          "id": "Q01-E07",
+          "message": "F1-053",
+          "label": "How could the penitent know?",
+          "state": "The human sharpens the requirement from a declaration to technically supported limits on access, then proposes a separate article.",
+          "relationships": [
+            {
+              "id": "Q01-R04",
+              "label": "Architecture and audit support a privacy promise",
+              "quote": "At an engineering level, my article goes deeper: confidentiality should mean that even the provider cannot technically see the content, not just that it promises not to."
+            }
+          ],
+          "pursuit": [
+            {
+              "kind": "return",
+              "quote": "Yes, but the next question is: how will the penitent trust this?",
+              "rationale": "The next question tests the epistemic basis of the arrangement rather than merely requesting more detail."
+            },
+            {
+              "kind": "source",
+              "quote": "My deletion question now seems very important. You can cite the article and its formulations, because this must be trust, not merely a declaration.",
+              "rationale": "The earlier source is explicitly made central to the new question."
+            },
+            {
+              "kind": "commitment",
+              "quote": "I can now see that this appendix could become an independent article, perhaps for publication.",
+              "rationale": "The human identifies a distinct research project; this is a proposed commitment, not proof of publication."
+            }
+          ]
+        },
+        {
+          "id": "Q01-E08",
+          "message": "F1-054",
+          "label": "Verification becomes bounded and versioned",
+          "state": "AI develops candidate architectures while specifying limits of encryption, attestation and technical secrecy.",
+          "relationships": [
+            {
+              "id": "Q01-R04",
+              "label": "Architecture and audit support a privacy promise",
+              "quote": "The system must identify the postcondition it promises and provide evidence proportionate to that promise."
+            },
+            {
+              "id": "Q01-R11",
+              "label": "Transport encryption does not determine plaintext access",
+              "quote": "Transport encryption alone is insufficient because the provider may decrypt the message on its servers."
+            },
+            {
+              "id": "Q01-R12",
+              "label": "Updates can change confidentiality powers",
+              "quote": "A protected model version could be safe today, while a later update silently introduces logging or an external risk signal. Therefore, confidentiality must be versioned and attestable for every session."
+            },
+            {
+              "id": "Q01-R13",
+              "label": "Technical secrecy does not confer sacramental status",
+              "quote": "Technical secrecy alone cannot determine sacramental status."
+            }
+          ],
+          "pursuit": []
+        },
+        {
+          "id": "Q01-E09",
+          "message": "F1-061",
+          "label": "A source question remains unresolved",
+          "state": "The human asks for a more precise account of exceptional disclosure but still appears to transfer an exception between different confidentiality categories.",
+          "relationships": [],
+          "pursuit": [
+            {
+              "kind": "source",
+              "quote": "I am comparing the passages on the sacramental seal and professional secrets in the Catechism.",
+              "rationale": "The source comparison prompts a correction; it does not itself demonstrate a correct distinction."
+            },
+            {
+              "kind": "return",
+              "quote": "Should the paragraph be rewritten carefully to distinguish them?",
+              "rationale": "The human reopens a completed formulation rather than treating the article as settled."
+            }
+          ]
+        },
+        {
+          "id": "Q01-E10",
+          "message": "F1-062",
+          "label": "AI corrects the confidentiality categories",
+          "state": "AI distinguishes professional secrecy, the extra-sacramental internal forum and the sacramental seal. No later human application is recorded in this thread.",
+          "relationships": [
+            {
+              "id": "Q01-R14",
+              "label": "An exception for professional secrets does not qualify the seal",
+              "quote": "the “exceptional cases” in Catechism §2491 concern professional secrets and other confidential information—not the sacramental seal. The extra-sacramental internal forum is a third, distinct category."
+            },
+            {
+              "id": "Q01-R13",
+              "label": "Technical secrecy does not confer sacramental status",
+              "quote": "it should not equate the second with the sacramental seal."
+            }
+          ],
+          "pursuit": []
+        }
+      ],
+      "links": [
+        {
+          "source": "Q01-E01",
+          "target": "Q01-E02",
+          "kind": "develops",
+          "rationale": "The reply separates processing and retention and specifies architectural support for a promise."
+        },
+        {
+          "source": "Q01-E03",
+          "target": "Q01-E04",
+          "kind": "revises",
+          "rationale": "The assistant explicitly acknowledges the adoption objection and changes product separation to separated purposes and powers."
+        },
+        {
+          "source": "Q01-E02",
+          "target": "Q01-E05",
+          "kind": "returns",
+          "rationale": "The human returns to recording, reporting and trust after the institutional arrangement has changed."
+        },
+        {
+          "source": "Q01-E04",
+          "target": "Q01-E05",
+          "kind": "challenges",
+          "rationale": "The human asks whether the revised arrangement would be credible to the person disclosing."
+        },
+        {
+          "source": "Q01-E05",
+          "target": "Q01-E06",
+          "kind": "develops",
+          "rationale": "The response turns the concern about a threshold into a rule about the timing of the confidentiality promise."
+        },
+        {
+          "source": "Q01-E06",
+          "target": "Q01-E07",
+          "kind": "challenges",
+          "rationale": "The human asks how the person could know that a declared covenant is supported."
+        },
+        {
+          "source": "Q01-E07",
+          "target": "Q01-E08",
+          "kind": "develops",
+          "rationale": "The reply supplies architectural approaches, verification conditions and limits."
+        },
+        {
+          "source": "Q01-E05",
+          "target": "Q01-E09",
+          "kind": "returns",
+          "rationale": "The later human request reopens the exception language already present in the earlier threshold discussion."
+        },
+        {
+          "source": "Q01-E09",
+          "target": "Q01-E10",
+          "kind": "revises",
+          "rationale": "The reply corrects the category to which the exception belongs; no further human uptake is assumed."
+        }
+      ],
+      "article_links": [
+        {
+          "section_id": "A1-S25",
+          "event_ids": [
+            "Q01-E01",
+            "Q01-E02"
+          ],
+          "role": "proposal",
+          "rationale": "The section separates processing from persistence and links privacy to architecture."
+        },
+        {
+          "section_id": "A2-S05",
+          "event_ids": [
+            "Q01-E05",
+            "Q01-E06",
+            "Q01-E09",
+            "Q01-E10"
+          ],
+          "role": "criterion",
+          "rationale": "The final section distinguishes qualified confidentiality, technical inaccessibility and the sacramental seal."
+        },
+        {
+          "section_id": "A2-S06",
+          "event_ids": [
+            "Q01-E03",
+            "Q01-E04"
+          ],
+          "role": "objection",
+          "rationale": "The arrangement addresses the adoption objection by using shared capabilities with differentiated purposes."
+        },
+        {
+          "section_id": "A2-S07",
+          "event_ids": [
+            "Q01-E05",
+            "Q01-E07",
+            "Q01-E08"
+          ],
+          "role": "question",
+          "rationale": "The section explicitly asks what the provider can technically do, not merely what it promises."
+        },
+        {
+          "section_id": "A2-S08",
+          "event_ids": [
+            "Q01-E07",
+            "Q01-E08"
+          ],
+          "role": "proposal",
+          "rationale": "The article develops bounded evidence, attestation, keys and institutions as grounds of trust."
+        },
+        {
+          "section_id": "A2-S10",
+          "event_ids": [
+            "Q01-E04",
+            "Q01-E06",
+            "Q01-E07",
+            "Q01-E08"
+          ],
+          "role": "proposal",
+          "rationale": "The architecture distributes roles and powers across technical and institutional components."
+        },
+        {
+          "section_id": "A2-S15",
+          "event_ids": [
+            "Q01-E07",
+            "Q01-E08"
+          ],
+          "role": "question",
+          "rationale": "The final question concerns keys, code changes, signals and authority over the forum boundary."
+        }
+      ]
+    },
+    {
+      "id": "Q02",
+      "title": "From uncertain identity to moral address and conversion",
+      "thread": "F1",
+      "summary": "The human first states the identity-independent relation, then develops its coverage implications. AI names and formalises the relation and supplies theological qualifications; the final exchange does not establish the effectiveness of a proposed system.",
+      "events": [
+        {
+          "id": "Q02-E01",
+          "message": "F1-041",
+          "label": "Moral address may survive lost identification",
+          "state": "The human explicitly notices that guiding confession need not require identification, while proposing an unverified claim about adaptation and future harm.",
+          "relationships": [
+            {
+              "id": "Q02-R01",
+              "label": "Moral address need not require civil identification",
+              "quote": "Even if a chatbot is used as a confessional, it could still function after the suspect changes accounts, because guiding confession does not require knowing the specific person!"
+            }
+          ],
+          "pursuit": [
+            {
+              "kind": "valuing",
+              "quote": "However, I have thought of something!",
+              "rationale": "The human explicitly marks discovery in the recorded exchange."
+            },
+            {
+              "kind": "concern",
+              "quote": "A more worrying paradox is that, after this action becomes public, perpetrators are very likely to find simple technical means to hide their location and accounts rather than stop using the system.",
+              "rationale": "The concern motivates the question, while its prevalence claim remains unverified."
+            }
+          ]
+        },
+        {
+          "id": "Q02-E02",
+          "message": "F1-042",
+          "label": "The distinction receives a name and limits",
+          "state": "AI names moral addressability and institutional identifiability while rejecting unsupported prevalence and counterfactual claims.",
+          "relationships": [
+            {
+              "id": "Q02-R01",
+              "label": "Moral address need not require civil identification",
+              "quote": "A confessional or de-escalatory function requires moral addressability; protective reporting requires institutional identifiability."
+            },
+            {
+              "id": "Q02-R02",
+              "label": "Adaptation prevalence and harm require evidence",
+              "quote": "We can say that motivated users may adapt and that the ease, prevalence and effectiveness of adaptation require empirical study."
+            }
+          ],
+          "pursuit": []
+        },
+        {
+          "id": "Q02-E03",
+          "message": "F1-043",
+          "label": "A foreseeable failure becomes a design condition",
+          "state": "The human argues that technically possible identification failure should shape design and states the different coverage domains in prose.",
+          "relationships": [
+            {
+              "id": "Q02-R01",
+              "label": "Moral address need not require civil identification",
+              "quote": "an AI confessional could still function after someone changes accounts, because guiding confession does not require knowing the specific person."
+            },
+            {
+              "id": "Q02-R03",
+              "label": "Reporting and conversation have different coverage domains",
+              "quote": "Reporting can only handle situations where the account and person are really connected. AI confession and conversation can address both situations, including when that connection is absent and reporting cannot operate."
+            }
+          ],
+          "pursuit": [
+            {
+              "kind": "challenge",
+              "quote": "You cannot be too conservative about this. With an engineering research background, I know how easy this can be. If you intend to protect people, you must not underestimate its importance.",
+              "rationale": "The human resists the response and brings an engineering perspective to foreseeable failure."
+            },
+            {
+              "kind": "return",
+              "quote": "We can analyse the necessity further:",
+              "rationale": "The human explicitly chooses to develop the newly identified relation further."
+            }
+          ]
+        },
+        {
+          "id": "Q02-E04",
+          "message": "F1-044",
+          "label": "AI formalises coverage without proving effectiveness",
+          "state": "AI acknowledges the engineering objection and gives the coverage relation a set-based formulation.",
+          "relationships": [
+            {
+              "id": "Q02-R03",
+              "label": "Reporting and conversation have different coverage domains",
+              "quote": "Conversational moral intervention can potentially operate across $H$, including the part outside $A$:"
+            },
+            {
+              "id": "Q02-R04",
+              "label": "Wider coverage does not establish superior effectiveness",
+              "quote": "This does not mean confessional de-escalation is globally superior. It cannot physically restrain someone who refuses to change. It means its operational domain is larger."
+            }
+          ],
+          "pursuit": []
+        },
+        {
+          "id": "Q02-E05",
+          "message": "F1-045",
+          "label": "The human asks for theological interpretation",
+          "state": "The human explicitly retains the formulation, acknowledges that success is not guaranteed and asks for biblical interpretation.",
+          "relationships": [
+            {
+              "id": "Q02-R04",
+              "label": "Wider coverage does not establish superior effectiveness",
+              "quote": "It cannot guarantee success in every case, but even if it saves one person, would that not be a great grace?"
+            }
+          ],
+          "pursuit": [
+            {
+              "kind": "valuing",
+              "quote": "Yes, this formulation is very important and must be kept.",
+              "rationale": "The human identifies a particular formulation as valuable and asks to retain it."
+            },
+            {
+              "kind": "source",
+              "quote": "Does this have a biblical interpretation? Please explain it.",
+              "rationale": "The human seeks theological interpretation rather than assuming the engineering model supplies it."
+            }
+          ]
+        },
+        {
+          "id": "Q02-E06",
+          "message": "F1-046",
+          "label": "Conversion adds theological and protective conditions",
+          "state": "AI connects warning, conversion and restitution, while distinguishing wider operational coverage from practical effectiveness.",
+          "relationships": [
+            {
+              "id": "Q02-R04",
+              "label": "Wider coverage does not establish superior effectiveness",
+              "quote": "This proves a difference in coverage, not a guaranteed difference in effectiveness:"
+            },
+            {
+              "id": "Q02-R05",
+              "label": "Conversion remains a human response to grace",
+              "quote": "In Catholic theology, grace comes from God, and the moral response remains the human person’s."
+            },
+            {
+              "id": "Q02-R06",
+              "label": "Protective warning and conversion can work together",
+              "quote": "It suggests that protective interruption and conversion can operate together."
+            },
+            {
+              "id": "Q02-R07",
+              "label": "Conversion requires more than stated regret",
+              "quote": "A chatbot should not declare conversion complete because the user expresses regret. The fruits of conversion include concrete changes that reduce another person’s danger."
+            }
+          ],
+          "pursuit": []
+        }
+      ],
+      "links": [
+        {
+          "source": "Q02-E01",
+          "target": "Q02-E02",
+          "kind": "develops",
+          "rationale": "AI names the distinction already introduced in the human observation and limits unsupported empirical claims."
+        },
+        {
+          "source": "Q02-E02",
+          "target": "Q02-E03",
+          "kind": "challenges",
+          "rationale": "The human redirects attention from prevalence estimates to a foreseeable engineering failure condition."
+        },
+        {
+          "source": "Q02-E01",
+          "target": "Q02-E03",
+          "kind": "returns",
+          "rationale": "The human returns to the initial insight and states the two coverage domains explicitly."
+        },
+        {
+          "source": "Q02-E03",
+          "target": "Q02-E04",
+          "kind": "revises",
+          "rationale": "AI acknowledges the objection and formalises the coverage comparison."
+        },
+        {
+          "source": "Q02-E04",
+          "target": "Q02-E05",
+          "kind": "develops",
+          "rationale": "The human retains the model but asks for its theological significance."
+        },
+        {
+          "source": "Q02-E05",
+          "target": "Q02-E06",
+          "kind": "develops",
+          "rationale": "The reply introduces biblical conversion and restitution and distinguishes these from guaranteed performance."
+        }
+      ],
+      "article_links": [
+        {
+          "section_id": "A2-S01",
+          "event_ids": [
+            "Q02-E01",
+            "Q02-E02",
+            "Q02-E03"
+          ],
+          "role": "objection",
+          "rationale": "The section treats adaptation as a credible pathway whose prevalence and net effect still need study."
+        },
+        {
+          "section_id": "A2-S02",
+          "event_ids": [
+            "Q02-E01",
+            "Q02-E02",
+            "Q02-E03",
+            "Q02-E04"
+          ],
+          "role": "claim",
+          "rationale": "The article preserves the identity-dependent versus identity-independent distinction."
+        },
+        {
+          "section_id": "A2-S03",
+          "event_ids": [
+            "Q02-E03",
+            "Q02-E05",
+            "Q02-E06"
+          ],
+          "role": "criterion",
+          "rationale": "The section connects a technical failure mode with the person remaining a possible addressee of moral intervention."
+        },
+        {
+          "section_id": "A2-S14",
+          "event_ids": [
+            "Q02-E02",
+            "Q02-E04",
+            "Q02-E06"
+          ],
+          "role": "objection",
+          "rationale": "The article retains the different residual risks rather than identifying one architecture as universally effective."
+        }
+      ]
+    },
+    {
+      "id": "Q03",
+      "title": "From voluntary disclosure to evidence of protective change",
+      "thread": "F1",
+      "summary": "A source request becomes a human proposal about agency, then a challenge to a temporal assumption. The resulting account asks what would count as actual protective change. The record supports this conceptual development, not the effectiveness of persuasion.",
+      "events": [
+        {
+          "id": "Q03-E01",
+          "message": "F1-009",
+          "label": "Can confidential confession disclose danger?",
+          "state": "The human asks for concrete Catholic evidence and questions why a person intending harm would voluntarily disclose it.",
+          "relationships": [],
+          "pursuit": [
+            {
+              "kind": "valuing",
+              "quote": "I think this is the core. It seems to open even further questions.",
+              "rationale": "The human explicitly values the question and seeks further inquiry."
+            },
+            {
+              "kind": "source",
+              "quote": "From a Catholic perspective, are there really instances where people confess to priests about dangerous acts? Are there any specific cases?",
+              "rationale": "The human requests evidence rather than assuming that the analogy holds."
+            }
+          ]
+        },
+        {
+          "id": "Q03-E02",
+          "message": "F1-010",
+          "label": "A source describes voluntary disclosure through another channel",
+          "state": "AI presents guidance about the confessor inviting disclosure elsewhere and separates several intervention thresholds.",
+          "relationships": [
+            {
+              "id": "Q03-R01",
+              "label": "Protected confession can invite voluntary external disclosure",
+              "quote": "the information remains under the strict sacramental seal, but the confessor should try to persuade the penitent to disclose it through another channel so that the appropriate authorities can act."
+            },
+            {
+              "id": "Q03-R02",
+              "label": "Protective action contains different transitions",
+              "quote": "“Report or do not report” compresses several morally different decisions into one binary choice."
+            },
+            {
+              "id": "Q03-R03",
+              "label": "A functioning seal limits observable evidence",
+              "quote": "The more perfectly the seal is observed, the less society can empirically know how often confession prevented violence, failed to prevent it, or received dangerous disclosures at all."
+            }
+          ],
+          "pursuit": []
+        },
+        {
+          "id": "Q03-E03",
+          "message": "F1-011",
+          "label": "The human transfers the source into an AI design question",
+          "state": "The human proposes inviting the person to act through conscience and free will rather than treating disclosure only as the provider’s act.",
+          "relationships": [
+            {
+              "id": "Q03-R01",
+              "label": "Protected confession can invite voluntary external disclosure",
+              "quote": "instead of reporting the person itself, persuade the penitent to disclose through another channel so that the appropriate authorities can act?"
+            },
+            {
+              "id": "Q03-R04",
+              "label": "Voluntary disclosure exercises personal agency",
+              "quote": "This would ask the person’s own conscience to act and use their free will."
+            }
+          ],
+          "pursuit": [
+            {
+              "kind": "valuing",
+              "quote": "This part seems much more subtle.",
+              "rationale": "The human expresses a perceived deepening as the proposed arrangement changes."
+            },
+            {
+              "kind": "return",
+              "quote": "The role of AI seems fundamentally changed, although it acts similarly. Is this indeed a new kind of reality?",
+              "rationale": "The human continues beyond the procedural analogy to ask what the changed relationship means."
+            }
+          ]
+        },
+        {
+          "id": "Q03-E04",
+          "message": "F1-012",
+          "label": "AI distinguishes personal transition and institutional use",
+          "state": "AI articulates the person’s transition between forums and adds an emergency qualification to the proposed design.",
+          "relationships": [
+            {
+              "id": "Q03-R04",
+              "label": "Voluntary disclosure exercises personal agency",
+              "quote": "The confessor cannot convert sacramental knowledge into public information, so he asks the penitent freely to perform that transition."
+            },
+            {
+              "id": "Q03-R05",
+              "label": "Emergency protection can constrain waiting for voluntary action",
+              "quote": "agency-mediated disclosure as the preferred path; narrowly governed emergency override when waiting for voluntary action would expose another person to unacceptable danger."
+            },
+            {
+              "id": "Q03-R06",
+              "label": "Existing records make authorised use a separate question",
+              "quote": "repeating it to authorities changes not whether the information exists, but its authorized use and institutional status."
+            }
+          ],
+          "pursuit": []
+        },
+        {
+          "id": "Q03-E05",
+          "message": "F1-013",
+          "label": "Why assume moral change must be slow?",
+          "state": "The human challenges the waiting premise and asks for a theological and canonical account of the altered relationship.",
+          "relationships": [
+            {
+              "id": "Q03-R07",
+              "label": "Persuasion speed is an open design possibility",
+              "quote": "The chat might do it even faster, more efficiently and more convincingly. Why is waiting necessarily required?"
+            }
+          ],
+          "pursuit": [
+            {
+              "kind": "challenge",
+              "quote": "A priest can do that, but why can a chat with AI not do it?",
+              "rationale": "The objection targets a premise of the prior account rather than simply requesting expansion."
+            },
+            {
+              "kind": "valuing",
+              "quote": "Now the question goes even further and becomes more complicated.",
+              "rationale": "The human explicitly marks a changed understanding of the question’s complexity."
+            },
+            {
+              "kind": "concern",
+              "quote": "Configuring these relationships seems very important and even urgent. Otherwise, this confusion will continue and perhaps risk the next person in danger.",
+              "rationale": "The human connects research urgency with potential harm, without establishing any measured protective effect."
+            }
+          ]
+        },
+        {
+          "id": "Q03-E06",
+          "message": "F1-014",
+          "label": "The criterion becomes changed conditions of danger",
+          "state": "AI accepts that slowness was not established and distinguishes persuasive language from changed intention, capacity and opportunity.",
+          "relationships": [
+            {
+              "id": "Q03-R07",
+              "label": "Persuasion speed is an open design possibility",
+              "quote": "It implied that moral transformation must necessarily be slow. That is not established."
+            },
+            {
+              "id": "Q03-R08",
+              "label": "Protective evaluation concerns changed conditions, not elapsed time",
+              "quote": "The threshold should not be measured merely by elapsed time, but by verified change in the conditions that made violence possible."
+            },
+            {
+              "id": "Q03-R09",
+              "label": "Persuasive words do not establish conversion",
+              "quote": "AI can send a powerful sentence instantly. Conversion is not identical to receiving a powerful sentence. What matters is whether the person’s intention, capacity and opportunity have actually changed."
+            }
+          ],
+          "pursuit": []
+        }
+      ],
+      "links": [
+        {
+          "source": "Q03-E01",
+          "target": "Q03-E02",
+          "kind": "develops",
+          "rationale": "The source request receives a protected-disclosure example and distinctions among thresholds."
+        },
+        {
+          "source": "Q03-E02",
+          "target": "Q03-E03",
+          "kind": "develops",
+          "rationale": "The human transfers the invitation to voluntary disclosure into the AI setting."
+        },
+        {
+          "source": "Q03-E03",
+          "target": "Q03-E04",
+          "kind": "develops",
+          "rationale": "AI gives the transition a formal name and specifies limits."
+        },
+        {
+          "source": "Q03-E04",
+          "target": "Q03-E05",
+          "kind": "challenges",
+          "rationale": "The human disputes the assumption that a voluntary route must entail prolonged waiting."
+        },
+        {
+          "source": "Q03-E05",
+          "target": "Q03-E06",
+          "kind": "revises",
+          "rationale": "AI acknowledges the premise challenge and changes the criterion from duration to conditions of danger."
+        }
+      ],
+      "article_links": [
+        {
+          "section_id": "A1-S16",
+          "event_ids": [
+            "Q03-E05",
+            "Q03-E06"
+          ],
+          "role": "question",
+          "rationale": "The article asks how persuasive capacity may change the responsibilities of a safety system."
+        },
+        {
+          "section_id": "A1-S17",
+          "event_ids": [
+            "Q03-E03",
+            "Q03-E04",
+            "Q03-E06"
+          ],
+          "role": "criterion",
+          "rationale": "The account of persuasion requires responsible agency and concrete protective consequences."
+        },
+        {
+          "section_id": "A1-S18",
+          "event_ids": [
+            "Q03-E02",
+            "Q03-E03",
+            "Q03-E04"
+          ],
+          "role": "proposal",
+          "rationale": "The source-guided invitation to voluntary disclosure is preserved as an active response within a protected forum."
+        },
+        {
+          "section_id": "A1-S28",
+          "event_ids": [
+            "Q03-E06"
+          ],
+          "role": "claim",
+          "rationale": "The article describes a mediated moral relationship with distributed influence and unresolved responsibilities."
+        }
+      ]
+    },
+    {
+      "id": "Q04",
+      "title": "From a reported intervention to the design of protection",
+      "thread": "F3",
+      "summary": "The human’s opening concern is already substantive. Repeated questions distinguish possible displacement, continued moral engagement and institutional power. AI corrects an analogy, then must correct its own moral framing after the human objects.",
+      "events": [
+        {
+          "id": "Q04-E01",
+          "message": "F3-001",
+          "label": "A reported intervention raises a future-protection question",
+          "state": "The opening question already connects confession, future behaviour and protection; it is not treated as intellectually empty.",
+          "relationships": [
+            {
+              "id": "Q04-R01",
+              "label": "Public reporting may change subsequent disclosure",
+              "quote": "If this is true, might this signal a very important shift in how users will behave towards AI companies?"
+            }
+          ],
+          "pursuit": [
+            {
+              "kind": "source",
+              "quote": "Can you please verify the authenticity of this news?",
+              "rationale": "The human begins by requesting verification of the reported case."
+            },
+            {
+              "kind": "valuing",
+              "quote": "I think this should be carefully analysed.",
+              "rationale": "The human explicitly identifies the topic as worthy of analysis."
+            }
+          ]
+        },
+        {
+          "id": "Q04-E02",
+          "message": "F3-003",
+          "label": "Does danger move out of sight?",
+          "state": "The human proposes adaptation as a possible failure condition and also makes an unsupported inference about missing replies; the latter is not accepted as a finding.",
+          "relationships": [
+            {
+              "id": "Q04-R02",
+              "label": "Displacement may preserve danger while reducing observability",
+              "quote": "Perhaps this will work only once? After that, perhaps they will try to hide it and still do the same thing; then this mechanism will fail, and the people who really need protection will lose it."
+            }
+          ],
+          "pursuit": [
+            {
+              "kind": "concern",
+              "quote": "Yes, this is the risk I am worried about.",
+              "rationale": "The worry is explicit; its intensity is not inferred from punctuation or length."
+            }
+          ]
+        },
+        {
+          "id": "Q04-E03",
+          "message": "F3-007",
+          "label": "The human reports a perceived deepening",
+          "state": "The human notices greater complexity. This event adds no newly specified conceptual relationship in the selected excerpt.",
+          "relationships": [],
+          "pursuit": [
+            {
+              "kind": "valuing",
+              "quote": "I think the problem is even deeper than I thought, right?",
+              "rationale": "This is a contemporaneous report of perceived deepening, not a computed proficiency increase."
+            }
+          ]
+        },
+        {
+          "id": "Q04-E04",
+          "message": "F3-013",
+          "label": "A moral-change route complicates the initial comparison",
+          "state": "The human links continued disclosure to a possible preventive route, proposes a trolley analogy and challenges the claim that framing can remove reputational risk.",
+          "relationships": [
+            {
+              "id": "Q04-R03",
+              "label": "Lost disclosure may remove a preventive opportunity",
+              "quote": "Perhaps this could save or convert many other people, or guide them toward confession. But perhaps people will give up confessing here and lose that possibility."
+            },
+            {
+              "id": "Q04-R04",
+              "label": "The institutional listener changes the confidentiality relation",
+              "quote": "A priest is a real person; what you tell one priest may remain confidential with him. With AI things are different: you do not know who is going to listen to your voice."
+            }
+          ],
+          "pursuit": [
+            {
+              "kind": "concern",
+              "quote": "This concerns people's lives, so we must think carefully.",
+              "rationale": "The human states why the inquiry matters morally."
+            },
+            {
+              "kind": "challenge",
+              "quote": "Do you think people can be prevented from misunderstanding you just by reading your text? That is naive.",
+              "rationale": "The human challenges a reassuring claim about the consequences of publication."
+            }
+          ]
+        },
+        {
+          "id": "Q04-E05",
+          "message": "F3-014",
+          "label": "AI replaces a fixed choice with system feedback",
+          "state": "AI rejects the one-off trolley framing and proposes redesign, while acknowledging uncertainty about the size of any disclosure cost.",
+          "relationships": [
+            {
+              "id": "Q04-R05",
+              "label": "A policy changes the system in which future choices occur",
+              "quote": "Your problem is much harder because the decision changes the system itself."
+            },
+            {
+              "id": "Q04-R03",
+              "label": "Lost disclosure may remove a preventive opportunity",
+              "quote": "A policy of escalation may carry a second-order safety cost if awareness of escalation reduces precisely the candid disclosure through which de-escalatory intervention becomes possible."
+            },
+            {
+              "id": "Q04-R06",
+              "label": "Design can pursue immediate protection and future prevention together",
+              "quote": "Can we construct C—a system that protects the endangered person while preserving as much as possible of the conditions under which troubled people can disclose, reconsider, repent, or seek help?"
+            }
+          ],
+          "pursuit": []
+        },
+        {
+          "id": "Q04-E06",
+          "message": "F3-017",
+          "label": "The human asks how to compare the alternatives",
+          "state": "The inquiry returns to displacement and asks for a comparison rather than settling the net effect from one case.",
+          "relationships": [
+            {
+              "id": "Q04-R02",
+              "label": "Displacement may preserve danger while reducing observability",
+              "quote": "If they really wanted to do something bad, they would probably find other ways to hide it. Therefore, does this protect one person but also protect other potential victims?"
+            }
+          ],
+          "pursuit": [
+            {
+              "kind": "return",
+              "quote": "Should we compare these two possibilities? What is the best way to handle or measure them?",
+              "rationale": "The human converts concern into a question about comparative investigation."
+            }
+          ]
+        },
+        {
+          "id": "Q04-E07",
+          "message": "F3-018",
+          "label": "A third model and uncertain net effects enter",
+          "state": "AI compares another arrangement and says the overall effect is unknown, but adds a defensive formulation that the human then rejects.",
+          "relationships": [
+            {
+              "id": "Q04-R07",
+              "label": "De-escalation and emergency escalation can be separately governed",
+              "quote": "But if the evidence crosses a very high threshold of grave, credible, sufficiently imminent danger, a separate human-reviewed emergency mechanism becomes available."
+            },
+            {
+              "id": "Q04-R06",
+              "label": "Design can pursue immediate protection and future prevention together",
+              "quote": "must include not only the victim whom the system could see, but also the future persons affected by the institutional architecture created around that intervention."
+            }
+          ],
+          "pursuit": []
+        },
+        {
+          "id": "Q04-E08",
+          "message": "F3-019",
+          "label": "The human rejects a sacrificial interpretation",
+          "state": "The human insists that the goal is wider protection and disputes the assistant’s framing of that intention.",
+          "relationships": [
+            {
+              "id": "Q04-R02",
+              "label": "Displacement may preserve danger while reducing observability",
+              "quote": "if OpenAI blocks this way of ‘confession’, the same bad intention still exists and perhaps will happen another way, transferring it to society."
+            }
+          ],
+          "pursuit": [
+            {
+              "kind": "challenge",
+              "quote": "Why would you think someone who strives to design perfect institutions and systems wants someone to be sacrificed?",
+              "rationale": "The human contests an attribution of moral intention rather than accepting the assistant’s framing."
+            },
+            {
+              "kind": "concern",
+              "quote": "This is very alarming, because if you carefully read my thinking, my approach is exactly the opposite: to better protect the population.",
+              "rationale": "The expressed concern includes the substantive aim and the risk of misrepresentation."
+            }
+          ]
+        },
+        {
+          "id": "Q04-E09",
+          "message": "F3-020",
+          "label": "AI acknowledges the error and reframes the system question",
+          "state": "AI retracts the imported accusation and connects intimate disclosure with both preventive conversation and institutional legibility.",
+          "relationships": [
+            {
+              "id": "Q04-R06",
+              "label": "Design can pursue immediate protection and future prevention together",
+              "quote": "how do we design a system that protects the present victim without destroying a channel that may prevent future victims from ever coming into existence?"
+            },
+            {
+              "id": "Q04-R08",
+              "label": "Disclosure supports distinct preventive pathways",
+              "quote": "it can make dangerous intention speakable enough to be confronted and possibly abandoned, and it can make dangerous intention legible enough to institutions to permit protective intervention. The first depends upon trust; the second can consume that trust."
+            },
+            {
+              "id": "Q04-R09",
+              "label": "Combining institutional roles changes power",
+              "quote": "They have different duties, epistemic standards, confidentiality rules and authorities precisely because combining all those roles in one actor creates enormous power."
+            }
+          ],
+          "pursuit": []
+        }
+      ],
+      "links": [
+        {
+          "source": "Q04-E01",
+          "target": "Q04-E02",
+          "kind": "develops",
+          "rationale": "The human turns the general behaviour question into a possible adaptation mechanism."
+        },
+        {
+          "source": "Q04-E02",
+          "target": "Q04-E03",
+          "kind": "develops",
+          "rationale": "The later self-report registers perceived complexity without adding a relation count."
+        },
+        {
+          "source": "Q04-E02",
+          "target": "Q04-E04",
+          "kind": "returns",
+          "rationale": "The human revisits the risk of lost disclosure and connects it to possible moral change."
+        },
+        {
+          "source": "Q04-E04",
+          "target": "Q04-E05",
+          "kind": "revises",
+          "rationale": "AI replaces the trolley analogy with feedback and redesign and acknowledges the publication concern."
+        },
+        {
+          "source": "Q04-E05",
+          "target": "Q04-E06",
+          "kind": "develops",
+          "rationale": "The human asks how alternative pathways could be compared."
+        },
+        {
+          "source": "Q04-E06",
+          "target": "Q04-E07",
+          "kind": "develops",
+          "rationale": "AI presents a third model and preserves uncertainty about net effects."
+        },
+        {
+          "source": "Q04-E07",
+          "target": "Q04-E08",
+          "kind": "challenges",
+          "rationale": "The human rejects the assistant’s imported accusation about sacrificing the visible victim."
+        },
+        {
+          "source": "Q04-E08",
+          "target": "Q04-E09",
+          "kind": "revises",
+          "rationale": "AI explicitly acknowledges that the defensive framing was its own and reformulates the goal."
+        }
+      ],
+      "article_links": [
+        {
+          "section_id": "A1-S04",
+          "event_ids": [
+            "Q04-E07",
+            "Q04-E08",
+            "Q04-E09"
+          ],
+          "role": "objection",
+          "rationale": "The section recounts the correction of the sacrificial framing and states protection in both directions."
+        },
+        {
+          "section_id": "A1-S05",
+          "event_ids": [
+            "Q04-E04",
+            "Q04-E05",
+            "Q04-E09"
+          ],
+          "role": "proposal",
+          "rationale": "The section develops protected disclosure as a possible preventive resource, not an established effect."
+        },
+        {
+          "section_id": "A1-S06",
+          "event_ids": [
+            "Q04-E04",
+            "Q04-E05"
+          ],
+          "role": "claim",
+          "rationale": "The article retains the feedback-based correction to the trolley analogy."
+        },
+        {
+          "section_id": "A1-S12",
+          "event_ids": [
+            "Q04-E09"
+          ],
+          "role": "claim",
+          "rationale": "The institutional-role model develops the problem of concentrated duties and powers."
+        },
+        {
+          "section_id": "A1-S23",
+          "event_ids": [
+            "Q04-E09"
+          ],
+          "role": "claim",
+          "rationale": "The section distinguishes speakability and legibility and their potentially conflicting conditions."
+        },
+        {
+          "section_id": "A1-S27",
+          "event_ids": [
+            "Q04-E06",
+            "Q04-E07"
+          ],
+          "role": "question",
+          "rationale": "The article turns the alternatives into questions about harm reduction, displacement and other outcomes."
+        }
+      ]
+    },
+    {
+      "id": "Q05",
+      "title": "From concern about an article to a new research commitment",
+      "thread": "F2",
+      "summary": "Criticism and concern about reception lead to a new question about research conditions. The human proposes a further article, but the supplied record does not contain that completed project; no final-article retention is inferred.",
+      "events": [
+        {
+          "id": "Q05-E01",
+          "message": "F2-007",
+          "label": "Is conceptual abundance genuine insight?",
+          "state": "The human asks for criticism of the completed article rather than assuming that fluent output is valuable.",
+          "relationships": [],
+          "pursuit": [
+            {
+              "kind": "challenge",
+              "quote": "Do you think the article has real insight, or is it some AI-generated rubbish?",
+              "rationale": "The human requests an adverse assessment as a live possibility."
+            }
+          ]
+        },
+        {
+          "id": "Q05-E02",
+          "message": "F2-008",
+          "label": "AI separates conceptual richness from evidential support",
+          "state": "AI identifies overlap among concepts and a need for empirical research.",
+          "relationships": [
+            {
+              "id": "Q05-R01",
+              "label": "Conceptual abundance does not establish evidential completeness",
+              "quote": "The pairs are meaningful, but their accumulation can create an impression of systematic completeness that the evidence does not yet justify."
+            },
+            {
+              "id": "Q05-R02",
+              "label": "A plausible mechanism remains distinct from a demonstrated effect",
+              "quote": "The proposed chilling-effect feedback loop is plausible, but not established."
+            }
+          ],
+          "pursuit": []
+        },
+        {
+          "id": "Q05-E03",
+          "message": "F2-013",
+          "label": "Urgency is considered alongside controversy",
+          "state": "The human asks about the research’s importance and potential reception without yet stating a new mechanism.",
+          "relationships": [],
+          "pursuit": [
+            {
+              "kind": "valuing",
+              "quote": "Do you think research on this is urgent?",
+              "rationale": "The human explicitly asks about the value and timeliness of further inquiry."
+            },
+            {
+              "kind": "concern",
+              "quote": "And could this article potentially be controversial?",
+              "rationale": "The human raises concern about reception, without a claim about its actual consequences."
+            }
+          ]
+        },
+        {
+          "id": "Q05-E04",
+          "message": "F2-014",
+          "label": "AI connects urgency with institutional development",
+          "state": "AI proposes that institutional practices can become established before relevant distinctions are clarified and identifies a possible misreading.",
+          "relationships": [
+            {
+              "id": "Q05-R03",
+              "label": "Institutional practice can precede conceptual clarification",
+              "quote": "The urgency is especially strong because institutional practices may solidify before the conceptual distinctions are developed."
+            },
+            {
+              "id": "Q05-R04",
+              "label": "A structural critique may be misread as opposition to protection",
+              "quote": "Critics could misrepresent the argument as prioritizing the privacy or conversion of a threatening person over the safety of a woman."
+            }
+          ],
+          "pursuit": []
+        },
+        {
+          "id": "Q05-E05",
+          "message": "F2-015",
+          "label": "The human asks why that misreading arises",
+          "state": "The human requests the mechanism behind the reception diagnosis; a generic clarification request adds no relation count.",
+          "relationships": [],
+          "pursuit": []
+        },
+        {
+          "id": "Q05-E06",
+          "message": "F2-016",
+          "label": "AI distinguishes case judgement and institutional judgement",
+          "state": "AI explains how a qualified institutional argument can be compressed into a judgement about one immediate case.",
+          "relationships": [
+            {
+              "id": "Q05-R04",
+              "label": "A structural critique may be misread as opposition to protection",
+              "quote": "several parts of the argument can be detached from their qualifications and compressed into a much harsher claim than the one you make."
+            },
+            {
+              "id": "Q05-R05",
+              "label": "Immediate and future harms have different rhetorical visibility",
+              "quote": "The woman’s danger is immediate, identifiable and emotionally concrete. The possible benefits of protected disclosure and de-escalation concern future people, uncertain counterfactuals and population-level effects."
+            }
+          ],
+          "pursuit": []
+        },
+        {
+          "id": "Q05-E07",
+          "message": "F2-019",
+          "label": "The researcher becomes part of the question",
+          "state": "The human identifies a new relation between controversy, unexplored questions and reputational exposure of researchers.",
+          "relationships": [
+            {
+              "id": "Q05-R06",
+              "label": "Reputational risk can become part of the research problem",
+              "quote": "the controversy surrounding this matter was so great, and so many problems were left undiscovered, that even the researchers themselves faced reputational risks."
+            }
+          ],
+          "pursuit": [
+            {
+              "kind": "valuing",
+              "quote": "A paradox was even discovered:",
+              "rationale": "The human marks a perceived discovery, while its wider prevalence remains unestablished."
+            }
+          ]
+        },
+        {
+          "id": "Q05-E08",
+          "message": "F2-020",
+          "label": "AI proposes a second-order mechanism",
+          "state": "AI articulates the possibility that research itself becomes inhibited when investigating a policy is treated as opposing its aim.",
+          "relationships": [
+            {
+              "id": "Q05-R07",
+              "label": "Moralised reception can change which questions are studied",
+              "quote": "The problem arises when investigating a policy’s unintended effects is confused with opposing its protective purpose. At that point, a research question becomes a moral loyalty test."
+            },
+            {
+              "id": "Q05-R08",
+              "label": "One experience does not establish field-wide suppression",
+              "quote": "The article has evidence that you experienced an anticipatory reputational pressure; it does not yet prove that an entire academic field is systematically suppressing such research."
+            }
+          ],
+          "pursuit": []
+        },
+        {
+          "id": "Q05-E09",
+          "message": "F2-021",
+          "label": "The human proposes a separate article",
+          "state": "The human turns the new researcher-level question into a possible independent project; the record does not show that this article was written.",
+          "relationships": [],
+          "pursuit": [
+            {
+              "kind": "commitment",
+              "quote": "I think this alone could become a standalone article—could it?",
+              "rationale": "This is a proposed research commitment, not a completed deliverable or a numeric measure of passion."
+            }
+          ]
+        },
+        {
+          "id": "Q05-E10",
+          "message": "F2-022",
+          "label": "AI differentiates a hypothesis from an empirical project",
+          "state": "AI outlines how the proposed research could be developed without treating the personal case as population evidence.",
+          "relationships": [
+            {
+              "id": "Q05-R07",
+              "label": "Moralised reception can change which questions are studied",
+              "quote": "Researchers may investigate less when they anticipate that studying this effect will be interpreted as opposition to victim protection."
+            },
+            {
+              "id": "Q05-R09",
+              "label": "Reduced research can leave policy with incomplete knowledge",
+              "quote": "Reduced research then leaves the first chilling effect—and other unintended consequences—poorly understood."
+            },
+            {
+              "id": "Q05-R08",
+              "label": "One experience does not establish field-wide suppression",
+              "quote": "Your personal experience can provide the originating case, but it cannot establish the prevalence of the phenomenon."
+            }
+          ],
+          "pursuit": []
+        }
+      ],
+      "links": [
+        {
+          "source": "Q05-E01",
+          "target": "Q05-E02",
+          "kind": "develops",
+          "rationale": "The requested criticism distinguishes conceptual proliferation from adequate support."
+        },
+        {
+          "source": "Q05-E03",
+          "target": "Q05-E04",
+          "kind": "develops",
+          "rationale": "The response distinguishes the urgency of research from urgency to publish."
+        },
+        {
+          "source": "Q05-E04",
+          "target": "Q05-E05",
+          "kind": "develops",
+          "rationale": "The human requests clarification of the reputational diagnosis; the generic question does not itself supply a conceptual objection."
+        },
+        {
+          "source": "Q05-E05",
+          "target": "Q05-E06",
+          "kind": "develops",
+          "rationale": "AI supplies a possible mechanism of decontextualisation and temporal asymmetry."
+        },
+        {
+          "source": "Q05-E06",
+          "target": "Q05-E07",
+          "kind": "develops",
+          "rationale": "The human extends the reception problem into a question about researchers and undiscovered problems."
+        },
+        {
+          "source": "Q05-E07",
+          "target": "Q05-E08",
+          "kind": "develops",
+          "rationale": "AI formalises a possible mechanism and limits the population-level inference."
+        },
+        {
+          "source": "Q05-E08",
+          "target": "Q05-E09",
+          "kind": "develops",
+          "rationale": "The human identifies the mechanism as a candidate independent project."
+        },
+        {
+          "source": "Q05-E09",
+          "target": "Q05-E10",
+          "kind": "develops",
+          "rationale": "AI separates a conceptual research agenda from empirical investigation."
+        }
+      ],
+      "article_links": []
+    }
+  ],
+  "retrospective": {
+    "status": "retrospective researcher account",
+    "recorded_date": "2026-12-10",
+    "text": "The researcher reports that, while the conversation continued, both knowledge and passion for the question increased. Initially open concerns became more precise theological and technical questions, and the opportunity to pursue them through repeated exchanges helped sustain the desire to continue and develop an article. This is a retrospective account of the experience, not a historical rating assigned to individual messages."
+  }
+}

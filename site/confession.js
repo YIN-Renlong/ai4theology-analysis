@@ -358,5 +358,6 @@ function app(data) {
   overview();render();methodDetails();$('load-status').textContent='';
 }
 if(typeof document!=='undefined') {
-  fetch('data/confession-analysis.json').then(response=>{if(!response.ok)throw new Error(`HTTP ${response.status}`);return response.json();}).then(app).catch(error=>{document.getElementById('load-status').innerHTML=`The interactive record could not be loaded. <a href="data/confession-analysis.json">Open the public data</a> or reload this page. <span class="tiny-note">${escapeHTML(error.message)}</span>`;});
+  const version=document.querySelector('meta[name="confession-data-version"]')?.content;
+  fetch('data/confession-analysis.json'+(version?'?v='+encodeURIComponent(version):'')).then(response=>{if(!response.ok)throw new Error(`HTTP ${response.status}`);return response.json();}).then(app).catch(error=>{document.getElementById('load-status').innerHTML=`The interactive record could not be loaded. <a href="data/confession-analysis.json">Open the public data</a> or reload this page. <span class="tiny-note">${escapeHTML(error.message)}</span>`;});
 }

@@ -12,6 +12,7 @@ from pathlib import Path
 from analyze_confession import build_analysis
 from confession_development import build_development_evidence
 from confession_contributions import build_contribution_analysis
+from confession_inquiry import build_inquiry_analysis
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -67,6 +68,10 @@ def build():
     paths.extend([ledger_path, questions_path])
     result['development_analysis'] = build_contribution_analysis(
         load(ledger_path), load(questions_path), result['messages'], result['articles'])
+    inquiry_path, question_paths_path = source / 'inquiry-development.json', source / 'question-paths.json'
+    paths.extend([inquiry_path, question_paths_path])
+    result['inquiry_analysis'] = build_inquiry_analysis(
+        load(inquiry_path), load(question_paths_path), result['messages'], result['articles'])
     thread_labels = {
         'F3': 'Confession, disclosure and institutional roles',
         'F1': 'Conversion, architecture and trust',
@@ -89,9 +94,14 @@ def build():
     template = (ROOT / 'site/confession-template.html').read_text(encoding='utf-8')
     if template.count('__CONFESSION_STATIC__') != 1:
         raise ValueError('Template requires exactly one static index placeholder.')
-    for stylesheet in ('confession.css', 'confession-development.css'):
+    for stylesheet in ('confession.css', 'confession-development.css', 'confession-inquiry.css'):
         version = hashlib.sha256((ROOT / 'site' / stylesheet).read_bytes()).hexdigest()[:12]
         template = template.replace(f'href="{stylesheet}"', f'href="{stylesheet}?v={version}"')
+    for script in ('confession.js', 'confession-development.js', 'confession-inquiry.js'):
+        version = hashlib.sha256((ROOT / 'site' / script).read_bytes()).hexdigest()[:12]
+        template = template.replace(f'src="{script}"', f'src="{script}?v={version}"')
+    data_version = hashlib.sha256((out / 'confession-analysis.json').read_bytes()).hexdigest()[:12]
+    template = template.replace('__CONFESSION_DATA_VERSION__', data_version)
     (ROOT / 'site/ai-and-confession.html').write_text(template.replace('__CONFESSION_STATIC__', static_index(messages, articles)), encoding='utf-8')
     rows = [{**m, 'functions': ';'.join(m['functions']), 'themes': ';'.join(m['themes'])} for m in messages]
     (out / 'confession-message-coding.csv').write_text(csv_text(['id','thread','position','speaker','phase','eligible','title','functions','themes','representation','review_status'], rows), encoding='utf-8')
@@ -112,6 +122,26 @@ def build():
                     for feature in [d['id'] for d in development['questions'][dimension_key]]]
     (out / 'confession-question-development.csv').write_text(csv_text(
         ['message','type','feature','present','evidence'], question_rows), encoding='utf-8')
+    inquiry_rows = [{'contribution': row['id'], 'speaker': row['speaker'], 'label': row['label'],
+                     'sources': ';'.join(row['source_ids']), 'directions': ';'.join(row['direction_kinds']),
+                     'followup_status': row['followup']['status'],
+                     'followup_sources': ';'.join(row['followup']['source_ids']),
+                     'outcomes': ';'.join(sorted({o['kind'] for o in row['outcomes']})),
+                     'article_sections': ';'.join(sorted({a['section_id'] for a in row['article_links']})),
+                     'proposition': row['proposition']}
+                    for row in result['inquiry_analysis']['contributions']]
+    (out / 'confession-inquiry-contributions.csv').write_text(csv_text(
+        ['contribution','speaker','label','sources','directions','followup_status','followup_sources','outcomes','article_sections','proposition'],
+        inquiry_rows), encoding='utf-8')
+    path_rows = [{'path': path['id'], 'title': path['title'], 'thread': path['thread'],
+                  'event': event['id'], 'message': event['message'], 'speaker': event['speaker'],
+                  'state': event['state'], 'relationship_count': event['relationship_count'],
+                  'new_relationships': ';'.join(event['new_relationship_ids']),
+                  'pursuit': ';'.join(sorted({p['kind'] for p in event['pursuit']}))}
+                 for path in result['inquiry_analysis']['paths'] for event in path['events']]
+    (out / 'confession-question-paths.csv').write_text(csv_text(
+        ['path','title','thread','event','message','speaker','state','relationship_count','new_relationships','pursuit'],
+        path_rows), encoding='utf-8')
     print(f"Confession case: {len(messages)} indexed messages; {result['stats']['eligible_messages']} eligible excerpts; {sum(len(a['sections']) for a in articles)} article sections; semantic={result['semantic']['available']}.")
     return result
 
