@@ -7,6 +7,8 @@ import json
 from pathlib import Path
 
 from development_analysis import analyze_development
+from development_public import ARTICLE_REPRESENTATION, public_article
+from development_statistics import analyze_statistics
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -46,9 +48,13 @@ def build(root=ROOT):
     if embeddings_path.exists():
         inputs["embeddings"] = embeddings_path
         embeddings = json.loads(embeddings_path.read_text(encoding="utf-8"))
-    article = loaded["article"]["original_analysis"]["article"]["blocks"]
+    article = public_article(loaded["article"]["original_analysis"]["article"]["blocks"])
     data = analyze_development(loaded["messages"], loaded["drafts"], article, embeddings,
                                expected_message_ids=["B" + str(index).zfill(3) for index in range(1, 64)])
+    data["article_representation"] = ARTICLE_REPRESENTATION
+    data["metrics"]["statistics"] = analyze_statistics(
+        data["messages"], data["codebook"], data["relations"],
+        data["metrics"]["semantic"], embeddings)
     data["input_sha256"] = {key: sha256(path.read_bytes()).hexdigest() for key, path in inputs.items()}
     template = (root / "site/development-template.html").read_text(encoding="utf-8")
     marker = "<!--DEVELOPMENT_DATA-->"

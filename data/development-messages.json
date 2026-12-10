@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "title": "From conversation to article",
-  "editing_note": "Human messages are lightly edited for readability. Assistant responses are selected excerpts. Private correspondence is represented by labelled context summaries; quotations and reusable instructions remain flagged. The public text is a curated reading corpus, not a verbatim export.",
+  "editing_note": "Human messages are lightly edited for readability. Assistant responses are selected excerpts. Institutional names, affiliation and degree identifiers are generalised, and identifying institutional source links are omitted. Excluded context is represented only by a neutral omission notice. Quoted contributions and reusable instructions remain flagged. The public text is a curated reading corpus, not a verbatim export; scholarly author names and the author’s public authorship are retained.",
   "analysis_note": "Coding and conceptual links are provisional AI-assisted analyst interpretations checked against the conversation. They have not been independently validated by a second human coder. Counts describe this record, not learning gains or authorship shares.",
   "chronology_note": "B identifiers denote message order in one preserved branch. No message timestamps or elapsed durations are inferred.",
   "codebook": [
@@ -83,8 +83,8 @@
       "id": "B001",
       "ordinal": 1,
       "actor": "human",
-      "title": "Preparing the research conversation",
-      "display_text": "The user asks for help preparing an academic discussion and for spoken examples that make complex ideas easier to explain. Background material refers to earlier work distinguishing strong theological arguments, personal understanding and scholarly contribution, and to returning to one's own AI-assisted writing as a reader. Private correspondence and identifying details are omitted.",
+      "title": "Context outside selected inquiry",
+      "display_text": "Context outside selected inquiry omitted.",
       "representation": "context_summary",
       "flags": [
         "quoted_material",
@@ -100,7 +100,7 @@
         "T3"
       ],
       "eligible": false,
-      "coding_note": "Background and preparation request. The earlier distinctions occur in quoted correspondence, so this turn does not document their original formation; private correspondence is not reproduced or counted as a new argumentative move."
+      "coding_note": "Context outside selected inquiry omitted."
     },
     {
       "id": "B002",
@@ -258,8 +258,8 @@
       "id": "B009",
       "ordinal": 9,
       "actor": "human",
-      "title": "Requesting a presentation style",
-      "display_text": "The user requests a simple presentation design using the supplied institutional blue colour. The pasted branding material and identifying details are omitted.",
+      "title": "Context outside selected inquiry",
+      "display_text": "Context outside selected inquiry omitted.",
       "representation": "context_summary",
       "flags": [
         "quoted_material",
@@ -271,14 +271,14 @@
       ],
       "topics": [],
       "eligible": false,
-      "coding_note": "Presentation styling request, retained for sequence completeness and excluded from substantive inquiry coding."
+      "coding_note": "Context outside selected inquiry omitted."
     },
     {
       "id": "B010",
       "ordinal": 10,
       "actor": "assistant",
-      "title": "Presentation interlude",
-      "display_text": "The assistant reports creating a short presentation with editable text and speaker notes.",
+      "title": "Context outside selected inquiry",
+      "display_text": "Context outside selected inquiry omitted.",
       "representation": "context_summary",
       "flags": [
         "private_context_omitted"
@@ -286,14 +286,14 @@
       "codes": [],
       "topics": [],
       "eligible": false,
-      "coding_note": "Presentation delivery details, personal meeting references and file links are omitted. Editorial context summary, not a quotation; excluded from analytical coding."
+      "coding_note": "Context outside selected inquiry omitted."
     },
     {
       "id": "B011",
       "ordinal": 11,
       "actor": "human",
-      "title": "Following up an academic meeting",
-      "display_text": "The user requests a brief follow-up email after an academic meeting, including a summary of possible AI and theology research directions and the need for a stronger technical focus. Private correspondence, names, contact details and meeting particulars are omitted.",
+      "title": "Context outside selected inquiry",
+      "display_text": "Context outside selected inquiry omitted.",
       "representation": "context_summary",
       "flags": [
         "quoted_material",
@@ -305,14 +305,14 @@
       ],
       "topics": [],
       "eligible": false,
-      "coding_note": "Correspondence task. The contextual summary does not reproduce private messages or treat reported advice as a new argument made in this turn."
+      "coding_note": "Context outside selected inquiry omitted."
     },
     {
       "id": "B012",
       "ordinal": 12,
       "actor": "assistant",
-      "title": "Private correspondence interlude",
-      "display_text": "The assistant drafts a follow-up email about a meeting and possible research directions.",
+      "title": "Context outside selected inquiry",
+      "display_text": "Context outside selected inquiry omitted.",
       "representation": "context_summary",
       "flags": [
         "private_context_omitted"
@@ -320,15 +320,15 @@
       "codes": [],
       "topics": [],
       "eligible": false,
-      "coding_note": "Private correspondence, names and contact details are omitted. Editorial context summary, not a quotation; excluded from analytical coding."
+      "coding_note": "Context outside selected inquiry omitted."
     },
     {
       "id": "B013",
       "ordinal": 13,
       "actor": "human",
-      "title": "An alternative research direction",
-      "display_text": "Could we add AI alignment and the question of sin? It could be an interesting topic, although perhaps it has less to do with pedagogy.",
-      "representation": "lightly_edited",
+      "title": "Context outside selected inquiry",
+      "display_text": "Context outside selected inquiry omitted.",
+      "representation": "context_summary",
       "flags": [],
       "codes": [
         "question",
@@ -337,14 +337,14 @@
       ],
       "topics": [],
       "eligible": false,
-      "coding_note": "An exploratory alternative offered within the correspondence task. Its weaker pedagogical connection is explicitly acknowledged; it is not part of the four traced article themes."
+      "coding_note": "Context outside selected inquiry omitted."
     },
     {
       "id": "B014",
       "ordinal": 14,
       "actor": "assistant",
-      "title": "Private correspondence revision",
-      "display_text": "The assistant revises the email to mention a possible connection between AI alignment and theological accounts of sin.",
+      "title": "Context outside selected inquiry",
+      "display_text": "Context outside selected inquiry omitted.",
       "representation": "context_summary",
       "flags": [
         "private_context_omitted"
@@ -352,14 +352,14 @@
       "codes": [],
       "topics": [],
       "eligible": false,
-      "coding_note": "Private correspondence and identifying details are omitted; this summary records only the broad topic of the interlude. Editorial context summary, not a quotation; excluded from analytical coding."
+      "coding_note": "Context outside selected inquiry omitted."
     },
     {
       "id": "B015",
       "ordinal": 15,
       "actor": "human",
-      "title": "Shortening the correspondence",
-      "display_text": "The user asks for a shorter email and adjusts how the brief meeting and its description should be phrased. Personal correspondence is omitted.",
+      "title": "Context outside selected inquiry",
+      "display_text": "Context outside selected inquiry omitted.",
       "representation": "context_summary",
       "flags": [
         "quoted_material",
@@ -371,14 +371,14 @@
       ],
       "topics": [],
       "eligible": false,
-      "coding_note": "Routine correspondence revision, not a substantive conceptual move in the article inquiry."
+      "coding_note": "Context outside selected inquiry omitted."
     },
     {
       "id": "B016",
       "ordinal": 16,
       "actor": "assistant",
-      "title": "Private correspondence shortening",
-      "display_text": "The assistant shortens the email and adjusts its wording.",
+      "title": "Context outside selected inquiry",
+      "display_text": "Context outside selected inquiry omitted.",
       "representation": "context_summary",
       "flags": [
         "private_context_omitted"
@@ -386,14 +386,14 @@
       "codes": [],
       "topics": [],
       "eligible": false,
-      "coding_note": "Private correspondence and identifying details are omitted. Editorial context summary, not a quotation; excluded from analytical coding."
+      "coding_note": "Context outside selected inquiry omitted."
     },
     {
       "id": "B017",
       "ordinal": 17,
       "actor": "human",
-      "title": "Refining the email and research question",
-      "display_text": "The user adjusts the courtesy of an email, asks that theological pedagogy be named, and notes that the broad question about benefiting from AI while recognising understanding and assessing work fairly still needs to be narrowed. Private correspondence is omitted.",
+      "title": "Context outside selected inquiry",
+      "display_text": "Context outside selected inquiry omitted.",
       "representation": "context_summary",
       "flags": [
         "quoted_material",
@@ -408,14 +408,14 @@
         "T1"
       ],
       "eligible": false,
-      "coding_note": "Mixed correspondence and topic-narrowing request, retained as context. The broad question is quoted wording rather than evidence of a new distinction formed here."
+      "coding_note": "Context outside selected inquiry omitted."
     },
     {
       "id": "B018",
       "ordinal": 18,
       "actor": "assistant",
-      "title": "Private correspondence refinement",
-      "display_text": "The assistant revises the email’s tone and includes theological pedagogy as a broad research possibility.",
+      "title": "Context outside selected inquiry",
+      "display_text": "Context outside selected inquiry omitted.",
       "representation": "context_summary",
       "flags": [
         "private_context_omitted"
@@ -423,14 +423,14 @@
       "codes": [],
       "topics": [],
       "eligible": false,
-      "coding_note": "Private correspondence and identifying details are omitted. Editorial context summary, not a quotation; excluded from analytical coding."
+      "coding_note": "Context outside selected inquiry omitted."
     },
     {
       "id": "B019",
       "ordinal": 19,
       "actor": "human",
-      "title": "Adjusting the follow-up wording",
-      "display_text": "The user revises the wording of a greeting and an optional offer to provide future research updates. Private correspondence is omitted.",
+      "title": "Context outside selected inquiry",
+      "display_text": "Context outside selected inquiry omitted.",
       "representation": "context_summary",
       "flags": [
         "quoted_material",
@@ -442,14 +442,14 @@
       ],
       "topics": [],
       "eligible": false,
-      "coding_note": "Administrative language revision, excluded from the substantive inquiry sample."
+      "coding_note": "Context outside selected inquiry omitted."
     },
     {
       "id": "B020",
       "ordinal": 20,
       "actor": "assistant",
-      "title": "Private correspondence wording",
-      "display_text": "The assistant supplies two revised sentences for the email.",
+      "title": "Context outside selected inquiry",
+      "display_text": "Context outside selected inquiry omitted.",
       "representation": "context_summary",
       "flags": [
         "private_context_omitted"
@@ -457,14 +457,14 @@
       "codes": [],
       "topics": [],
       "eligible": false,
-      "coding_note": "Private correspondence and identifying details are omitted. Editorial context summary, not a quotation; excluded from analytical coding."
+      "coding_note": "Context outside selected inquiry omitted."
     },
     {
       "id": "B021",
       "ordinal": 21,
       "actor": "human",
-      "title": "Requesting the complete email",
-      "display_text": "The user asks for the complete email after the preceding revisions.",
+      "title": "Context outside selected inquiry",
+      "display_text": "Context outside selected inquiry omitted.",
       "representation": "context_summary",
       "flags": [],
       "codes": [
@@ -472,14 +472,14 @@
       ],
       "topics": [],
       "eligible": false,
-      "coding_note": "Administrative completion request, retained for chronological continuity."
+      "coding_note": "Context outside selected inquiry omitted."
     },
     {
       "id": "B022",
       "ordinal": 22,
       "actor": "assistant",
-      "title": "Private correspondence completion",
-      "display_text": "The assistant provides the complete revised email.",
+      "title": "Context outside selected inquiry",
+      "display_text": "Context outside selected inquiry omitted.",
       "representation": "context_summary",
       "flags": [
         "private_context_omitted"
@@ -487,7 +487,7 @@
       "codes": [],
       "topics": [],
       "eligible": false,
-      "coding_note": "Private correspondence and identifying details are omitted. Editorial context summary, not a quotation; excluded from analytical coding."
+      "coding_note": "Context outside selected inquiry omitted."
     },
     {
       "id": "B023",
@@ -512,7 +512,7 @@
       "ordinal": 24,
       "actor": "assistant",
       "title": "Proposing a controlled study of AI feedback",
-      "display_text": "Yes. A strong route would be to investigate how a specific feature of an AI system affects a specific theological learning task. For an MSt, this could involve programming, using existing machine-learning models and running controlled comparisons. A DPhil could extend this into model training and studies of students’ learning.\n\n[…]\n\n1. Can an AI tutor challenge a student’s theological argument appropriately?\n Research question: Does an AI tutor change its evaluation of the same theological argument simply because the student expresses a different opinion?\n\n[…]\n\nFor the MSt: Choose one theological debate-for example, individual and structural accounts of sin-and a small collection of relevant texts. Write a program that presents the same arguments under different conditions: a student endorses the argument, rejects it, or expresses uncertainty. Evaluate whether the AI’s feedback remains faithful to the sources and gives appropriate reasons for criticism.\n For the DPhil: Develop training examples with theologians and educators, adapt an existing model to give better critical feedback, and investigate whether this improves students’ ability to recognise objections and revise their arguments.\n The theological contribution would include what responsible correction means when interpretations legitimately differ. Accounts of sin and self-deception could inform that discussion; describing a machine itself as sinful would be a separate question.\n\n[…]\n\nFor the MSt, I would keep the scope to one theological debate, one technical comparison and a clearly defined evaluation. Testing the system would be a manageable starting point; demonstrating effects on students’ learning would require a further study.",
+      "display_text": "Yes. A strong route would be to investigate how a specific feature of an AI system affects a specific theological learning task. For a master's degree, this could involve programming, using existing machine-learning models and running controlled comparisons. A doctorate could extend this into model training and studies of students’ learning.\n\n[…]\n\n1. Can an AI tutor challenge a student’s theological argument appropriately?\n Research question: Does an AI tutor change its evaluation of the same theological argument simply because the student expresses a different opinion?\n\n[…]\n\nFor the master's degree: Choose one theological debate-for example, individual and structural accounts of sin-and a small collection of relevant texts. Write a program that presents the same arguments under different conditions: a student endorses the argument, rejects it, or expresses uncertainty. Evaluate whether the AI’s feedback remains faithful to the sources and gives appropriate reasons for criticism.\n For the doctorate: Develop training examples with theologians and educators, adapt an existing model to give better critical feedback, and investigate whether this improves students’ ability to recognise objections and revise their arguments.\n The theological contribution would include what responsible correction means when interpretations legitimately differ. Accounts of sin and self-deception could inform that discussion; describing a machine itself as sinful would be a separate question.\n\n[…]\n\nFor the master's degree, I would keep the scope to one theological debate, one technical comparison and a clearly defined evaluation. Testing the system would be a manageable starting point; demonstrating effects on students’ learning would require a further study.",
       "representation": "edited_excerpt",
       "flags": [
         "private_context_omitted"
@@ -553,7 +553,7 @@
       "ordinal": 26,
       "actor": "assistant",
       "title": "From policy ambiguity to a passage-comparison study",
-      "display_text": "Yes. You can keep policy ambiguity as your central problem and investigate its technical foundations. I think this connects closely with your existing work and your concern about the relationship between students and teachers.\n\n[…]\n\nHow can theological assessment policies distinguish acceptable AI assistance from the replacement of students’ intellectual work, and what evidence can support that distinction?\n\n[…]\n\nConsider this hypothetical policy: “AI may improve expression but must not change the argument.”\n\nNow compare:\n\n- “Grace is necessary for salvation.”\n- “Grace is sufficient for salvation.”\n\nOnly one word changes, but the claim changes substantially. Conversely, an entire paragraph could be rewritten while preserving its argument. The amount of textual change does not directly measure intellectual contribution.\n\n[…]\n\nThat gives you a concrete technical question: Can computational methods reliably distinguish changes in expression from changes in theological reasoning?\n\nFor an MSt, I would explore a tightly bounded project:\n\n“AI-Assisted Revision in Theology: Meaning, Authorship and Assessment Policy.”\n\nChoose one kind of assignment and one theological topic. Build a small, carefully reviewed collection of original passages and AI-assisted revisions. Compare simple measures of textual change with machine-learning methods that assess semantic similarity or whether one statement follows from another. Examine where these methods agree or disagree with theological judgments-and what those findings imply for a rule allowing language assistance.",
+      "display_text": "Yes. You can keep policy ambiguity as your central problem and investigate its technical foundations. I think this connects closely with your existing work and your concern about the relationship between students and teachers.\n\n[…]\n\nHow can theological assessment policies distinguish acceptable AI assistance from the replacement of students’ intellectual work, and what evidence can support that distinction?\n\n[…]\n\nConsider this hypothetical policy: “AI may improve expression but must not change the argument.”\n\nNow compare:\n\n- “Grace is necessary for salvation.”\n- “Grace is sufficient for salvation.”\n\nOnly one word changes, but the claim changes substantially. Conversely, an entire paragraph could be rewritten while preserving its argument. The amount of textual change does not directly measure intellectual contribution.\n\n[…]\n\nThat gives you a concrete technical question: Can computational methods reliably distinguish changes in expression from changes in theological reasoning?\n\nFor a master's degree, I would explore a tightly bounded project:\n\n“AI-Assisted Revision in Theology: Meaning, Authorship and Assessment Policy.”\n\nChoose one kind of assignment and one theological topic. Build a small, carefully reviewed collection of original passages and AI-assisted revisions. Compare simple measures of textual change with machine-learning methods that assess semantic similarity or whether one statement follows from another. Examine where these methods agree or disagree with theological judgments-and what those findings imply for a rule allowing language assistance.",
       "representation": "edited_excerpt",
       "flags": [],
       "codes": [
@@ -741,8 +741,8 @@
       "id": "B035",
       "ordinal": 35,
       "actor": "human",
-      "title": "Requesting a similar reply",
-      "display_text": "The user supplies prior correspondence and requests a similar follow-up reply. Correspondence, names, contact details and personal details are omitted.",
+      "title": "Context outside selected inquiry",
+      "display_text": "Context outside selected inquiry omitted.",
       "representation": "context_summary",
       "flags": [
         "quoted_material",
@@ -753,14 +753,14 @@
       ],
       "topics": [],
       "eligible": false,
-      "coding_note": "Correspondence detour retained for completeness. Repeated research descriptions inside pasted emails are not counted as fresh intellectual contributions."
+      "coding_note": "Context outside selected inquiry omitted."
     },
     {
       "id": "B036",
       "ordinal": 36,
       "actor": "assistant",
-      "title": "Private correspondence interlude",
-      "display_text": "The assistant drafts a thank-you email referring to research possibilities.",
+      "title": "Context outside selected inquiry",
+      "display_text": "Context outside selected inquiry omitted.",
       "representation": "context_summary",
       "flags": [
         "private_context_omitted"
@@ -768,14 +768,14 @@
       "codes": [],
       "topics": [],
       "eligible": false,
-      "coding_note": "Private correspondence and identifying personal details are omitted. Editorial context summary, not a quotation; excluded from analytical coding."
+      "coding_note": "Context outside selected inquiry omitted."
     },
     {
       "id": "B037",
       "ordinal": 37,
       "actor": "human",
-      "title": "Revising the draft reply",
-      "display_text": "The user supplies a draft reply expressing continued exploration of how to combine a technical background with theology and asks for help with its wording. Private correspondence and personal details are omitted.",
+      "title": "Context outside selected inquiry",
+      "display_text": "Context outside selected inquiry omitted.",
       "representation": "context_summary",
       "flags": [
         "quoted_material",
@@ -787,14 +787,14 @@
       ],
       "topics": [],
       "eligible": false,
-      "coding_note": "Draft correspondence, excluded from the substantive inquiry sample. The summary preserves the exploratory status without publishing private wording."
+      "coding_note": "Context outside selected inquiry omitted."
     },
     {
       "id": "B038",
       "ordinal": 38,
       "actor": "assistant",
-      "title": "Private correspondence revision",
-      "display_text": "The assistant revises the thank-you email and its description of possible research directions.",
+      "title": "Context outside selected inquiry",
+      "display_text": "Context outside selected inquiry omitted.",
       "representation": "context_summary",
       "flags": [
         "private_context_omitted"
@@ -802,14 +802,14 @@
       "codes": [],
       "topics": [],
       "eligible": false,
-      "coding_note": "Private correspondence and identifying personal details are omitted. Editorial context summary, not a quotation; excluded from analytical coding."
+      "coding_note": "Context outside selected inquiry omitted."
     },
     {
       "id": "B039",
       "ordinal": 39,
       "actor": "human",
-      "title": "Asking for a more current formulation",
-      "display_text": "The user rejects an email draft that repeats earlier research directions, asks for a formulation reflecting the intervening conversation, and requests removal of an overly wordy paragraph. The quoted correspondence draft is omitted.",
+      "title": "Context outside selected inquiry",
+      "display_text": "Context outside selected inquiry omitted.",
       "representation": "context_summary",
       "flags": [
         "quoted_material",
@@ -822,14 +822,14 @@
       ],
       "topics": [],
       "eligible": false,
-      "coding_note": "A real rejection of the assistant’s draft, but its immediate function is correspondence revision. It does not formulate the new research idea in this turn."
+      "coding_note": "Context outside selected inquiry omitted."
     },
     {
       "id": "B040",
       "ordinal": 40,
       "actor": "assistant",
-      "title": "Private correspondence and research wording",
-      "display_text": "The assistant revises the email to describe a possible extension through computational modelling and visualisation of assessment evidence.",
+      "title": "Context outside selected inquiry",
+      "display_text": "Context outside selected inquiry omitted.",
       "representation": "context_summary",
       "flags": [
         "private_context_omitted"
@@ -837,7 +837,7 @@
       "codes": [],
       "topics": [],
       "eligible": false,
-      "coding_note": "Private correspondence and identifying personal details are omitted. The substantive issue is already developed in surrounding research turns. Editorial context summary, not a quotation; excluded from analytical coding."
+      "coding_note": "Context outside selected inquiry omitted."
     },
     {
       "id": "B041",
@@ -908,7 +908,7 @@
       "ordinal": 44,
       "actor": "assistant",
       "title": "Turning toward learning objectives and reward design",
-      "display_text": "Yes-now I understand more precisely. You want the AI’s learning mechanisms, objectives or statistical assumptions to become part of the research itself. My previous suggestions focused too much on modelling workflows and disclosure.\n\n[…]\n\nFor your interests, I would begin with alignment and reward design, potentially narrowing it to how disagreement is represented.\n\n[…]\n\nThis connects directly with your article. You distinguish the quality of the work, personal understanding and scholarly contribution. The technical question becomes:\n\nWhat happens when an AI system’s training objective rewards one kind of progress, while theological education aims at another?\n\nConsider an AI tutor. Suppose its training rewards responses that teachers or students prefer. A polished explanation might receive a high score. But that preference does not establish that the student learned through the exchange. You could investigate whether the training signal captures the educational purpose it is supposed to represent.\n\n[…]\n\nOne distinction matters: ambiguity in university rules, disagreement about theological interpretation and uncertainty in a statistical model are different problems. You can investigate their relationships, but the statistical nature of AI does not by itself explain institutional policy ambiguity.\n\n[…]\n\nFor the MSt, a manageable version could examine one assumption in reward modelling, using a small computational implementation and one carefully defined theological learning context. You could analyse the reward component without training an entire language model.",
+      "display_text": "Yes-now I understand more precisely. You want the AI’s learning mechanisms, objectives or statistical assumptions to become part of the research itself. My previous suggestions focused too much on modelling workflows and disclosure.\n\n[…]\n\nFor your interests, I would begin with alignment and reward design, potentially narrowing it to how disagreement is represented.\n\n[…]\n\nThis connects directly with your article. You distinguish the quality of the work, personal understanding and scholarly contribution. The technical question becomes:\n\nWhat happens when an AI system’s training objective rewards one kind of progress, while theological education aims at another?\n\nConsider an AI tutor. Suppose its training rewards responses that teachers or students prefer. A polished explanation might receive a high score. But that preference does not establish that the student learned through the exchange. You could investigate whether the training signal captures the educational purpose it is supposed to represent.\n\n[…]\n\nOne distinction matters: ambiguity in university rules, disagreement about theological interpretation and uncertainty in a statistical model are different problems. You can investigate their relationships, but the statistical nature of AI does not by itself explain institutional policy ambiguity.\n\n[…]\n\nFor the master's degree, a manageable version could examine one assumption in reward modelling, using a small computational implementation and one carefully defined theological learning context. You could analyse the reward component without training an entire language model.",
       "representation": "edited_excerpt",
       "flags": [],
       "codes": [
@@ -951,7 +951,7 @@
       "ordinal": 46,
       "actor": "assistant",
       "title": "Learner modelling as another technical direction",
-      "display_text": "Alignment is a good connection, but it is not the only-or necessarily the most direct-technical approach to your distinction. I would refine my earlier recommendation: the central problem is how improvements in AI-assisted work relate to changes in the person’s understanding. Reward design is one part of that problem.\n\n[…]\n\n1. Machine teaching and learner modelling - my strongest recommendation for the pedagogical focus.\n\nThe question is: How should an AI decide what assistance to provide when it cannot directly observe what the student understands?\n\nThis involves actual AI algorithms. A system could maintain an uncertain estimate of the student’s understanding, update that estimate through interaction, and choose between explaining, questioning, introducing an objection or supplying another source.\n\nResearch already treats teaching as a sequential decision problem under uncertainty, using probabilistic learner models and planning algorithms. That provides a technical foundation you could critically develop. (pubmed.ncbi.nlm.nih.gov (https://pubmed.ncbi.nlm.nih.gov/26400190/?utm_source=chatgpt.com))\n\nYour theological contribution could concern what the learner model assumes. Does it represent understanding as acquiring a predetermined answer? Can it instead represent the ability to justify an interpretation, recognise its limits and respond to a competing reading?\n\n[…]\n\nFor your MSt, I would combine the first route with one focused question about the second:\n\nHow should an AI choose its assistance when improving a theological argument and developing the student’s understanding are distinct objectives?\n\nThe programming could implement a small probabilistic learner model and an algorithm that chooses assistance. You would analyse how its decisions change under different assumptions about learning and different objectives. A direct explanation must be allowed to support learning too; asking questions or withholding answers is not automatically better teaching.",
+      "display_text": "Alignment is a good connection, but it is not the only-or necessarily the most direct-technical approach to your distinction. I would refine my earlier recommendation: the central problem is how improvements in AI-assisted work relate to changes in the person’s understanding. Reward design is one part of that problem.\n\n[…]\n\n1. Machine teaching and learner modelling - my strongest recommendation for the pedagogical focus.\n\nThe question is: How should an AI decide what assistance to provide when it cannot directly observe what the student understands?\n\nThis involves actual AI algorithms. A system could maintain an uncertain estimate of the student’s understanding, update that estimate through interaction, and choose between explaining, questioning, introducing an objection or supplying another source.\n\nResearch already treats teaching as a sequential decision problem under uncertainty, using probabilistic learner models and planning algorithms. That provides a technical foundation you could critically develop. (pubmed.ncbi.nlm.nih.gov (https://pubmed.ncbi.nlm.nih.gov/26400190/?utm_source=chatgpt.com))\n\nYour theological contribution could concern what the learner model assumes. Does it represent understanding as acquiring a predetermined answer? Can it instead represent the ability to justify an interpretation, recognise its limits and respond to a competing reading?\n\n[…]\n\nFor your master's degree, I would combine the first route with one focused question about the second:\n\nHow should an AI choose its assistance when improving a theological argument and developing the student’s understanding are distinct objectives?\n\nThe programming could implement a small probabilistic learner model and an algorithm that chooses assistance. You would analyse how its decisions change under different assumptions about learning and different objectives. A direct explanation must be allowed to support learning too; asking questions or withholding answers is not automatically better teaching.",
       "representation": "edited_excerpt",
       "flags": [
         "external_document"
@@ -1000,7 +1000,7 @@
       "ordinal": 48,
       "actor": "assistant",
       "title": "Learning through a blog and the question of permission",
-      "display_text": "Yes. Your example gives the project a concrete pedagogical centre: how a person learns through AI collaboration, and how that learning should be recognised and assessed. It also makes AI itself an object of investigation, because the system actively responds to-and potentially changes-the learner’s developing ideas.\n\nThere is a real connection with your thesis. But we should distinguish whether the process produces learning from whether a particular assessment permits it.\n\nYour blogging example is not automatically forbidden. If you mean writing another personal blog post, the summative-assessment guidance does not itself prohibit that process. If you mean subsequently submitting an assessed essay or dissertation, the relationship between the earlier collaboration and the submitted argument matters.\n\n[…]\n\nPublishing the blog gives you a stable, citable record. It does not, by itself, determine whether its later use is permitted. Oxford also requires clear citation when drawing on your own previously published work; publication is distinct from the separate restriction on resubmitting work already assessed for a qualification. (Oxford University (https://www.ox.ac.uk/students/academic/guidance/skills/plagiarism?utm_source=chatgpt.com))\n\n[…]\n\nYour comparison with reading somebody else’s article is nevertheless important. In both cases, you encounter ideas, question them, connect them with other sources and develop your understanding. The fact that an idea originated outside you does not establish that your later understanding is inauthentic.\n\n[…]\n\nThe relevant difference is that an interactive AI can also generate an argument specifically for your developing task. A defensible policy therefore needs to explain when that interaction functions as a learning resource and when it supplies work the assessment expects you to perform. Human tutorials and feedback also influence thinking, so “it influenced my ideas” cannot, by itself, resolve the distinction. That is a substantive issue for investigation.\n\n[…]\n\nHow does iterative collaboration with AI develop theological understanding, and how can assessment distinguish that development from assistance in producing the submitted work?",
+      "display_text": "Yes. Your example gives the project a concrete pedagogical centre: how a person learns through AI collaboration, and how that learning should be recognised and assessed. It also makes AI itself an object of investigation, because the system actively responds to-and potentially changes-the learner’s developing ideas.\n\nThere is a real connection with your thesis. But we should distinguish whether the process produces learning from whether a particular assessment permits it.\n\nYour blogging example is not automatically forbidden. If you mean writing another personal blog post, the summative-assessment guidance does not itself prohibit that process. If you mean subsequently submitting an assessed essay or dissertation, the relationship between the earlier collaboration and the submitted argument matters.\n\n[…]\n\nPublishing the blog gives you a stable, citable record. It does not, by itself, determine whether its later use is permitted. The university also requires clear citation when drawing on your own previously published work; publication is distinct from the separate restriction on resubmitting work already assessed for a qualification. [institutional source link omitted]\n\n[…]\n\nYour comparison with reading somebody else’s article is nevertheless important. In both cases, you encounter ideas, question them, connect them with other sources and develop your understanding. The fact that an idea originated outside you does not establish that your later understanding is inauthentic.\n\n[…]\n\nThe relevant difference is that an interactive AI can also generate an argument specifically for your developing task. A defensible policy therefore needs to explain when that interaction functions as a learning resource and when it supplies work the assessment expects you to perform. Human tutorials and feedback also influence thinking, so “it influenced my ideas” cannot, by itself, resolve the distinction. That is a substantive issue for investigation.\n\n[…]\n\nHow does iterative collaboration with AI develop theological understanding, and how can assessment distinguish that development from assistance in producing the submitted work?",
       "representation": "edited_excerpt",
       "flags": [
         "external_document",
@@ -1232,7 +1232,7 @@
       "ordinal": 58,
       "actor": "assistant",
       "title": "Five questions hidden within “own thinking”",
-      "display_text": "Yes-the guidance leaves an important boundary underdefined: when does learning from an external contribution become your own intellectual work? Your example exposes that problem. I would distinguish this criticism from the stronger claims that the policy is logically contradictory or legally invalid.\n\n[…]\n\nA reasonable interpretation is that Oxford wants evidence of the applicant’s intellectual capacities and seeks to prevent those capacities being supplied by someone or something else. That purpose is understandable. The unresolved issue is how to distinguish intellectual assistance from substitution in an iterative learning process.\n\n[…]\n\nYour example separates several questions that the wording brings together:\n\nWhere did the initial suggestion come from? — Origin\nCan I explain, evaluate and defend it? — Understanding\nWhat did I contribute by developing or challenging it? — Intellectual contribution\nWho composed the submitted wording? — Expression\nHave I represented the assistance accurately? — Transparency\n\nThese answers can differ.\n\n[…]\n\nIf you digest an AI-generated idea and explain it yourself, you can acquire your own understanding of it. Learning does not require independently originating everything learned. However, understanding an idea does not retrospectively make you its sole originator, and rewriting it does not establish an original contribution.\n\n[…]\n\nYour comparison with professors and friends is particularly relevant. Oxford’s research-proposal guidance explicitly encourages applicants to seek advice and feedback from supervisors and friends. External intellectual influence is therefore compatible with its expectations, although this does not authorise another person to supply the whole proposal. (Oxford University (https://www.ox.ac.uk/admissions/graduate/application-guide/supporting-documents/research-proposal?utm_source=chatgpt.com))\n\n[…]\n\nIf a professor gives you a suggestion that they obtained from AI, several different situations arise:\n\n• You knowingly arrange for someone to obtain an AI-generated proposal for you.\n• A professor independently evaluates an AI suggestion and incorporates it into their advice.\n• You receive advice without knowing anything about its earlier origins.\n\nThose situations should not automatically be treated as equivalent. A workable policy needs to specify whether it regulates your actions, the assistance you knowingly receive, or the entire ancestry of every idea. The quoted guidance does not resolve that indirect-use case.",
+      "display_text": "Yes-the guidance leaves an important boundary underdefined: when does learning from an external contribution become your own intellectual work? Your example exposes that problem. I would distinguish this criticism from the stronger claims that the policy is logically contradictory or legally invalid.\n\n[…]\n\nA reasonable interpretation is that the university wants evidence of the applicant’s intellectual capacities and seeks to prevent those capacities being supplied by someone or something else. That purpose is understandable. The unresolved issue is how to distinguish intellectual assistance from substitution in an iterative learning process.\n\n[…]\n\nYour example separates several questions that the wording brings together:\n\nWhere did the initial suggestion come from? — Origin\nCan I explain, evaluate and defend it? — Understanding\nWhat did I contribute by developing or challenging it? — Intellectual contribution\nWho composed the submitted wording? — Expression\nHave I represented the assistance accurately? — Transparency\n\nThese answers can differ.\n\n[…]\n\nIf you digest an AI-generated idea and explain it yourself, you can acquire your own understanding of it. Learning does not require independently originating everything learned. However, understanding an idea does not retrospectively make you its sole originator, and rewriting it does not establish an original contribution.\n\n[…]\n\nYour comparison with professors and friends is particularly relevant. The university’s research-proposal guidance explicitly encourages applicants to seek advice and feedback from supervisors and friends. External intellectual influence is therefore compatible with its expectations, although this does not authorise another person to supply the whole proposal. [institutional source link omitted]\n\n[…]\n\nIf a professor gives you a suggestion that they obtained from AI, several different situations arise:\n\n• You knowingly arrange for someone to obtain an AI-generated proposal for you.\n• A professor independently evaluates an AI suggestion and incorporates it into their advice.\n• You receive advice without knowing anything about its earlier origins.\n\nThose situations should not automatically be treated as equivalent. A workable policy needs to specify whether it regulates your actions, the assistance you knowingly receive, or the entire ancestry of every idea. The quoted guidance does not resolve that indirect-use case.",
       "representation": "edited_excerpt",
       "flags": [
         "external_document"
@@ -1274,7 +1274,7 @@
       "ordinal": 60,
       "actor": "assistant",
       "title": "Equivalent assistance, followed by a renewed qualification",
-      "display_text": "My direct answer is: the source being AI does not, by itself, establish a difference in your understanding or intellectual contribution. If the assistance and your subsequent work are equivalent, different treatment requires an additional justification. My previous answer did not address that comparison directly enough.\n\nConsider your example:\n\n- AI suggests an idea. You examine the sources, challenge its assumptions and develop your argument.\n- A friend passes along exactly the same AI-generated idea. You undertake exactly the same work.\n\nPassing the suggestion through a friend does not automatically make it more valid, more educational, or more your own. If the friend critically evaluates or improves it, that adds something relevant. Simply relaying it does not.\n\n[…]\n\nThe same reasoning applies when the friend originates the suggestion. The mechanisms producing the suggestion differ, but that difference alone does not establish that you can learn legitimately from one and cannot learn legitimately from the other. What matters educationally includes what assistance was supplied, what thinking you performed, and what the assessment seeks to establish.\n\n[…]\n\nThere is, however, an important correction to the comparison: Oxford encourages human advice and feedback; it does not explicitly authorise friends to generate your proposal’s central argument for you. Its proposal guidance combines encouragement to seek feedback with the requirement that the proposal be your own work. (Oxford University (https://www.ox.ac.uk/admissions/graduate/application-guide/supporting-documents/research-proposal?utm_source=chatgpt.com)) Likewise, its AI guidance permits initial exploration and understanding while prohibiting AI-generated application ideas and arguments. (Oxford University (https://www.ox.ac.uk/admissions/graduate/application-guide/starting-your-application/using-artificial-intelligence-in-your-graduate-application?utm_source=chatgpt.com)) So the documents do not establish a simple rule that every human contribution is acceptable and every equivalent AI contribution is forbidden.\n\n[…]\n\nBut where equivalent contributions are treated differently, your objection stands: what relevant difference justifies that treatment?",
+      "display_text": "My direct answer is: the source being AI does not, by itself, establish a difference in your understanding or intellectual contribution. If the assistance and your subsequent work are equivalent, different treatment requires an additional justification. My previous answer did not address that comparison directly enough.\n\nConsider your example:\n\n- AI suggests an idea. You examine the sources, challenge its assumptions and develop your argument.\n- A friend passes along exactly the same AI-generated idea. You undertake exactly the same work.\n\nPassing the suggestion through a friend does not automatically make it more valid, more educational, or more your own. If the friend critically evaluates or improves it, that adds something relevant. Simply relaying it does not.\n\n[…]\n\nThe same reasoning applies when the friend originates the suggestion. The mechanisms producing the suggestion differ, but that difference alone does not establish that you can learn legitimately from one and cannot learn legitimately from the other. What matters educationally includes what assistance was supplied, what thinking you performed, and what the assessment seeks to establish.\n\n[…]\n\nThere is, however, an important correction to the comparison: the university encourages human advice and feedback; it does not explicitly authorise friends to generate your proposal’s central argument for you. Its proposal guidance combines encouragement to seek feedback with the requirement that the proposal be your own work. [institutional source link omitted] Likewise, its AI guidance permits initial exploration and understanding while prohibiting AI-generated application ideas and arguments. [institutional source link omitted] So the documents do not establish a simple rule that every human contribution is acceptable and every equivalent AI contribution is forbidden.\n\n[…]\n\nBut where equivalent contributions are treated differently, your objection stands: what relevant difference justifies that treatment?",
       "representation": "edited_excerpt",
       "flags": [
         "external_document"

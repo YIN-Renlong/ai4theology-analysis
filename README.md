@@ -8,14 +8,15 @@ Live edition: https://yin-renlong.github.io/ai4theology-analysis/
 
 ## Development: conversation, drafts and article
 
-The [Development workspace](https://yin-renlong.github.io/ai4theology-analysis/development.html) adds the recorded inquiry behind the article while preserving the existing edition. Three connected views provide:
+The [Development workspace](https://yin-renlong.github.io/ai4theology-analysis/development.html) adds the recorded inquiry behind the article while preserving the existing edition. Its main Analysis, Conversation and Article views provide:
 
 - A 63-message chronology, with readable public excerpts, speaker/function filters, proposed conceptual relationships and selected interaction patterns.
 - Function counts and Jaccard co-occurrence, plus TF–IDF and sentence-embedding similarity matrices for the 42 eligible substantive excerpts. Each selected result opens its source text.
-- Five complete observed drafts, adjacent-version differences and three source-checked cases in which the drafts revise their account of the conversation.
+- A nonlinear network layout, PCA projection with fidelity statistics, direction-specific function-transition heatmaps, human/AI profile bars and semantic-return plots.
 - Links between final article paragraphs, earlier exchanges and candidate draft passages. These links distinguish computational retrieval from provisional interpretation.
+- A secondary draft archive under Method & data, retaining five observed versions and corresponding-passage comparisons.
 
-Human public readings have been edited for grammar and clarity without replacing their substantive claims. Private correspondence is omitted or represented by labelled contextual notes. The original archive is not distributed. Codes and relationships remain provisional; counts do not measure learning or allocate authorship.
+Human public readings have been edited for grammar and clarity without replacing their substantive claims. Institutional names and identifying institutional links are masked in the Development readings; neutral omission notes preserve excluded message positions. Numerical language comparisons are recomputed after masking. The original archive is not distributed. Codes and relationships remain provisional; counts do not measure learning or allocate authorship.
 
 Inputs are `data/development-messages.json`, `data/development-drafts.json` and the pinned, locally generated `data/development-embeddings.json`. The builder writes `site/development.html` and `site/data/development-analysis.json`. See [scope, calculations and reproducibility](docs/development-method.md) for the relation to StuGPTViz, public-text preparation and optional embedding regeneration.
 

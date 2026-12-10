@@ -1,6 +1,6 @@
 # Development workspace: scope and method
 
-The Development workspace examines the recorded inquiry that preceded *Whose Thinking Is Being Assessed?* and its subsequent reconstruction in five article drafts. It complements the existing analysis of the completed article.
+The Development workspace examines the recorded inquiry that preceded *Whose Thinking Is Being Assessed?*. Its main views combine computational graphics, the conversation and the article. Five historical drafts remain in a secondary provenance archive under Method & data; draft comparison is not the main analytical route. The workspace complements the existing analysis of the completed article.
 
 ## Corpus and units
 
@@ -12,6 +12,8 @@ The Development workspace examines the recorded inquiry that preceded *Whose Thi
 - B identifiers describe source order, not dates or durations. Existing M57–M62 and E02 identifiers are preserved through an alias crosswalk and are not extra observations.
 
 The original archive remains outside the repository. Public data and downloads contain curated reading text, not a hidden raw transcription. Private source checks established message correspondence and the selected draft anchors. Source filenames, email correspondence and original-to-edited text differences are not public build inputs.
+
+Institutional names and identifying institutional URLs are masked in the Development readings, including its copy of article text. General policy questions remain available for analysis. The separate published edition retains its original public wording and references. Masking keeps message IDs, eligible units and assigned functions stable, so those counts are unchanged; lexical and semantic calculations are rebuilt from the masked readings and can change. Excluded contextual records retain their position with neutral omission notes.
 
 ## Two analytical layers
 
@@ -37,6 +39,18 @@ Long readings are split into consecutive 254-wordpiece chunks plus model special
 
 Both matrices retrieve candidates for interpretation. A strong match can reflect shared vocabulary, quotation or topic without agreement; a short follow-up such as “tell me more” may have a strong conversational connection and a weak isolated-text similarity. The interface therefore retains the independently annotated links and full public context alongside numerical matches.
 
+## Graphs and descriptive statistics
+
+The Analysis view adds the following computations. These are extensions for this case, not measures copied from StuGPTViz.
+
+- **Neighbour networks:** cosine similarities in the original embedding space determine each message's nearest neighbours. The exported union and mutual graphs use k = 2, 3 and 5, omit self-links and retain deterministic tie-breaking. Connectivity and degree describe the chosen graph, not conceptual importance. The interface distinguishes these undirected retrieval links from the directed, interpretively annotated relationships.
+- **Two-dimensional projection:** principal component analysis centres the embedding Gram matrix and calculates its eigendecomposition. The first two coordinates retain the largest available variance. The view reports explained variance and original-space three-neighbour preservation; it does not label axes as theological concepts. A two-dimensional map can lose substantial information, so the original similarity matrix and source text remain necessary for checking apparent proximity.
+- **Function transitions:** only successive archive positions with two eligible messages contribute. Human→AI and AI→human directions are reported separately. For each source function, the denominator is the number of eligible adjacent pairs whose first message carries that function; the numerator also requires the target function in the second message. Because messages can carry several functions, a row need not sum to 100%. These are conditional descriptive frequencies, not a fitted Markov model or independent observations.
+- **Semantic returns:** for each eligible message, the analysis reports similarity to the previous eligible message and to the most similar earlier eligible message separated by at least three archive positions. Source IDs and gaps remain inspectable. A high score identifies a possible return to earlier wording or subject matter; it does not establish conscious recall, agreement or intellectual influence.
+- **Speaker profiles:** grouped bars compare assigned function frequencies with a separate denominator of 21 eligible messages for each speaker. The chart describes these two roles within one inquiry; it is not a population comparison of human and AI capability.
+
+No significance tests, causal effects or learning-gain estimates are generated from this single selected conversation. The strength of the analysis lies in reproducible calculations connected to inspectable passages, with the theological interpretation argued separately.
+
 ## Draft development and final passages
 
 Adjacent drafts are compared computationally using textual alignment and edit operations. Retrieval candidates are labelled as candidates. Separately reviewed links connect final article passages to earlier exchanges; exact textual correspondence, textual revision and conceptual interpretation remain distinguishable.
@@ -48,6 +62,8 @@ Later scholarship is not projected back into earlier human messages. Unmatched f
 ## Relation to prior work
 
 [StuGPTViz](https://arxiv.org/html/2407.12423v1) provides the methodological foundation for multi-label interaction coding, sequence-pattern analysis and linked overview/detail visualisation. Coding both speakers, following selected questions through one extended inquiry and linking exchanges to five drafts are adaptations for this case. The project does not reproduce StuGPTViz's cohort comparison or interpret its word-frequency-based information-gain score as a learning measure.
+
+The embedding projection, nearest-neighbour graphs, conditional function-transition matrices and semantic-return series are this project's additions. [The PCA documentation](https://scikit-learn.org/stable/modules/decomposition.html#pca) explains the centred variance-maximising projection; this repository implements the small Gram-matrix calculation directly so the normal build remains standard-library only.
 
 [Sentence-BERT](https://aclanthology.org/D19-1410/) provides the foundation for sentence-embedding similarity retrieval. The pinned model and chunking choice are documented implementation decisions. Neither prior work validates the present coding or its theological interpretation automatically.
 

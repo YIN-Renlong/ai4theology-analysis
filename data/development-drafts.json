@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "editing_note": "Five complete article bodies and reference lists extracted from the HTML code blocks. AI prefaces, title-candidate lists and download links outside the article are omitted. HTML is converted to plain-text blocks; inline links are retained separately. Whitespace is normalized. Private supervisor names and contact/local-path details are replaced by labelled redactions; scholarly names and bibliographies remain. Request texts are selected, lightly edited summaries, not raw prompt copies. Human conversation quotations in repair evidence match the grammar-corrected public message excerpts; a selected reusable-prompt sentence is separately labelled. Full draft bodies retain their historical wording. B identifiers describe message order in this branch, not dates. Repair and article-link analyses were checked by an AI analyst and remain provisional, without user validation.",
+  "editing_note": "Five complete article bodies and reference lists extracted from the HTML code blocks. AI prefaces, title-candidate lists and download links outside the article are omitted. HTML is converted to plain-text blocks; retained non-identifying links are listed separately. Whitespace is normalized. Institutional names, affiliation and degree identifiers are generalised; identifying institutional source links are removed and labelled [institutional source link omitted]. Private supervisor names retain labelled redactions. Scholarly author names, paper titles and the author’s public authorship remain. Request texts are selected, lightly edited summaries, not raw prompt copies. Human conversation quotations in repair evidence match the grammar-corrected public message excerpts; a selected reusable-prompt sentence is separately labelled. These privacy edits also apply to historical draft bodies and are not claims about their original wording. B identifiers describe message order in this branch, not dates. Repair and article-link analyses were checked by an AI analyst and remain provisional, without user validation.",
   "versions": [
     {
       "id": "V1",
@@ -30,18 +30,20 @@
         {
           "kind": "paragraph",
           "section": "Opening",
-          "text": "The question arose while I was exploring possible research in AI and theological pedagogy. My previous master's work at KU Leuven had examined AI-use disclosure, authorship and assessment through human-computer interaction and Value Sensitive Design. I wanted to continue that inquiry while giving the technical workings of AI a more substantial role. I was also trying to understand my own practice of developing ideas through conversation with AI, publishing some of that work on my blog, and returning to it later as a reader.",
+          "text": "The question arose while I was exploring possible research in AI and theological pedagogy. My previous master's work at [previous institution] had examined AI-use disclosure, authorship and assessment through human-computer interaction and Value Sensitive Design. I wanted to continue that inquiry while giving the technical workings of AI a more substantial role. I was also trying to understand my own practice of developing ideas through conversation with AI, publishing some of that work on my blog, and returning to it later as a reader.",
           "is_reference": false,
           "links": [],
-          "id": "V1-P002"
+          "id": "V1-P002",
+          "redaction_note": "Institutional identifiers or an identifying source link have been generalised or omitted for this public workspace."
         },
         {
           "kind": "paragraph",
           "section": "Opening",
-          "text": "At first, I thought a better understanding of how language models learn and generate explanations might help clarify which educational uses should be permitted. Reading Oxford's graduate application guidance made the difficulty more concrete. The discussion gradually moved from how an AI system produces language to how an institution identifies a person's intellectual contribution. By the end, I wanted to leave the question open. We had become more precise about the problem without resolving it.",
+          "text": "At first, I thought a better understanding of how language models learn and generate explanations might help clarify which educational uses should be permitted. Reading the university's graduate application guidance made the difficulty more concrete. The discussion gradually moved from how an AI system produces language to how an institution identifies a person's intellectual contribution. By the end, I wanted to leave the question open. We had become more precise about the problem without resolving it.",
           "is_reference": false,
           "links": [],
-          "id": "V1-P003"
+          "id": "V1-P003",
+          "redaction_note": "Institutional identifiers or an identifying source link have been generalised or omitted for this public workspace."
         },
         {
           "kind": "heading",
@@ -117,23 +119,25 @@
         {
           "kind": "paragraph",
           "section": "The boundary in the guidance",
-          "text": "The document that sharpened my concern was Oxford's guidance on using AI in a graduate application. Its immediate scope matters: it concerns admissions materials, rather than providing a complete policy for every activity undertaken during a degree. I read it as a concrete example of a wider educational difficulty, while keeping those different settings separate.",
+          "text": "The document that sharpened my concern was the university's guidance on using AI in a graduate application. Its immediate scope matters: it concerns admissions materials, rather than providing a complete policy for every activity undertaken during a degree. I read it as a concrete example of a wider educational difficulty, while keeping those different settings separate.",
           "is_reference": false,
           "links": [],
-          "id": "V1-P011"
+          "id": "V1-P011",
+          "redaction_note": "Institutional identifiers or an identifying source link have been generalised or omitted for this public workspace."
         },
         {
           "kind": "paragraph",
           "section": "The boundary in the guidance",
-          "text": "The guidance permits AI-assisted initial research, including exploring a field and understanding a topic, provided applicants then “develop your own thinking” and write the application themselves. It also prohibits using AI to “generate the ideas or arguments in your application.” Its stated purpose is to assess applicants' understanding, reasoning and creativity (University of Oxford, n.d.-a). The transition between the permitted and prohibited activities was precisely what I could not locate with confidence.",
+          "text": "The guidance permits AI-assisted initial research, including exploring a field and understanding a topic, provided applicants then “develop your own thinking” and write the application themselves. It also prohibits using AI to “generate the ideas or arguments in your application.” Its stated purpose is to assess applicants' understanding, reasoning and creativity ([institution], n.d.-a). The transition between the permitted and prohibited activities was precisely what I could not locate with confidence.",
           "is_reference": false,
           "links": [
             {
-              "text": "(University of Oxford, n.d.-a)",
-              "url": "#ref-oxford-ai"
+              "text": "([institution], n.d.-a)",
+              "url": "#ref-institution-ai"
             }
           ],
-          "id": "V1-P012"
+          "id": "V1-P012",
+          "redaction_note": "Institutional identifiers or an identifying source link have been generalised or omitted for this public workspace."
         },
         {
           "kind": "paragraph",
@@ -178,15 +182,16 @@
         {
           "kind": "paragraph",
           "section": "The comparison the conversation kept missing",
-          "text": "To its credit, the assistant checked another relevant document. Oxford's research-proposal guidance encourages applicants to seek advice and feedback from supervisors and friends, while also requiring the proposal to be their own work (University of Oxford, n.d.-b). This supported my comparison, but it also prompted a qualification. Encouraging human feedback does not amount to authorising a friend to devise an entire proposal on the applicant's behalf.",
+          "text": "To its credit, the assistant checked another relevant document. The university's research-proposal guidance encourages applicants to seek advice and feedback from supervisors and friends, while also requiring the proposal to be their own work ([institution], n.d.-b). This supported my comparison, but it also prompted a qualification. Encouraging human feedback does not amount to authorising a friend to devise an entire proposal on the applicant's behalf.",
           "is_reference": false,
           "links": [
             {
-              "text": "(University of Oxford, n.d.-b)",
-              "url": "#ref-oxford-proposal"
+              "text": "([institution], n.d.-b)",
+              "url": "#ref-institution-proposal"
             }
           ],
-          "id": "V1-P018"
+          "id": "V1-P018",
+          "redaction_note": "Institutional identifiers or an identifying source link have been generalised or omitted for this public workspace."
         },
         {
           "kind": "paragraph",
@@ -390,10 +395,11 @@
         {
           "kind": "paragraph",
           "section": "What the evidence would have to show",
-          "text": "I began to wonder whether a rule intended to protect the relationship between a submission and its author might introduce new uncertainty into that relationship. Applicants may avoid useful learning activities because they cannot tell where permission ends. Assessors may classify similar processes differently. A detailed account of iterative assistance may invite scrutiny that less visible assistance escapes. These are plausible risks raised by the wording, not findings from a study of Oxford applicants or claims about the motives of its assessors.",
+          "text": "I began to wonder whether a rule intended to protect the relationship between a submission and its author might introduce new uncertainty into that relationship. Applicants may avoid useful learning activities because they cannot tell where permission ends. Assessors may classify similar processes differently. A detailed account of iterative assistance may invite scrutiny that less visible assistance escapes. These are plausible risks raised by the wording, not findings from a study of applicants at the university or claims about the motives of its assessors.",
           "is_reference": false,
           "links": [],
-          "id": "V1-P042"
+          "id": "V1-P042",
+          "redaction_note": "Institutional identifiers or an identifying source link have been generalised or omitted for this public workspace."
         },
         {
           "kind": "paragraph",
@@ -583,28 +589,20 @@
         {
           "kind": "paragraph",
           "section": "References",
-          "text": "University of Oxford (n.d.-a). “Using Artificial Intelligence in your graduate application.” Graduate Application Guide. Accessed 31 October 2026. Official guidance.",
+          "text": "[institution] (n.d.-a). “Using Artificial Intelligence in your graduate application.” Graduate Application Guide. Accessed 31 October 2026. Official guidance. [institutional source link omitted]",
           "is_reference": true,
-          "links": [
-            {
-              "text": "Official guidance",
-              "url": "https://www.ox.ac.uk/admissions/graduate/application-guide/starting-your-application/using-artificial-intelligence-in-your-graduate-application"
-            }
-          ],
-          "id": "V1-P063"
+          "links": [],
+          "id": "V1-P063",
+          "redaction_note": "Institutional identifiers or an identifying source link have been generalised or omitted for this public workspace."
         },
         {
           "kind": "paragraph",
           "section": "References",
-          "text": "University of Oxford (n.d.-b). “Research proposal.” Graduate Application Guide. Accessed 31 October 2026. Official guidance.",
+          "text": "[institution] (n.d.-b). “Research proposal.” Graduate Application Guide. Accessed 31 October 2026. Official guidance. [institutional source link omitted]",
           "is_reference": true,
-          "links": [
-            {
-              "text": "Official guidance",
-              "url": "https://www.ox.ac.uk/admissions/graduate/application-guide/supporting-documents/research-proposal"
-            }
-          ],
-          "id": "V1-P064"
+          "links": [],
+          "id": "V1-P064",
+          "redaction_note": "Institutional identifiers or an identifying source link have been generalised or omitted for this public workspace."
         },
         {
           "kind": "paragraph",
@@ -649,10 +647,11 @@
         {
           "kind": "paragraph",
           "section": "Abstract",
-          "text": "This article examines the unresolved boundary between permissible intellectual assistance and the requirement that assessed work express a learner's own thinking. It reconstructs an inquiry that began with the technical mechanisms of language models and became a critical reading of Oxford's graduate application guidance, alongside its encouragement of human advice and feedback. The method combines close documentary analysis, reconstruction of an iterative human-AI exchange, and scholarship on learning and assessment validity. The central argument is that feedback can help generate the ideas subsequently developed by an applicant, making assistance and idea generation difficult to separate categorically. Origin, understanding, intellectual contribution, expression and disclosure therefore require distinct consideration. Comparing equivalent suggestions from a friend and an AI exposes a question of justification that differences in technological mechanism alone cannot settle. The article also examines returning to AI-assisted writing as a learner and the limits of inferring intellectual history from finished prose. Its contribution is a more precise problem for theological pedagogy, particularly Science and Religion, rather than a settled policy solution. Neither universal permission nor categorical prohibition follows, and the conditions for recognising substantive intellectual development remain open.",
+          "text": "This article examines the unresolved boundary between permissible intellectual assistance and the requirement that assessed work express a learner's own thinking. It reconstructs an inquiry that began with the technical mechanisms of language models and became a critical reading of the university's graduate application guidance, alongside its encouragement of human advice and feedback. The method combines close documentary analysis, reconstruction of an iterative human-AI exchange, and scholarship on learning and assessment validity. The central argument is that feedback can help generate the ideas subsequently developed by an applicant, making assistance and idea generation difficult to separate categorically. Origin, understanding, intellectual contribution, expression and disclosure therefore require distinct consideration. Comparing equivalent suggestions from a friend and an AI exposes a question of justification that differences in technological mechanism alone cannot settle. The article also examines returning to AI-assisted writing as a learner and the limits of inferring intellectual history from finished prose. Its contribution is a more precise problem for theological pedagogy, particularly Science and Religion, rather than a settled policy solution. Neither universal permission nor categorical prohibition follows, and the conditions for recognising substantive intellectual development remain open.",
           "is_reference": false,
           "links": [],
-          "id": "V2-P002"
+          "id": "V2-P002",
+          "redaction_note": "Institutional identifiers or an identifying source link have been generalised or omitted for this public workspace."
         },
         {
           "kind": "paragraph",
@@ -673,18 +672,20 @@
         {
           "kind": "paragraph",
           "section": "Abstract",
-          "text": "The question arose while I was exploring possible research in AI and theological pedagogy, with an MSt dissertation and a possible DPhil in mind. My previous master's work at KU Leuven had examined AI-use disclosure, authorship and assessment through human-computer interaction and Value Sensitive Design. I wanted to continue that inquiry while giving the technical workings of AI a more substantial role. I was also trying to understand my own practice of developing ideas through conversation with AI, publishing some of that work on my blog, and returning to it later as a reader. Finding a manageable research topic gave these questions a practical urgency, but narrowing the topic repeatedly exposed assumptions that I was not yet ready to accept.",
+          "text": "The question arose while I was exploring possible research in AI and theological pedagogy, with a master's dissertation and a possible doctorate in mind. My previous master's work at [previous institution] had examined AI-use disclosure, authorship and assessment through human-computer interaction and Value Sensitive Design. I wanted to continue that inquiry while giving the technical workings of AI a more substantial role. I was also trying to understand my own practice of developing ideas through conversation with AI, publishing some of that work on my blog, and returning to it later as a reader. Finding a manageable research topic gave these questions a practical urgency, but narrowing the topic repeatedly exposed assumptions that I was not yet ready to accept.",
           "is_reference": false,
           "links": [],
-          "id": "V2-P005"
+          "id": "V2-P005",
+          "redaction_note": "Institutional identifiers or an identifying source link have been generalised or omitted for this public workspace."
         },
         {
           "kind": "paragraph",
           "section": "Abstract",
-          "text": "At first, I thought a better understanding of how language models learn and generate explanations might help clarify which educational uses should be permitted. Reading Oxford's graduate application guidance made the difficulty more concrete. The discussion gradually moved from how an AI system produces language to how an institution identifies a person's intellectual contribution. By the end, I wanted to leave the question open. We had become more precise about the problem without resolving it.",
+          "text": "At first, I thought a better understanding of how language models learn and generate explanations might help clarify which educational uses should be permitted. Reading the university's graduate application guidance made the difficulty more concrete. The discussion gradually moved from how an AI system produces language to how an institution identifies a person's intellectual contribution. By the end, I wanted to leave the question open. We had become more precise about the problem without resolving it.",
           "is_reference": false,
           "links": [],
-          "id": "V2-P006"
+          "id": "V2-P006",
+          "redaction_note": "Institutional identifiers or an identifying source link have been generalised or omitted for this public workspace."
         },
         {
           "kind": "heading",
@@ -760,23 +761,25 @@
         {
           "kind": "paragraph",
           "section": "The boundary in the guidance",
-          "text": "The document that sharpened my concern was Oxford's guidance on using AI in a graduate application. Its immediate scope matters: it concerns admissions materials, rather than providing a complete policy for every activity undertaken during a degree. I read it as a concrete example of a wider educational difficulty, while keeping those different settings separate.",
+          "text": "The document that sharpened my concern was the university's guidance on using AI in a graduate application. Its immediate scope matters: it concerns admissions materials, rather than providing a complete policy for every activity undertaken during a degree. I read it as a concrete example of a wider educational difficulty, while keeping those different settings separate.",
           "is_reference": false,
           "links": [],
-          "id": "V2-P014"
+          "id": "V2-P014",
+          "redaction_note": "Institutional identifiers or an identifying source link have been generalised or omitted for this public workspace."
         },
         {
           "kind": "paragraph",
           "section": "The boundary in the guidance",
-          "text": "The guidance permits AI-assisted initial research, including exploring a field and understanding a topic, provided applicants then “develop your own thinking” and write the application themselves. It also prohibits using AI to “generate the ideas or arguments in your application.” Its stated purpose is to assess applicants' understanding, reasoning and creativity (University of Oxford, n.d.-a). The transition between the permitted and prohibited activities was precisely what I could not locate with confidence.",
+          "text": "The guidance permits AI-assisted initial research, including exploring a field and understanding a topic, provided applicants then “develop your own thinking” and write the application themselves. It also prohibits using AI to “generate the ideas or arguments in your application.” Its stated purpose is to assess applicants' understanding, reasoning and creativity ([institution], n.d.-a). The transition between the permitted and prohibited activities was precisely what I could not locate with confidence.",
           "is_reference": false,
           "links": [
             {
-              "text": "(University of Oxford, n.d.-a)",
-              "url": "#ref-oxford-ai"
+              "text": "([institution], n.d.-a)",
+              "url": "#ref-institution-ai"
             }
           ],
-          "id": "V2-P015"
+          "id": "V2-P015",
+          "redaction_note": "Institutional identifiers or an identifying source link have been generalised or omitted for this public workspace."
         },
         {
           "kind": "paragraph",
@@ -821,15 +824,16 @@
         {
           "kind": "paragraph",
           "section": "The boundary in the guidance",
-          "text": "The guidance's suggestion that AI-produced application material is unlikely to display sufficient depth added another issue (University of Oxford, n.d.-a). That is a judgment about likely quality, rather than a demonstration that every such process lacks personal intellectual development. My earlier inquiry had deliberately asked what would matter even when the AI's theological contribution was good. An excellent result could still provide poor evidence of its submitter's capacities; an excellent external suggestion could also become the starting point for substantial thinking. The quality concern therefore could not, by itself, resolve the ownership and learning questions that had brought me to the policy.",
+          "text": "The guidance's suggestion that AI-produced application material is unlikely to display sufficient depth added another issue ([institution], n.d.-a). That is a judgment about likely quality, rather than a demonstration that every such process lacks personal intellectual development. My earlier inquiry had deliberately asked what would matter even when the AI's theological contribution was good. An excellent result could still provide poor evidence of its submitter's capacities; an excellent external suggestion could also become the starting point for substantial thinking. The quality concern therefore could not, by itself, resolve the ownership and learning questions that had brought me to the policy.",
           "is_reference": false,
           "links": [
             {
-              "text": "(University of Oxford, n.d.-a)",
-              "url": "#ref-oxford-ai"
+              "text": "([institution], n.d.-a)",
+              "url": "#ref-institution-ai"
             }
           ],
-          "id": "V2-P021"
+          "id": "V2-P021",
+          "redaction_note": "Institutional identifiers or an identifying source link have been generalised or omitted for this public workspace."
         },
         {
           "kind": "paragraph",
@@ -850,15 +854,16 @@
         {
           "kind": "paragraph",
           "section": "The comparison the conversation kept missing",
-          "text": "To its credit, the assistant checked another relevant document. Oxford's research-proposal guidance encourages applicants to seek advice and feedback from supervisors and friends, while also requiring the proposal to be their own work (University of Oxford, n.d.-b). This supported my comparison, but it also prompted a qualification. Encouraging human feedback does not amount to authorising a friend to devise an entire proposal on the applicant's behalf.",
+          "text": "To its credit, the assistant checked another relevant document. The university's research-proposal guidance encourages applicants to seek advice and feedback from supervisors and friends, while also requiring the proposal to be their own work ([institution], n.d.-b). This supported my comparison, but it also prompted a qualification. Encouraging human feedback does not amount to authorising a friend to devise an entire proposal on the applicant's behalf.",
           "is_reference": false,
           "links": [
             {
-              "text": "(University of Oxford, n.d.-b)",
-              "url": "#ref-oxford-proposal"
+              "text": "([institution], n.d.-b)",
+              "url": "#ref-institution-proposal"
             }
           ],
-          "id": "V2-P024"
+          "id": "V2-P024",
+          "redaction_note": "Institutional identifiers or an identifying source link have been generalised or omitted for this public workspace."
         },
         {
           "kind": "paragraph",
@@ -1078,10 +1083,11 @@
         {
           "kind": "paragraph",
           "section": "What the evidence would have to show",
-          "text": "I began to wonder whether a rule intended to protect the relationship between a submission and its author might introduce new uncertainty into that relationship. Applicants may avoid useful learning activities because they cannot tell where permission ends. Assessors may classify similar processes differently. A detailed account of iterative assistance may invite scrutiny that less visible assistance escapes. These are plausible risks raised by the wording, not findings from a study of Oxford applicants or claims about the motives of its assessors.",
+          "text": "I began to wonder whether a rule intended to protect the relationship between a submission and its author might introduce new uncertainty into that relationship. Applicants may avoid useful learning activities because they cannot tell where permission ends. Assessors may classify similar processes differently. A detailed account of iterative assistance may invite scrutiny that less visible assistance escapes. These are plausible risks raised by the wording, not findings from a study of applicants at the university or claims about the motives of its assessors.",
           "is_reference": false,
           "links": [],
-          "id": "V2-P050"
+          "id": "V2-P050",
+          "redaction_note": "Institutional identifiers or an identifying source link have been generalised or omitted for this public workspace."
         },
         {
           "kind": "paragraph",
@@ -1279,28 +1285,20 @@
         {
           "kind": "paragraph",
           "section": "References",
-          "text": "University of Oxford (n.d.-a). “Using Artificial Intelligence in your graduate application.” Graduate Application Guide. Accessed 31 October 2026. Official guidance.",
+          "text": "[institution] (n.d.-a). “Using Artificial Intelligence in your graduate application.” Graduate Application Guide. Accessed 31 October 2026. Official guidance. [institutional source link omitted]",
           "is_reference": true,
-          "links": [
-            {
-              "text": "Official guidance",
-              "url": "https://www.ox.ac.uk/admissions/graduate/application-guide/starting-your-application/using-artificial-intelligence-in-your-graduate-application"
-            }
-          ],
-          "id": "V2-P072"
+          "links": [],
+          "id": "V2-P072",
+          "redaction_note": "Institutional identifiers or an identifying source link have been generalised or omitted for this public workspace."
         },
         {
           "kind": "paragraph",
           "section": "References",
-          "text": "University of Oxford (n.d.-b). “Research proposal.” Graduate Application Guide. Accessed 31 October 2026. Official guidance.",
+          "text": "[institution] (n.d.-b). “Research proposal.” Graduate Application Guide. Accessed 31 October 2026. Official guidance. [institutional source link omitted]",
           "is_reference": true,
-          "links": [
-            {
-              "text": "Official guidance",
-              "url": "https://www.ox.ac.uk/admissions/graduate/application-guide/supporting-documents/research-proposal"
-            }
-          ],
-          "id": "V2-P073"
+          "links": [],
+          "id": "V2-P073",
+          "redaction_note": "Institutional identifiers or an identifying source link have been generalised or omitted for this public workspace."
         },
         {
           "kind": "paragraph",
@@ -1345,10 +1343,11 @@
         {
           "kind": "paragraph",
           "section": "Abstract",
-          "text": "This article examines the unresolved boundary between permissible intellectual assistance and the requirement that assessed work express a learner's own thinking. It reconstructs an inquiry that moved between the technical mechanisms of language models, personal learning practices and a critical reading of Oxford's graduate application guidance, alongside its encouragement of human advice and feedback. The method combines close documentary analysis, reconstruction of an iterative human-AI exchange, and scholarship on learning and assessment validity. The central argument is that feedback can help generate the ideas subsequently developed by an applicant, making assistance and idea generation difficult to separate categorically. Origin, understanding, intellectual contribution, expression and disclosure therefore require distinct consideration. Comparing equivalent suggestions from a friend and an AI exposes a question of justification that differences in technological mechanism alone cannot settle. The article also examines returning to AI-assisted writing as a learner and the limits of inferring intellectual history from finished prose. Its contribution is a more precise problem for theological pedagogy, particularly Science and Religion, rather than a settled policy solution. Neither universal permission nor categorical prohibition follows, and the conditions for recognising substantive intellectual development remain open.",
+          "text": "This article examines the unresolved boundary between permissible intellectual assistance and the requirement that assessed work express a learner's own thinking. It reconstructs an inquiry that moved between the technical mechanisms of language models, personal learning practices and a critical reading of the university's graduate application guidance, alongside its encouragement of human advice and feedback. The method combines close documentary analysis, reconstruction of an iterative human-AI exchange, and scholarship on learning and assessment validity. The central argument is that feedback can help generate the ideas subsequently developed by an applicant, making assistance and idea generation difficult to separate categorically. Origin, understanding, intellectual contribution, expression and disclosure therefore require distinct consideration. Comparing equivalent suggestions from a friend and an AI exposes a question of justification that differences in technological mechanism alone cannot settle. The article also examines returning to AI-assisted writing as a learner and the limits of inferring intellectual history from finished prose. Its contribution is a more precise problem for theological pedagogy, particularly Science and Religion, rather than a settled policy solution. Neither universal permission nor categorical prohibition follows, and the conditions for recognising substantive intellectual development remain open.",
           "is_reference": false,
           "links": [],
-          "id": "V3-P002"
+          "id": "V3-P002",
+          "redaction_note": "Institutional identifiers or an identifying source link have been generalised or omitted for this public workspace."
         },
         {
           "kind": "paragraph",
@@ -1369,10 +1368,11 @@
         {
           "kind": "paragraph",
           "section": "Abstract",
-          "text": "The question arose while I was exploring possible research in AI and theological pedagogy, with an MSt dissertation and a possible DPhil in mind. My previous master's work at KU Leuven had examined AI-use disclosure, authorship and assessment through human-computer interaction and Value Sensitive Design. I wanted to continue that inquiry while giving the technical workings of AI a more substantial role. I was also trying to understand my own practice of developing ideas through conversation with AI, publishing some of that work on my blog, and returning to it later as a reader. Finding a manageable research topic gave these questions a practical urgency, but narrowing the topic repeatedly exposed assumptions that I was not yet ready to accept.",
+          "text": "The question arose while I was exploring possible research in AI and theological pedagogy, with a master's dissertation and a possible doctorate in mind. My previous master's work at [previous institution] had examined AI-use disclosure, authorship and assessment through human-computer interaction and Value Sensitive Design. I wanted to continue that inquiry while giving the technical workings of AI a more substantial role. I was also trying to understand my own practice of developing ideas through conversation with AI, publishing some of that work on my blog, and returning to it later as a reader. Finding a manageable research topic gave these questions a practical urgency, but narrowing the topic repeatedly exposed assumptions that I was not yet ready to accept.",
           "is_reference": false,
           "links": [],
-          "id": "V3-P005"
+          "id": "V3-P005",
+          "redaction_note": "Institutional identifiers or an identifying source link have been generalised or omitted for this public workspace."
         },
         {
           "kind": "paragraph",
@@ -1386,10 +1386,11 @@
         {
           "kind": "paragraph",
           "section": "Abstract",
-          "text": "At first, I thought a better understanding of how language models learn and generate explanations might help clarify which educational uses should be permitted. Reading Oxford's graduate application guidance made the difficulty more concrete. The discussion gradually moved from how an AI system produces language to how an institution identifies a person's intellectual contribution. By the end, I wanted to leave the question open. We had become more precise about the problem without resolving it.",
+          "text": "At first, I thought a better understanding of how language models learn and generate explanations might help clarify which educational uses should be permitted. Reading the university's graduate application guidance made the difficulty more concrete. The discussion gradually moved from how an AI system produces language to how an institution identifies a person's intellectual contribution. By the end, I wanted to leave the question open. We had become more precise about the problem without resolving it.",
           "is_reference": false,
           "links": [],
-          "id": "V3-P007"
+          "id": "V3-P007",
+          "redaction_note": "Institutional identifiers or an identifying source link have been generalised or omitted for this public workspace."
         },
         {
           "kind": "heading",
@@ -1473,23 +1474,25 @@
         {
           "kind": "paragraph",
           "section": "The boundary in the guidance",
-          "text": "The document that sharpened my concern was Oxford's guidance on using AI in a graduate application. Its immediate scope matters: it concerns admissions materials, rather than providing a complete policy for every activity undertaken during a degree. I read it as a concrete example of a wider educational difficulty, while keeping those different settings separate.",
+          "text": "The document that sharpened my concern was the university's guidance on using AI in a graduate application. Its immediate scope matters: it concerns admissions materials, rather than providing a complete policy for every activity undertaken during a degree. I read it as a concrete example of a wider educational difficulty, while keeping those different settings separate.",
           "is_reference": false,
           "links": [],
-          "id": "V3-P016"
+          "id": "V3-P016",
+          "redaction_note": "Institutional identifiers or an identifying source link have been generalised or omitted for this public workspace."
         },
         {
           "kind": "paragraph",
           "section": "The boundary in the guidance",
-          "text": "The guidance permits AI-assisted initial research, including exploring a field and understanding a topic, provided applicants then “develop your own thinking” and write the application themselves. It also prohibits using AI to “generate the ideas or arguments in your application.” Its stated purpose is to assess applicants' understanding, reasoning and creativity (University of Oxford, n.d.-a). The transition between the permitted and prohibited activities was precisely what I could not locate with confidence. The same guidance also asks applicants to explain their initial research use of AI in a footnote. Disclosure is therefore part of the permitted process, although disclosure alone does not define where that process ends.",
+          "text": "The guidance permits AI-assisted initial research, including exploring a field and understanding a topic, provided applicants then “develop your own thinking” and write the application themselves. It also prohibits using AI to “generate the ideas or arguments in your application.” Its stated purpose is to assess applicants' understanding, reasoning and creativity ([institution], n.d.-a). The transition between the permitted and prohibited activities was precisely what I could not locate with confidence. The same guidance also asks applicants to explain their initial research use of AI in a footnote. Disclosure is therefore part of the permitted process, although disclosure alone does not define where that process ends.",
           "is_reference": false,
           "links": [
             {
-              "text": "(University of Oxford, n.d.-a)",
-              "url": "#ref-oxford-ai"
+              "text": "([institution], n.d.-a)",
+              "url": "#ref-institution-ai"
             }
           ],
-          "id": "V3-P017"
+          "id": "V3-P017",
+          "redaction_note": "Institutional identifiers or an identifying source link have been generalised or omitted for this public workspace."
         },
         {
           "kind": "paragraph",
@@ -1534,15 +1537,16 @@
         {
           "kind": "paragraph",
           "section": "The boundary in the guidance",
-          "text": "The guidance's suggestion that AI-produced application material is unlikely to display sufficient depth added another issue (University of Oxford, n.d.-a). That is a judgment about likely quality, rather than a demonstration that every such process lacks personal intellectual development. My earlier inquiry had deliberately asked what would matter even when the AI's theological contribution was good. An excellent result could still provide poor evidence of its submitter's capacities; an excellent external suggestion could also become the starting point for substantial thinking. The quality concern therefore could not, by itself, resolve the ownership and learning questions that had brought me to the policy.",
+          "text": "The guidance's suggestion that AI-produced application material is unlikely to display sufficient depth added another issue ([institution], n.d.-a). That is a judgment about likely quality, rather than a demonstration that every such process lacks personal intellectual development. My earlier inquiry had deliberately asked what would matter even when the AI's theological contribution was good. An excellent result could still provide poor evidence of its submitter's capacities; an excellent external suggestion could also become the starting point for substantial thinking. The quality concern therefore could not, by itself, resolve the ownership and learning questions that had brought me to the policy.",
           "is_reference": false,
           "links": [
             {
-              "text": "(University of Oxford, n.d.-a)",
-              "url": "#ref-oxford-ai"
+              "text": "([institution], n.d.-a)",
+              "url": "#ref-institution-ai"
             }
           ],
-          "id": "V3-P023"
+          "id": "V3-P023",
+          "redaction_note": "Institutional identifiers or an identifying source link have been generalised or omitted for this public workspace."
         },
         {
           "kind": "paragraph",
@@ -1563,15 +1567,16 @@
         {
           "kind": "paragraph",
           "section": "The comparison the conversation kept missing",
-          "text": "To its credit, the assistant checked another relevant document. Oxford's research-proposal guidance encourages applicants to seek advice and feedback from supervisors and friends, while also requiring the proposal to be their own work (University of Oxford, n.d.-b). This supported my comparison, but it also prompted a qualification. Encouraging human feedback does not amount to authorising a friend to devise an entire proposal on the applicant's behalf.",
+          "text": "To its credit, the assistant checked another relevant document. The university's research-proposal guidance encourages applicants to seek advice and feedback from supervisors and friends, while also requiring the proposal to be their own work ([institution], n.d.-b). This supported my comparison, but it also prompted a qualification. Encouraging human feedback does not amount to authorising a friend to devise an entire proposal on the applicant's behalf.",
           "is_reference": false,
           "links": [
             {
-              "text": "(University of Oxford, n.d.-b)",
-              "url": "#ref-oxford-proposal"
+              "text": "([institution], n.d.-b)",
+              "url": "#ref-institution-proposal"
             }
           ],
-          "id": "V3-P026"
+          "id": "V3-P026",
+          "redaction_note": "Institutional identifiers or an identifying source link have been generalised or omitted for this public workspace."
         },
         {
           "kind": "paragraph",
@@ -1664,15 +1669,16 @@
         {
           "kind": "paragraph",
           "section": "The comparison the conversation kept missing",
-          "text": "Returning to the same document supplies a useful contrast. For interviews, Oxford permits AI in general preparation but restricts AI and other external assistance, including help from another person, during the interview itself unless an appropriate adjustment has been agreed. The stated aim is to assess the candidate's own reasoning and understanding (University of Oxford, n.d.-a). Here the restriction identifies an assessed event and applies across human and AI assistance. That does not resolve the earlier process of developing application ideas, but it shows that the guidance can distinguish preparation from performance without treating every difference as a difference between human and machine origins.",
+          "text": "Returning to the same document supplies a useful contrast. For interviews, the university permits AI in general preparation but restricts AI and other external assistance, including help from another person, during the interview itself unless an appropriate adjustment has been agreed. The stated aim is to assess the candidate's own reasoning and understanding ([institution], n.d.-a). Here the restriction identifies an assessed event and applies across human and AI assistance. That does not resolve the earlier process of developing application ideas, but it shows that the guidance can distinguish preparation from performance without treating every difference as a difference between human and machine origins.",
           "is_reference": false,
           "links": [
             {
-              "text": "(University of Oxford, n.d.-a)",
-              "url": "#ref-oxford-ai"
+              "text": "([institution], n.d.-a)",
+              "url": "#ref-institution-ai"
             }
           ],
-          "id": "V3-P038"
+          "id": "V3-P038",
+          "redaction_note": "Institutional identifiers or an identifying source link have been generalised or omitted for this public workspace."
         },
         {
           "kind": "heading",
@@ -1825,10 +1831,11 @@
         {
           "kind": "paragraph",
           "section": "What the evidence would have to show",
-          "text": "I began to wonder whether a rule intended to protect the relationship between a submission and its author might introduce new uncertainty into that relationship. Applicants may avoid useful learning activities because they cannot tell where permission ends. Assessors may classify similar processes differently. A detailed account of iterative assistance may invite scrutiny that less visible assistance escapes. These are plausible risks raised by the wording, not findings from a study of Oxford applicants or claims about the motives of its assessors.",
+          "text": "I began to wonder whether a rule intended to protect the relationship between a submission and its author might introduce new uncertainty into that relationship. Applicants may avoid useful learning activities because they cannot tell where permission ends. Assessors may classify similar processes differently. A detailed account of iterative assistance may invite scrutiny that less visible assistance escapes. These are plausible risks raised by the wording, not findings from a study of applicants at the university or claims about the motives of its assessors.",
           "is_reference": false,
           "links": [],
-          "id": "V3-P055"
+          "id": "V3-P055",
+          "redaction_note": "Institutional identifiers or an identifying source link have been generalised or omitted for this public workspace."
         },
         {
           "kind": "paragraph",
@@ -2034,28 +2041,20 @@
         {
           "kind": "paragraph",
           "section": "References",
-          "text": "University of Oxford (n.d.-a). “Using Artificial Intelligence in your graduate application.” Graduate Application Guide. Accessed 31 October 2026. Official guidance.",
+          "text": "[institution] (n.d.-a). “Using Artificial Intelligence in your graduate application.” Graduate Application Guide. Accessed 31 October 2026. Official guidance. [institutional source link omitted]",
           "is_reference": true,
-          "links": [
-            {
-              "text": "Official guidance",
-              "url": "https://www.ox.ac.uk/admissions/graduate/application-guide/starting-your-application/using-artificial-intelligence-in-your-graduate-application"
-            }
-          ],
-          "id": "V3-P078"
+          "links": [],
+          "id": "V3-P078",
+          "redaction_note": "Institutional identifiers or an identifying source link have been generalised or omitted for this public workspace."
         },
         {
           "kind": "paragraph",
           "section": "References",
-          "text": "University of Oxford (n.d.-b). “Research proposal.” Graduate Application Guide. Accessed 31 October 2026. Official guidance.",
+          "text": "[institution] (n.d.-b). “Research proposal.” Graduate Application Guide. Accessed 31 October 2026. Official guidance. [institutional source link omitted]",
           "is_reference": true,
-          "links": [
-            {
-              "text": "Official guidance",
-              "url": "https://www.ox.ac.uk/admissions/graduate/application-guide/supporting-documents/research-proposal"
-            }
-          ],
-          "id": "V3-P079"
+          "links": [],
+          "id": "V3-P079",
+          "redaction_note": "Institutional identifiers or an identifying source link have been generalised or omitted for this public workspace."
         },
         {
           "kind": "paragraph",
@@ -2137,10 +2136,11 @@
         {
           "kind": "paragraph",
           "section": "Abstract",
-          "text": "The question arose while I was exploring possible research in AI and theological pedagogy, with an MSt dissertation and a possible DPhil in mind. My previous master's work at KU Leuven had examined AI-use disclosure, authorship and assessment through human-computer interaction and Value Sensitive Design. I wanted to continue that inquiry while giving the technical workings of AI a more substantial role. I was also trying to understand my own practice of developing ideas through conversation with AI, publishing some of that work on my blog, and returning to it later as a reader. Finding a manageable research topic gave these questions a practical urgency, but narrowing the topic repeatedly exposed assumptions that I was not yet ready to accept.",
+          "text": "The question arose while I was exploring possible research in AI and theological pedagogy, with a master's dissertation and a possible doctorate in mind. My previous master's work at [previous institution] had examined AI-use disclosure, authorship and assessment through human-computer interaction and Value Sensitive Design. I wanted to continue that inquiry while giving the technical workings of AI a more substantial role. I was also trying to understand my own practice of developing ideas through conversation with AI, publishing some of that work on my blog, and returning to it later as a reader. Finding a manageable research topic gave these questions a practical urgency, but narrowing the topic repeatedly exposed assumptions that I was not yet ready to accept.",
           "is_reference": false,
           "links": [],
-          "id": "V4-P005"
+          "id": "V4-P005",
+          "redaction_note": "Institutional identifiers or an identifying source link have been generalised or omitted for this public workspace."
         },
         {
           "kind": "paragraph",
@@ -3170,28 +3170,20 @@
         {
           "kind": "paragraph",
           "section": "References",
-          "text": "Graduate admissions guidance (n.d.-a). “Using Artificial Intelligence in your graduate application.” Institutional example; the university is unnamed in this discussion. Accessed 31 October 2026. Official guidance.",
+          "text": "Graduate admissions guidance (n.d.-a). “Using Artificial Intelligence in your graduate application.” Institutional example; the university is unnamed in this discussion. Accessed 31 October 2026. Official guidance. [institutional source link omitted]",
           "is_reference": true,
-          "links": [
-            {
-              "text": "Official guidance",
-              "url": "https://www.ox.ac.uk/admissions/graduate/application-guide/starting-your-application/using-artificial-intelligence-in-your-graduate-application"
-            }
-          ],
-          "id": "V4-P111"
+          "links": [],
+          "id": "V4-P111",
+          "redaction_note": "Institutional identifiers or an identifying source link have been generalised or omitted for this public workspace."
         },
         {
           "kind": "paragraph",
           "section": "References",
-          "text": "Graduate admissions guidance (n.d.-b). “Research proposal.” Institutional example; the university is unnamed in this discussion. Accessed 31 October 2026. Official guidance.",
+          "text": "Graduate admissions guidance (n.d.-b). “Research proposal.” Institutional example; the university is unnamed in this discussion. Accessed 31 October 2026. Official guidance. [institutional source link omitted]",
           "is_reference": true,
-          "links": [
-            {
-              "text": "Official guidance",
-              "url": "https://www.ox.ac.uk/admissions/graduate/application-guide/supporting-documents/research-proposal"
-            }
-          ],
-          "id": "V4-P112"
+          "links": [],
+          "id": "V4-P112",
+          "redaction_note": "Institutional identifiers or an identifying source link have been generalised or omitted for this public workspace."
         },
         {
           "kind": "paragraph",
@@ -3442,10 +3434,11 @@
         {
           "kind": "paragraph",
           "section": "Abstract",
-          "text": "The question arose while I was exploring possible research in AI and theological pedagogy, with an MSt dissertation and a possible DPhil in mind. My previous master's work at KU Leuven had examined AI-use disclosure, authorship and assessment through human-computer interaction and Value Sensitive Design. I wanted to continue that inquiry while giving the technical workings of AI a more substantial role. I was also trying to understand my own practice of developing ideas through conversation with AI, publishing some of that work on my blog, and returning to it later as a reader. Finding a manageable research topic gave these questions a practical urgency, but narrowing the topic repeatedly exposed assumptions that I was not yet ready to accept.",
+          "text": "The question arose while I was exploring possible research in AI and theological pedagogy, with a master's dissertation and a possible doctorate in mind. My previous master's work at [previous institution] had examined AI-use disclosure, authorship and assessment through human-computer interaction and Value Sensitive Design. I wanted to continue that inquiry while giving the technical workings of AI a more substantial role. I was also trying to understand my own practice of developing ideas through conversation with AI, publishing some of that work on my blog, and returning to it later as a reader. Finding a manageable research topic gave these questions a practical urgency, but narrowing the topic repeatedly exposed assumptions that I was not yet ready to accept.",
           "is_reference": false,
           "links": [],
-          "id": "V5-P005"
+          "id": "V5-P005",
+          "redaction_note": "Institutional identifiers or an identifying source link have been generalised or omitted for this public workspace."
         },
         {
           "kind": "paragraph",
@@ -4571,7 +4564,7 @@
         {
           "kind": "paragraph",
           "section": "Why I want to keep this question within theology",
-          "text": "Kane's caution that validation is systematic without being automatic helps define the computational boundary (Kane, 2013, p. 64). A program could expose which conclusions follow only after a disputed assumption is added, or show how the same record receives different interpretations under different assessment purposes. It could not establish that the assumption is educationally justified merely by executing it consistently. For an MSt, a manageable contribution might be a tightly bounded analysis of one such inference in Science and Religion, with a small computational demonstration if it genuinely assists that analysis. A possible DPhil could investigate the resulting claims empirically across interactions and assessment settings. Those are possible scales of inquiry, not a settled project or a promise of validated automation.",
+          "text": "Kane's caution that validation is systematic without being automatic helps define the computational boundary (Kane, 2013, p. 64). A program could expose which conclusions follow only after a disputed assumption is added, or show how the same record receives different interpretations under different assessment purposes. It could not establish that the assumption is educationally justified merely by executing it consistently. For a master's degree, a manageable contribution might be a tightly bounded analysis of one such inference in Science and Religion, with a small computational demonstration if it genuinely assists that analysis. A possible doctorate could investigate the resulting claims empirically across interactions and assessment settings. Those are possible scales of inquiry, not a settled project or a promise of validated automation.",
           "is_reference": false,
           "links": [
             {
@@ -4579,7 +4572,8 @@
               "url": "#ref-kane-2013"
             }
           ],
-          "id": "V5-P115"
+          "id": "V5-P115",
+          "redaction_note": "Institutional identifiers or an identifying source link have been generalised or omitted for this public workspace."
         },
         {
           "kind": "paragraph",
@@ -4836,28 +4830,20 @@
         {
           "kind": "paragraph",
           "section": "References",
-          "text": "Graduate admissions guidance (n.d.-a). “Using Artificial Intelligence in your graduate application.” Institutional example; the university is unnamed in this discussion. Accessed 31 October 2026. Official guidance.",
+          "text": "Graduate admissions guidance (n.d.-a). “Using Artificial Intelligence in your graduate application.” Institutional example; the university is unnamed in this discussion. Accessed 31 October 2026. Official guidance. [institutional source link omitted]",
           "is_reference": true,
-          "links": [
-            {
-              "text": "Official guidance",
-              "url": "https://www.ox.ac.uk/admissions/graduate/application-guide/starting-your-application/using-artificial-intelligence-in-your-graduate-application"
-            }
-          ],
-          "id": "V5-P140"
+          "links": [],
+          "id": "V5-P140",
+          "redaction_note": "Institutional identifiers or an identifying source link have been generalised or omitted for this public workspace."
         },
         {
           "kind": "paragraph",
           "section": "References",
-          "text": "Graduate admissions guidance (n.d.-b). “Research proposal.” Institutional example; the university is unnamed in this discussion. Accessed 31 October 2026. Official guidance.",
+          "text": "Graduate admissions guidance (n.d.-b). “Research proposal.” Institutional example; the university is unnamed in this discussion. Accessed 31 October 2026. Official guidance. [institutional source link omitted]",
           "is_reference": true,
-          "links": [
-            {
-              "text": "Official guidance",
-              "url": "https://www.ox.ac.uk/admissions/graduate/application-guide/supporting-documents/research-proposal"
-            }
-          ],
-          "id": "V5-P141"
+          "links": [],
+          "id": "V5-P141",
+          "redaction_note": "Institutional identifiers or an identifying source link have been generalised or omitted for this public workspace."
         },
         {
           "kind": "paragraph",
