@@ -10,6 +10,7 @@ import json
 from pathlib import Path
 
 from analyze_confession import build_analysis
+from confession_development import build_development_evidence
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -57,6 +58,10 @@ def build():
     if embeddings_path.exists():
         paths.append(embeddings_path)
     result = build_analysis(messages, articles, codebook, relationships, design, embeddings)
+    development_path = source / 'development-evidence.json'
+    paths.append(development_path)
+    result['development_evidence'] = build_development_evidence(
+        load(development_path), result['messages'], result['articles'], result['relationships'])
     thread_labels = {
         'F3': 'Confession, disclosure and institutional roles',
         'F1': 'Conversion, architecture and trust',

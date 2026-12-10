@@ -1,12 +1,12 @@
 id,label,human_count,human_total,assistant_count,assistant_total,total,total_eligible
-question,Framing a question,35,44,3,45,38,89
-distinction,Making a distinction,2,44,25,45,27,89
-objection,Challenging a proposal,19,44,2,45,21,89
-qualification,Qualifying a claim,13,44,36,45,49,89
-source,Engaging a source,10,44,6,45,16,89
-proposal,Proposing an approach,7,44,19,45,26,89
-formalisation,Formalising a relationship,0,44,19,45,19,89
-revision,Revising a formulation,5,44,12,45,17,89
-synthesis,Connecting contributions,8,44,10,45,18,89
-direction,Directing the inquiry,17,44,0,45,17,89
-reflection,Examining the process,11,44,7,45,18,89
+question,Framing a question,40,44,7,45,47,89
+distinction,Making a distinction,15,44,43,45,58,89
+objection,Challenging a proposal,20,44,3,45,23,89
+qualification,Qualifying a claim,13,44,41,45,54,89
+source,Engaging a source,10,44,7,45,17,89
+proposal,Proposing an approach,14,44,24,45,38,89
+formalisation,Formalising a relationship,1,44,25,45,26,89
+revision,Revising a formulation,6,44,15,45,21,89
+synthesis,Connecting contributions,11,44,14,45,25,89
+direction,Directing the inquiry,19,44,7,45,26,89
+reflection,Examining the process,14,44,8,45,22,89

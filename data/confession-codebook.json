@@ -1,30 +1,125 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "functions": [
-    {"id":"question","label":"Framing a question","description":"Poses a substantive question or explicitly redirects the problem."},
-    {"id":"distinction","label":"Making a distinction","description":"Separates concepts, roles, kinds of evidence or meanings."},
-    {"id":"objection","label":"Challenging a proposal","description":"Contests a premise, interpretation, framing or proposed arrangement."},
-    {"id":"qualification","label":"Qualifying a claim","description":"Restricts a claim, identifies an uncertainty or states a condition."},
-    {"id":"source","label":"Engaging a source","description":"Introduces, requests, interprets or challenges an identifiable source; a request is not completed verification."},
-    {"id":"proposal","label":"Proposing an approach","description":"Offers an interpretation, method, institutional arrangement or technical design."},
-    {"id":"formalisation","label":"Formalising a relationship","description":"Gives an existing idea an explicit model, named distinction or structured formulation."},
-    {"id":"revision","label":"Revising a formulation","description":"Explicitly changes or requests a change to an earlier formulation; rationale identifies whether requested or performed."},
-    {"id":"synthesis","label":"Connecting contributions","description":"Connects previously separate ideas, sources or domains."},
-    {"id":"direction","label":"Directing the inquiry","description":"Chooses scope, evidence, priorities or an approach to the work."},
-    {"id":"reflection","label":"Examining the process","description":"Examines interpretation, authorship, disciplinary method or how the inquiry is represented."}
+    {
+      "id": "question",
+      "label": "Framing a question",
+      "description": "Poses a substantive question or explicitly redirects the problem."
+    },
+    {
+      "id": "distinction",
+      "label": "Making a distinction",
+      "description": "Separates concepts, roles, kinds of evidence or meanings."
+    },
+    {
+      "id": "objection",
+      "label": "Challenging a proposal",
+      "description": "Contests a premise, interpretation, framing or proposed arrangement."
+    },
+    {
+      "id": "qualification",
+      "label": "Qualifying a claim",
+      "description": "Restricts a claim, identifies an uncertainty or states a condition."
+    },
+    {
+      "id": "source",
+      "label": "Engaging a source",
+      "description": "Introduces, requests, interprets or challenges an identifiable source; a request is not completed verification."
+    },
+    {
+      "id": "proposal",
+      "label": "Proposing an approach",
+      "description": "Offers an interpretation, method, institutional arrangement or technical design."
+    },
+    {
+      "id": "formalisation",
+      "label": "Formalising a relationship",
+      "description": "Gives an existing idea an explicit model, named distinction or structured formulation."
+    },
+    {
+      "id": "revision",
+      "label": "Revising a formulation",
+      "description": "Explicitly changes or requests a change to an earlier formulation; rationale identifies whether requested or performed."
+    },
+    {
+      "id": "synthesis",
+      "label": "Connecting contributions",
+      "description": "Connects previously separate ideas, sources or domains."
+    },
+    {
+      "id": "direction",
+      "label": "Directing the inquiry",
+      "description": "Chooses scope, evidence, priorities or an approach to the work."
+    },
+    {
+      "id": "reflection",
+      "label": "Examining the process",
+      "description": "Examines interpretation, authorship, disciplinary method or how the inquiry is represented."
+    }
   ],
   "themes": [
-    {"id":"confession","label":"Confession & sacramental status","description":"The confessional analogy, sacramental ministry and pastoral practice."},
-    {"id":"confidentiality","label":"Confidentiality & truthful promises","description":"Secrecy, confidentiality, disclosure boundaries and institutional promises."},
-    {"id":"conversion","label":"Conversion & restitution","description":"Repentance, moral change, mercy, responsibility and restitution."},
-    {"id":"agency","label":"Agency & conscience","description":"Free response, persuasion, conscience and the person's role in disclosure."},
-    {"id":"protection","label":"Protection & prevention","description":"Threatened persons, prevention, intervention, uncertainty and possible displacement."},
-    {"id":"authority","label":"Authority & institutional roles","description":"Legitimacy, differentiated roles, governance and institutional responsibility."},
-    {"id":"evidence","label":"Interiority, records & evidence","description":"The relation between conversation, recorded text, interpretation and evidentiary use."},
-    {"id":"identity","label":"Identity & moral address","description":"Identification, attribution and whether a person remains open to moral address."},
-    {"id":"design","label":"Architecture & verifiable trust","description":"Technical and organisational proposals, access, storage and verification."},
-    {"id":"inquiry","label":"Inquiry, authorship & interpretation","description":"Scope, source criticism, collaboration, retrospective narration and representation."}
+    {
+      "id": "confession",
+      "label": "Confession & sacramental status",
+      "description": "The confessional analogy, sacramental ministry and pastoral practice."
+    },
+    {
+      "id": "confidentiality",
+      "label": "Confidentiality & truthful promises",
+      "description": "Secrecy, confidentiality, disclosure boundaries and institutional promises."
+    },
+    {
+      "id": "conversion",
+      "label": "Conversion & restitution",
+      "description": "Repentance, moral change, mercy, responsibility and restitution."
+    },
+    {
+      "id": "agency",
+      "label": "Agency & conscience",
+      "description": "Free response, persuasion, conscience and the person's role in disclosure."
+    },
+    {
+      "id": "protection",
+      "label": "Protection & prevention",
+      "description": "Threatened persons, prevention, intervention, uncertainty and possible displacement."
+    },
+    {
+      "id": "authority",
+      "label": "Authority & institutional roles",
+      "description": "Legitimacy, differentiated roles, governance and institutional responsibility."
+    },
+    {
+      "id": "evidence",
+      "label": "Interiority, records & evidence",
+      "description": "The relation between conversation, recorded text, interpretation and evidentiary use."
+    },
+    {
+      "id": "identity",
+      "label": "Identity & moral address",
+      "description": "Identification, attribution and whether a person remains open to moral address."
+    },
+    {
+      "id": "design",
+      "label": "Architecture & verifiable trust",
+      "description": "Technical and organisational proposals, access, storage and verification."
+    },
+    {
+      "id": "inquiry",
+      "label": "Inquiry, authorship & interpretation",
+      "description": "Scope, source criticism, collaboration, retrospective narration and representation."
+    }
   ],
   "coding_status": "AI-assisted, source-checked and provisional; no independent human coding agreement is claimed.",
-  "multi_label": true
+  "multi_label": true,
+  "coding_rules": [
+    "Code the substantive content of the selected authored span, applying the same criteria to both speakers. Each function counts at most once per eligible message.",
+    "A question may also state a distinction, propose a relation, combine sources or challenge an assumption. Interrogative grammar does not exclude these functions.",
+    "Making a distinction requires an actual separation of concepts, roles or relations. Merely asking what a difference is does not establish that distinction.",
+    "Formalisation requires an explicit relational model, named conceptual distinction or structured account of a relationship. Prose can qualify; fluency, length or a numbered list alone cannot.",
+    "Directing the inquiry requires a substantive choice of scope, evidence or priorities; a routine request or question is not automatically direction.",
+    "Qualifying a claim requires a restriction, uncertainty attached to a claim, or a stated condition. A question alone is not automatically qualification.",
+    "Function frequencies describe selected conversational actions. They do not measure intellectual ownership, importance, novelty, correctness, learning or virtue.",
+    "Concept introduction and later naming/formalisation are traced separately in the development evidence. First documented here is not a claim of global originality."
+  ],
+  "review_note": "10 December 2026: all 89 eligible excerpts reviewed against the same content-based criteria for both roles; coding changes have message-level reasons. Review remains AI-assisted and provisional, without independent human inter-coder agreement."
 }

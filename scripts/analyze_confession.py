@@ -37,6 +37,7 @@ RELATION_TYPES = ("challenges", "qualifies", "formalises", "develops", "revises"
 MESSAGE_FIELDS = {"id", "thread", "position", "speaker", "phase", "eligible",
                   "title", "text", "analysis_text", "representation", "functions",
                   "themes", "rationale", "review_status", "context_note"}
+OPTIONAL_MESSAGE_FIELDS = {"coding_audit"}
 SAFE_ID = re.compile(r"[A-Za-z][A-Za-z0-9_.-]*\Z")
 
 
@@ -89,7 +90,10 @@ def _validate(messages, articles, codebook, relationships, design):
     indexed = _index(messages, "message")
     positions = set()
     for identity, row in indexed.items():
-        _require(set(row) == MESSAGE_FIELDS, "Message fields differ from public schema: " + identity)
+        _require(MESSAGE_FIELDS <= set(row) <= MESSAGE_FIELDS | OPTIONAL_MESSAGE_FIELDS,
+                 "Message fields differ from public schema: " + identity)
+        if "coding_audit" in row:
+            _string(row["coding_audit"], "coding audit")
         _require(row["thread"] in THREAD_ORDER, "Unknown message thread")
         _require(type(row["position"]) is int and row["position"] > 0, "Invalid message position")
         _require(identity == f'{row["thread"]}-{row["position"]:03d}', "Message ID and position differ")

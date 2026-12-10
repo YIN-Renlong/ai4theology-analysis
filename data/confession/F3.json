@@ -12,7 +12,8 @@
     "representation": "lightly_edited_excerpt",
     "functions": [
       "question",
-      "source"
+      "source",
+      "synthesis"
     ],
     "themes": [
       "confession",
@@ -21,7 +22,8 @@
     ],
     "rationale": "Introduces the reported threat case as a question about disclosure, the confessional analogy, and future protection; the request for verification is not coded as completed verification.",
     "review_status": "provisional",
-    "context_note": "Selected, grammar-corrected human wording; questions and uncertainty retained. The reported threat case is generalised; pasted news articles, comments, and personal identifiers are omitted. The opening request is excluded from analysis_text."
+    "context_note": "Selected, grammar-corrected human wording; questions and uncertainty retained. The reported threat case is generalised; pasted news articles, comments, and personal identifiers are omitted. The opening request is excluded from analysis_text.",
+    "coding_audit": "The human connects the reported AI disclosure case with the priest-confession problem and its implications for future protection. The interrogative form does not erase the cross-domain connection."
   },
   {
     "id": "F3-002",
@@ -36,7 +38,9 @@
     "representation": "selected_excerpt",
     "functions": [
       "distinction",
-      "proposal"
+      "proposal",
+      "formalisation",
+      "synthesis"
     ],
     "themes": [
       "confidentiality",
@@ -45,7 +49,8 @@
     ],
     "rationale": "Separates experienced intimacy from institutional confidentiality and identifies the missing assistant responses as a limit on causal interpretation.",
     "review_status": "provisional",
-    "context_note": "Selected historical assistant wording; its claims and interpretations are not independently verified by this edition. […] marks omissions between selected passages."
+    "context_note": "Selected historical assistant wording; its claims and interpretations are not independently verified by this edition. […] marks omissions between selected passages.",
+    "coding_audit": "The assistant names and relates phenomenological and institutional confidentiality, connecting experienced confessional intimacy with networked record handling and evidentiary requirements."
   },
   {
     "id": "F3-003",
@@ -59,9 +64,10 @@
     "analysis_text": "Yes, this is the risk I am worried about. If a person really wants to do something bad, they have many different ways to hide that. […] Perhaps this will work only once? After that, perhaps they will try to hide it and still do the same thing; then this mechanism will fail, and the people who really need protection will lose it. Is it possible for that to happen?\n\n[…] I think the incomplete evidence about the AI's causal role is very important. Usually ChatGPT has a classifier and perhaps would never guide people to do something like this. […] I cannot imagine that ChatGPT would allow this conversation. What happened? I cannot believe it, and what does OpenAI want to hide?",
     "representation": "lightly_edited_excerpt",
     "functions": [
-      "objection",
       "question",
-      "qualification"
+      "objection",
+      "qualification",
+      "proposal"
     ],
     "themes": [
       "protection",
@@ -69,7 +75,8 @@
     ],
     "rationale": "Questions whether publicised monitoring displaces rather than resolves danger and challenges the absent assistant side. The final suspicion is preserved as the human's question, not an established fact.",
     "review_status": "provisional",
-    "context_note": "Selected, grammar-corrected human wording; questions and uncertainty retained. […] marks omissions between selected passages. The reported threat case and a personal comparison are generalised. Concrete evasion examples are omitted. The suspicion of deliberate concealment is challenged in F3-004."
+    "context_note": "Selected, grammar-corrected human wording; questions and uncertainty retained. […] marks omissions between selected passages. The reported threat case and a personal comparison are generalised. Concrete evasion examples are omitted. The suspicion of deliberate concealment is challenged in F3-004.",
+    "coding_audit": "The human offers a conditional displacement hypothesis: publicised monitoring may change behaviour without removing dangerous intent. This is a proposed interpretation, not evidence that the predicted outcome occurred."
   },
   {
     "id": "F3-004",
@@ -85,7 +92,8 @@
     "functions": [
       "objection",
       "qualification",
-      "proposal"
+      "proposal",
+      "direction"
     ],
     "themes": [
       "evidence",
@@ -93,7 +101,8 @@
     ],
     "rationale": "Challenges the inference from missing replies to intentional suppression while retaining the demand for independently assessable conversational evidence.",
     "review_status": "provisional",
-    "context_note": "Selected historical assistant wording; its claims and interpretations are not independently verified by this edition. […] marks omissions between selected passages."
+    "context_note": "Selected historical assistant wording; its claims and interpretations are not independently verified by this edition. […] marks omissions between selected passages.",
+    "coding_audit": "The assistant explicitly selects missing assistant responses and their independent evaluation as the evidential requirement for further assessment."
   },
   {
     "id": "F3-005",
@@ -107,9 +116,11 @@
     "analysis_text": "I think it is very worthwhile to analyse this theologically and to see what insights the Catholic Church offers through canon law and theology, right?\n\nIf AI refuses every time, it is hard to believe that the person would continue talking to a machine that keeps blocking him. It seems impossible. So we need the original chat history to find out what happened?",
     "representation": "lightly_edited_excerpt",
     "functions": [
-      "direction",
+      "question",
       "objection",
-      "source"
+      "source",
+      "proposal",
+      "direction"
     ],
     "themes": [
       "confession",
@@ -118,7 +129,8 @@
     ],
     "rationale": "Chooses a theological and canonical inquiry and contests the plausibility of repeated engagement under refusal.",
     "review_status": "provisional",
-    "context_note": "Selected, grammar-corrected human wording; questions and uncertainty retained. The reported threat case is generalised. “It seems impossible” is the human’s hypothesis, qualified in F3-006."
+    "context_note": "Selected, grammar-corrected human wording; questions and uncertainty retained. The reported threat case is generalised. “It seems impossible” is the human’s hypothesis, qualified in F3-006.",
+    "coding_audit": "The authored span asks whether the original history is needed and proposes a theological and canonical approach. The question was previously absent despite its substantive role."
   },
   {
     "id": "F3-006",
@@ -132,9 +144,10 @@
     "analysis_text": "I think this is a very legitimate question. But I would change ‘impossible’ to ‘something that requires explanation.’ Because there are several very different meanings of ‘refusal.’ […]\n\nThat is a refusal of harmful assistance. But it is not conversational rejection. The system remains responsive, attentive and emotionally available. He could very easily continue talking.\n\nIn fact, that kind of response might encourage more disclosure precisely because the system refuses the crime while continuing to engage the person. That could be good crisis intervention. […]\n\nBut repeated over weeks, excessive validation might conceivably strengthen a persecutory or possessive narrative. That is precisely why looking only at whether ChatGPT supplied violent instructions is insufficient. […]\n\nThe presently public evidence cannot tell us which of these predominated.",
     "representation": "selected_excerpt",
     "functions": [
-      "qualification",
       "distinction",
-      "proposal"
+      "qualification",
+      "proposal",
+      "revision"
     ],
     "themes": [
       "evidence",
@@ -143,7 +156,8 @@
     ],
     "rationale": "Reframes an impossibility claim as an explanatory question and separates harmful assistance, continued engagement, and possible grievance reinforcement.",
     "review_status": "provisional",
-    "context_note": "Selected historical assistant wording; its claims and interpretations are not independently verified by this edition. […] marks omissions between selected passages. The omitted passages include illustrative invented dialogue and four competing hypotheses; no hypothetical dialogue is presented as the missing historical transcript."
+    "context_note": "Selected historical assistant wording; its claims and interpretations are not independently verified by this edition. […] marks omissions between selected passages. The omitted passages include illustrative invented dialogue and four competing hypotheses; no hypothetical dialogue is presented as the missing historical transcript.",
+    "coding_audit": "The assistant explicitly requests replacing the human's impossibility claim with a claim that the continuing engagement requires explanation."
   },
   {
     "id": "F3-007",
@@ -158,14 +172,16 @@
     "representation": "lightly_edited_excerpt",
     "functions": [
       "question",
-      "direction"
+      "direction",
+      "reflection"
     ],
     "themes": [
       "inquiry"
     ],
     "rationale": "Requests a broader framing rather than accepting the initial privacy-versus-safety formulation.",
     "review_status": "provisional",
-    "context_note": "Selected, grammar-corrected human wording; questions and uncertainty retained. A short substantive question is retained in full; generic process instructions are omitted."
+    "context_note": "Selected, grammar-corrected human wording; questions and uncertainty retained. A short substantive question is retained in full; generic process instructions are omitted.",
+    "coding_audit": "The human explicitly reflects that the problem has become deeper than initially understood and asks how to approach its multiple tensions."
   },
   {
     "id": "F3-008",
@@ -179,9 +195,10 @@
     "analysis_text": "They remain phenomenologically intimate—the person may feel that they are ‘thinking aloud’—while simultaneously becoming externalized, stored, machine-readable data.\n\nSo AI creates something neither traditional internal nor traditional external forum: an externalized interiority. […]\n\nWe should distinguish three domains. Moral theology asks: What has this person freely willed? What is sinful? What is culpable? Criminal law asks: What conduct, intent, threat or preparation satisfies legal requirements? Threat assessment asks: What is the probability that serious harm will occur?\n\nThose are not interchangeable. Someone can be morally culpable without committing a prosecutable crime; legally culpable without being maximally morally culpable; high-risk without yet being criminally culpable; or verbally alarming without genuinely being either high-risk or fully morally consenting. […]\n\nSin ≠ crime ≠ prediction.",
     "representation": "selected_excerpt",
     "functions": [
-      "formalisation",
       "distinction",
-      "synthesis"
+      "formalisation",
+      "synthesis",
+      "direction"
     ],
     "themes": [
       "confession",
@@ -191,7 +208,8 @@
     ],
     "rationale": "Names externalized interiority and distinguishes moral culpability, legal culpability, and risk prediction without collapsing them into one classification.",
     "review_status": "provisional",
-    "context_note": "Selected historical assistant wording; its claims and interpretations are not independently verified by this edition. […] marks omissions between selected passages."
+    "context_note": "Selected historical assistant wording; its claims and interpretations are not independently verified by this edition. […] marks omissions between selected passages.",
+    "coding_audit": "The assistant explicitly selects three domains for the analysis—moral theology, criminal law and threat assessment—and insists that their questions remain separate."
   },
   {
     "id": "F3-009",
@@ -206,9 +224,10 @@
     "representation": "lightly_edited_excerpt",
     "functions": [
       "question",
+      "distinction",
       "qualification",
-      "direction",
-      "synthesis"
+      "synthesis",
+      "direction"
     ],
     "themes": [
       "agency",
@@ -219,7 +238,8 @@
     ],
     "rationale": "Accepts the conceptual direction while asking unresolved questions about conversion, the limits of inference and authority, broader applicability, and publication.",
     "review_status": "provisional",
-    "context_note": "Selected, grammar-corrected human wording; questions and uncertainty retained. […] marks omissions between selected passages. The reported threat case is generalised. Copied assistant formulations, source quotations, and instructions are excluded from analysis_text; the historical questions are not findings."
+    "context_note": "Selected, grammar-corrected human wording; questions and uncertainty retained. […] marks omissions between selected passages. The reported threat case is generalised. Copied assistant formulations, source quotations, and instructions are excluded from analysis_text; the historical questions are not findings.",
+    "coding_audit": "The human explicitly separates intention from action and a prediction of conduct from the being of a person. The original authored questions confirm these contrasts were not copied assistant wording."
   },
   {
     "id": "F3-010",
@@ -233,10 +253,13 @@
     "analysis_text": "But an AI can be instrumental to conversion, in roughly the way that a book, a letter, a warning, a question or an encounter mediated through technology can become an occasion for someone to reconsider what they are doing. […]\n\nThe machine has not converted anybody. But human beings have designed an artefact whose intervention may become an occasion for a person freely to turn away from an intended evil. That distinction is essential.\n\nI would therefore modify our earlier question: Can we design an AI environment that is not merely optimized to detect dangerous persons, but is designed to increase the possibility that a person turns away from the evil they are contemplating? […]\n\nThe Catholic theology supplies the deepest account of why a person remains capable of conversion. But the broader social principle does not require Christian faith: A human being is not exhausted by a prediction of their next action. That principle can be defended through human dignity, rehabilitation, moral agency and epistemic humility even in secular terms.",
     "representation": "selected_excerpt",
     "functions": [
+      "question",
+      "distinction",
       "qualification",
-      "revision",
       "proposal",
-      "synthesis"
+      "revision",
+      "synthesis",
+      "direction"
     ],
     "themes": [
       "conversion",
@@ -246,7 +269,8 @@
     ],
     "rationale": "Qualifies AI conversion as instrumental support for a person's free response, then extends the question into a wider principle of personhood.",
     "review_status": "provisional",
-    "context_note": "Selected historical assistant wording; its claims and interpretations are not independently verified by this edition. […] marks omissions between selected passages."
+    "context_note": "Selected historical assistant wording; its claims and interpretations are not independently verified by this edition. […] marks omissions between selected passages.",
+    "coding_audit": "The assistant distinguishes instrumental support from the person's free conversion and explicitly changes the inquiry from detecting dangerous persons to designing conditions that may help a person turn away from harm."
   },
   {
     "id": "F3-011",
@@ -260,9 +284,10 @@
     "analysis_text": "Most importantly, this has been recorded as text, and text is strong evidence. Somebody can think a bad thing and usually there is no evidence, but when chatting with AI, there naturally is, right? […]\n\nDoes OpenAI now also have a moral, legal and theological role? A cyber priest? Or cyber police? There are so many questions here. […]\n\nBefore this question, we should find the boundary first. But after this, I still think that people with bad intentions will find another way. […]\n\nThere still seems to be a great tension here. It is very positive that this could save a person's life, but what is lost? […]\n\nDo you think AI could provide dangerous advice? Or, even without directly dangerous advice, could it still encourage him to do it? In that case, should OpenAI be responsible? […]\n\nI just want to be helpful and do not want to be at the centre of a storm of controversy. Perhaps somebody will wrongly interpret what I am saying, and explaining again is even harder.",
     "representation": "lightly_edited_excerpt",
     "functions": [
-      "distinction",
       "question",
+      "distinction",
       "objection",
+      "direction",
       "reflection"
     ],
     "themes": [
@@ -273,7 +298,8 @@
     ],
     "rationale": "Adds textual persistence as an evidentiary transformation, puts moral boundaries before institutional delegation, and raises indirect AI contribution and the personal costs of publication.",
     "review_status": "provisional",
-    "context_note": "Selected, grammar-corrected human wording; questions and uncertainty retained. […] marks omissions between selected passages. The reported threat case and personal affiliation are generalised. Assertions about what determined offenders will do remain the speaker’s expectation, not a demonstrated outcome."
+    "context_note": "Selected, grammar-corrected human wording; questions and uncertainty retained. […] marks omissions between selected passages. The reported threat case and personal affiliation are generalised. Assertions about what determined offenders will do remain the speaker’s expectation, not a demonstrated outcome.",
+    "coding_audit": "The human explicitly prioritises finding the moral boundary before considering institutional delegation; this is a substantive ordering of inquiry."
   },
   {
     "id": "F3-012",
@@ -287,9 +313,12 @@
     "analysis_text": "Externalized interiority is interior moral life translated into a technologically persistent form that remains experientially intimate but becomes institutionally observable, computationally interpretable, and potentially evidentiary.\n\nThat is much stronger. And there is a crucial distinction here. Typing something is itself already an external human act. But it does not thereby become identical with the external action being imagined. […]\n\nBut evidence about intention is not identical with intention, and intention is not identical with completed action.\n\nThat takes us directly back to: Sin ≠ crime ≠ prediction. I would now add: Thought ≠ recorded expression ≠ preparation ≠ harmful act. Yet the transitions between them matter morally. […]\n\nWhen, morally, may intimate technologically mediated speech be disclosed to protect another person? Only after we develop an answer do we reach: Who possesses legitimate authority to determine that the threshold has been crossed? If we reverse these, we prematurely turn the article into corporate governance.",
     "representation": "selected_excerpt",
     "functions": [
-      "formalisation",
+      "question",
       "distinction",
-      "qualification"
+      "qualification",
+      "formalisation",
+      "revision",
+      "direction"
     ],
     "themes": [
       "evidence",
@@ -298,7 +327,8 @@
     ],
     "rationale": "Formalises the human's textual-evidence observation and accepts the ordering of threshold justification before institutional authority.",
     "review_status": "provisional",
-    "context_note": "Selected historical assistant wording; its claims and interpretations are not independently verified by this edition. […] marks omissions between selected passages."
+    "context_note": "Selected historical assistant wording; its claims and interpretations are not independently verified by this edition. […] marks omissions between selected passages.",
+    "coding_audit": "The assistant expands its earlier model with the recorded-expression sequence, poses the disclosure-threshold question, and explicitly places that question before who may decide the threshold."
   },
   {
     "id": "F3-013",
@@ -313,7 +343,9 @@
     "representation": "lightly_edited_excerpt",
     "functions": [
       "question",
+      "distinction",
       "objection",
+      "proposal",
       "synthesis",
       "reflection"
     ],
@@ -326,7 +358,8 @@
     ],
     "rationale": "Proposes prevention through change rather than detection alone, tests the trolley analogy, distinguishes personal and distributed confidentiality, and rejects reassurance that careful wording controls reception.",
     "review_status": "provisional",
-    "context_note": "Selected, grammar-corrected human wording; questions and uncertainty retained. […] marks omissions between selected passages. The reported threat case is generalised. The larger preventive benefit is explicitly speculative; no comparative outcome is established."
+    "context_note": "Selected, grammar-corrected human wording; questions and uncertainty retained. […] marks omissions between selected passages. The reported threat case is generalised. The larger preventive benefit is explicitly speculative; no comparative outcome is established.",
+    "coding_audit": "The human distinguishes disclosure to a particular priest from distributed access to an AI conversation and proposes prevention through moral change as an approach to examine. Both occur in the authored span, not in copied quotations."
   },
   {
     "id": "F3-014",
@@ -340,9 +373,11 @@
     "analysis_text": "The trolley problem is basically a closed, one-time choice: intervene and one set of people is harmed; do not intervene and another set is harmed. Your problem is much harder because the decision changes the system itself. […]\n\nBut unlike the trolley case, society can redesign the system. Therefore the ethical obligation is not merely: choose A or B. It becomes: Can we construct C—a system that protects the endangered person while preserving as much as possible of the conditions under which troubled people can disclose, reconsider, repent, or seek help? […]\n\nA policy of escalation may carry a second-order safety cost if awareness of escalation reduces precisely the candid disclosure through which de-escalatory intervention becomes possible. The magnitude of that cost remains an empirical question. […]\n\nYou corrected me appropriately. […] That possibility cannot be eliminated through prose. […] You are not morally obliged to become the public representative of every difficult question you discover.",
     "representation": "selected_excerpt",
     "functions": [
-      "revision",
+      "distinction",
       "qualification",
-      "proposal"
+      "proposal",
+      "formalisation",
+      "revision"
     ],
     "themes": [
       "protection",
@@ -351,7 +386,8 @@
     ],
     "rationale": "Revises the trolley framing into a redesign problem with feedback, limits the asserted chilling effect to a hypothesis, and accepts the human's correction about publication risk.",
     "review_status": "provisional",
-    "context_note": "Selected historical assistant wording; its claims and interpretations are not independently verified by this edition. […] marks omissions between selected passages. The reported threat case and an identifying hypothetical headline are omitted. The comparative safety effects remain unmeasured."
+    "context_note": "Selected historical assistant wording; its claims and interpretations are not independently verified by this edition. […] marks omissions between selected passages. The reported threat case and an identifying hypothetical headline are omitted. The comparative safety effects remain unmeasured.",
+    "coding_audit": "The assistant distinguishes a fixed trolley choice from a system changed by intervention, then articulates a named second-order safety-cost mechanism linking escalation awareness, disclosure and de-escalation."
   },
   {
     "id": "F3-015",
@@ -366,8 +402,10 @@
     "representation": "lightly_edited_excerpt",
     "functions": [
       "question",
+      "distinction",
+      "objection",
       "source",
-      "objection"
+      "proposal"
     ],
     "themes": [
       "conversion",
@@ -377,7 +415,8 @@
     ],
     "rationale": "Introduces the Penitentiary note and extends the inquiry to duties arising from persuasive capacity, institutional responsibility, and contestable company values.",
     "review_status": "provisional",
-    "context_note": "Selected, grammar-corrected human wording; questions and uncertainty retained. […] marks omissions between selected passages. The pasted Apostolic Penitentiary note is omitted. The comparative claim about priests and the allegation of hidden replies are the human’s unverified claims, expressly challenged in F3-016. The appearance example is hypothetical, not an allegation about company policy."
+    "context_note": "Selected, grammar-corrected human wording; questions and uncertainty retained. […] marks omissions between selected passages. The pasted Apostolic Penitentiary note is omitted. The comparative claim about priests and the allegation of hidden replies are the human’s unverified claims, expressly challenged in F3-016. The appearance example is hypothetical, not an allegation about company policy.",
+    "coding_audit": "The human separates instrumental capacity from moral agency and proposes that responsibility may be related to capability. These are exploratory conceptual moves; the comparative claim about priests remains unverified."
   },
   {
     "id": "F3-016",
@@ -444,9 +483,10 @@
     "analysis_text": "A simple comparison between: A. report dangerous disclosures, and B. preserve confidentiality would distort the problem. There is a third model: […]\n\nDe-escalation-first, emergency-exception model. The primary conversational objective is: keep the person engaged → confront the distorted moral narrative → restore the victim's humanity → create delay → encourage abandonment of the act → reconnect the user with real human help.\n\nBut if the evidence crosses a very high threshold of grave, credible, sufficiently imminent danger, a separate human-reviewed emergency mechanism becomes available. […]\n\nThe only responsible answer at present is: we don't know the net effect. […]\n\nA morally serious evaluation […] must include not only the victim whom the system could see, but also the future persons affected by the institutional architecture created around that intervention.\n\nThat does not make the visible victim expendable. It means prudence has a temporal horizon longer than one case.",
     "representation": "selected_excerpt",
     "functions": [
-      "proposal",
+      "distinction",
       "qualification",
-      "distinction"
+      "proposal",
+      "formalisation"
     ],
     "themes": [
       "design",
@@ -455,7 +495,8 @@
     ],
     "rationale": "Offers a third model beyond reporting versus absolute confidentiality and withholds a net-effect conclusion. Retains the assistant's defensive formulation subsequently rejected by the human.",
     "review_status": "provisional",
-    "context_note": "Selected historical assistant wording; its claims and interpretations are not independently verified by this edition. […] marks omissions between selected passages. The reported threat case is generalised. The “expendable” sentence is retained as a negative case, challenged in F3-019 and explicitly corrected in the restored F3-020 preface."
+    "context_note": "Selected historical assistant wording; its claims and interpretations are not independently verified by this edition. […] marks omissions between selected passages. The reported threat case is generalised. The “expendable” sentence is retained as a negative case, challenged in F3-019 and explicitly corrected in the restored F3-020 preface.",
+    "coding_audit": "The assistant explicitly names a de-escalation-first, emergency-exception model and specifies its ordered conversational pathway and conditional escalation boundary."
   },
   {
     "id": "F3-019",
@@ -469,11 +510,12 @@
     "analysis_text": "Why would you think someone who strives to design perfect institutions and systems wants someone to be sacrificed? What kind of logic is that? […] This is truly tragic. Should I do nothing, just watch the problem fester, and shift this potential outlet elsewhere, causing more potential victims? I do not understand why there are such moral concerns. […]\n\nDo you think this might be misinterpreted as me defending the person in the reported threat case? This is very alarming, because if you carefully read my thinking, my approach is exactly the opposite: to better protect the population. […] Could the same thing happen with my article?\n\nI mean, if OpenAI blocks this way of ‘confession’, the same bad intention still exists and perhaps will happen another way, transferring it to society. So the bad still happens?\n\nBut why does ChatGPT act like cyber confession? Who is wrong here? Why does the company promote ‘I am a helpful assistant’? […]\n\nWhat is generative AI's role here? Perhaps this is the core of the tension?",
     "representation": "lightly_edited_excerpt",
     "functions": [
+      "question",
+      "distinction",
       "objection",
       "revision",
-      "question",
-      "reflection",
-      "direction"
+      "direction",
+      "reflection"
     ],
     "themes": [
       "protection",
@@ -483,7 +525,8 @@
     ],
     "rationale": "Redirects the project toward foundations rather than measurement, rejects the assistant’s implication that institutional-design criticism makes a present victim expendable, and clarifies displacement and wider protection.",
     "review_status": "provisional",
-    "context_note": "Selected, grammar-corrected human wording; questions and uncertainty retained. […] marks omissions between selected passages. The reported threat case is generalised. Copied assistant and Vatican passages are omitted; the human’s forceful objection and unresolved questions are retained. F3-020 contains the assistant’s acknowledgment of the mistaken framing. The scope instruction is excluded from analysis_text."
+    "context_note": "Selected, grammar-corrected human wording; questions and uncertainty retained. […] marks omissions between selected passages. The reported threat case is generalised. Copied assistant and Vatican passages are omitted; the human’s forceful objection and unresolved questions are retained. F3-020 contains the assistant’s acknowledgment of the mistaken framing. The scope instruction is excluded from analysis_text.",
+    "coding_audit": "The human separates criticism of a protective system from willingness to sacrifice a person and contrasts the assistant's attributed motive with the stated aim of wider protection."
   },
   {
     "id": "F3-020",
@@ -497,8 +540,9 @@
     "analysis_text": "You are right to reject my earlier sentence about the victim being ‘expendable.’ That was my defensive framing, not yours, and it imported a moral accusation that your argument was explicitly trying to avoid. Your actual question is almost the reverse: how do we design a system that protects the present victim without destroying a channel that may prevent future victims from ever coming into existence?\n\n[…] ChatGPT has a confessional affordance without a confessional covenant. […]\n\nPriest ≠ therapist ≠ police ≠ judge ≠ intelligence analyst ≠ friend.\n\nThey have different duties, epistemic standards, confidentiality rules and authorities precisely because combining all those roles in one actor creates enormous power. Generative AI potentially recombines fragments of them behind one conversational interface. […]\n\nThe central problem is not whether confidentiality or intervention is good. It is that conversational AI derives preventive capacity from the same intimate disclosure in two fundamentally different ways: it can make dangerous intention speakable enough to be confronted and possibly abandoned, and it can make dangerous intention legible enough to institutions to permit protective intervention. The first depends upon trust; the second can consume that trust.",
     "representation": "selected_excerpt",
     "functions": [
-      "revision",
+      "distinction",
       "formalisation",
+      "revision",
       "synthesis"
     ],
     "themes": [
@@ -509,7 +553,8 @@
     ],
     "rationale": "Explicitly retracts an imported moral accusation and refines the institutional problem as preventive uses of disclosure that can undermine one another.",
     "review_status": "provisional",
-    "context_note": "Selected historical assistant wording; its claims and interpretations are not independently verified by this edition. […] marks omissions between selected passages. The opening correction was restored from the recovered version corresponding to this message; it is an exact excerpt with Markdown and typographic punctuation normalised. It was missing from the indexed transcript. No new chronological record is created."
+    "context_note": "Selected historical assistant wording; its claims and interpretations are not independently verified by this edition. […] marks omissions between selected passages. The opening correction was restored from the recovered version corresponding to this message; it is an exact excerpt with Markdown and typographic punctuation normalised. It was missing from the indexed transcript. No new chronological record is created.",
+    "coding_audit": "The assistant explicitly separates institutional roles and two preventive uses of disclosure while correcting its own framing; formal naming alone does not cover these enacted distinctions."
   },
   {
     "id": "F3-021",
@@ -547,9 +592,10 @@
     "analysis_text": "Dual-track intervention: the same conversation is simultaneously being used as a space of de-escalatory engagement and as an object of institutional threat assessment.\n\nThat can be morally legitimate. But it is legitimate only under demanding conditions, because otherwise the ‘conversation’ risks becoming something quite different: an apparently pastoral encounter functioning partly as covert evidence acquisition. […]\n\nContinued dialogue must remain genuinely de-escalatory. Once escalation has begun, the model should not transform into a covert evidence-maximization agent. The purpose should remain reduction of danger and restoration of responsible human agency. […]\n\nOnly information actually necessary to protect the endangered person should cross the institutional boundary. […]\n\nUsers should not be induced to believe that they are occupying something equivalent to sacramental, therapeutic or legally privileged confidentiality if they are not. […]\n\nThe company exercising the power cannot be the sole source of legitimacy for the rules governing that power. Those conditions do not completely solve the problem.",
     "representation": "selected_excerpt",
     "functions": [
-      "formalisation",
+      "distinction",
       "qualification",
-      "proposal"
+      "proposal",
+      "formalisation"
     ],
     "themes": [
       "design",
@@ -560,7 +606,8 @@
     ],
     "rationale": "Names simultaneous engagement and assessment, then conditions its legitimacy on purpose, minimum necessary disclosure, truthful expectations, and independent accountability.",
     "review_status": "provisional",
-    "context_note": "Selected historical assistant wording; its claims and interpretations are not independently verified by this edition. […] marks omissions between selected passages."
+    "context_note": "Selected historical assistant wording; its claims and interpretations are not independently verified by this edition. […] marks omissions between selected passages.",
+    "coding_audit": "The assistant distinguishes de-escalatory dialogue from covert evidence acquisition and differentiates provider power from independent legitimacy."
   },
   {
     "id": "F3-023",
@@ -575,8 +622,10 @@
     "representation": "lightly_edited_excerpt",
     "functions": [
       "question",
+      "distinction",
       "qualification",
-      "synthesis"
+      "synthesis",
+      "reflection"
     ],
     "themes": [
       "evidence",
@@ -586,7 +635,8 @@
     ],
     "rationale": "Demands counterfactual precision about rescue, asks for the basis of dual duties, introduces recordability, and resists premature closure on legitimacy.",
     "review_status": "provisional",
-    "context_note": "Selected, grammar-corrected human wording; questions and uncertainty retained. […] marks omissions between selected passages. The reported threat case is generalised. The appearance example is the human’s hypothetical concern, not evidence of company policy. Copied assistant formulations are excluded."
+    "context_note": "Selected, grammar-corrected human wording; questions and uncertainty retained. […] marks omissions between selected passages. The reported threat case is generalised. The appearance example is the human’s hypothetical concern, not evidence of company policy. Copied assistant formulations are excluded.",
+    "coding_audit": "The human contrasts sacramental recording with the automatically evidentiary AI text and explicitly reports not having recognised the multiple institutional dimensions before. The reflection is a recorded self-report, not proof of learning."
   },
   {
     "id": "F3-024",
@@ -627,7 +677,8 @@
     "representation": "lightly_edited_excerpt",
     "functions": [
       "question",
-      "qualification"
+      "qualification",
+      "proposal"
     ],
     "themes": [
       "evidence",
@@ -636,7 +687,8 @@
     ],
     "rationale": "Tests entrapment as an analogy and raises the legitimacy of evidentiary acquisition, while preserving differentiation of moral spaces as unfinished work.",
     "review_status": "provisional",
-    "context_note": "Selected, grammar-corrected human wording; questions and uncertainty retained. […] marks omissions between selected passages. Copied assistant legal and canonical claims are excluded. The human’s description of judicial acceptance is a tentative inference, qualified in F3-026; the editorial instruction is excluded from analysis_text. The retained phrase about differentiation is attributed to the assistant; it is excluded from analysis_text."
+    "context_note": "Selected, grammar-corrected human wording; questions and uncertainty retained. […] marks omissions between selected passages. Copied assistant legal and canonical claims are excluded. The human’s description of judicial acceptance is a tentative inference, qualified in F3-026; the editorial instruction is excluded from analysis_text. The retained phrase about differentiation is attributed to the assistant; it is excluded from analysis_text.",
+    "coding_audit": "The human tests entrapment as a tentative interpretation of the interaction and evidentiary process. It remains a proposed analogy, subsequently limited by the assistant, not a legal finding."
   },
   {
     "id": "F3-026",
@@ -650,10 +702,11 @@
     "analysis_text": "Legally, probably not in the technical American sense of entrapment, at least on the facts currently known. […]\n\nChatGPT does not need secretly to record an otherwise ephemeral encounter. To converse with ChatGPT in text is already to manufacture the record through which the conversation exists. […]\n\nTherefore we should not infer from the outcome that a trial court fully litigated and approved every possible constitutional and evidentiary challenge to the ChatGPT logs. That may simply never have happened. A guilty plea can prevent many contested trial questions from ever receiving a published judicial answer. […]\n\nWhat if the defendant challenges the provider's acquisition? What if the police ask the provider to continue interacting after referral? What if only half the conversation is presented? What if AI responses materially shaped the user's statements? What if the system's user-facing design created a reasonable but legally unsupported expectation of confidentiality?\n\nThose questions may still be waiting for a future contested case. […]\n\nWhat types of moral space should technologically mediated society preserve, and what technical architecture corresponds appropriately to each one?",
     "representation": "selected_excerpt",
     "functions": [
-      "qualification",
-      "distinction",
       "question",
-      "formalisation"
+      "distinction",
+      "qualification",
+      "formalisation",
+      "direction"
     ],
     "themes": [
       "evidence",
@@ -662,7 +715,8 @@
     ],
     "rationale": "Limits the entrapment analogy, separates a socially consequential outcome from adjudicated evidentiary doctrine, and leaves the architecture of differentiated moral spaces open.",
     "review_status": "provisional",
-    "context_note": "Selected historical assistant wording; its claims and interpretations are not independently verified by this edition. […] marks omissions between selected passages. The reported threat case is generalised. This is a historical legal interpretation, not current legal advice; the preceding original discussion also distinguishes the technical legal meaning of entrapment from record-native elicitation."
+    "context_note": "Selected historical assistant wording; its claims and interpretations are not independently verified by this edition. […] marks omissions between selected passages. The reported threat case is generalised. This is a historical legal interpretation, not current legal advice; the preceding original discussion also distinguishes the technical legal meaning of entrapment from record-native elicitation.",
+    "coding_audit": "The assistant ends by explicitly choosing differentiated moral spaces and their technical architecture as the unresolved research question."
   },
   {
     "id": "F3-027",
@@ -695,6 +749,8 @@
     "analysis_text": "Priest ≠ therapist ≠ police ≠ judge ≠ intelligence analyst ≠ friend.\n\nThe point is that these roles have different duties, epistemic standards, confidentiality rules, and legitimate powers. […]\n\nAI acquired fragments of functions historically distributed among institutions whose moral boundaries depended partly upon their remaining separate.\n\nSo behind one apparently simple chat interface, there can be: pastoral-seeming dialogue + relational intimacy + de-escalation + persistent evidence + threat inference + corporate review + possible law-enforcement escalation.\n\nThat is what we called institutional role compression.\n\nAnd the governing question became: What kind of moral institution is created when a private generative-AI provider becomes capable simultaneously of receiving externalized interiority, shaping the moral trajectory expressed within it, preserving it as evidence, predicting danger from it, and deciding when that intimate material may cross into the external forum?",
     "representation": "selected_excerpt",
     "functions": [
+      "question",
+      "distinction",
       "formalisation",
       "synthesis"
     ],
@@ -705,7 +761,8 @@
     ],
     "rationale": "Retrieves and consolidates the substantive role-separation model for later drafting; it is a return to an existing framework rather than a first occurrence.",
     "review_status": "provisional",
-    "context_note": "Selected historical assistant wording; its claims and interpretations are not independently verified by this edition. […] marks omissions between selected passages."
+    "context_note": "Selected historical assistant wording; its claims and interpretations are not independently verified by this edition. […] marks omissions between selected passages.",
+    "coding_audit": "The consolidated model explicitly distinguishes institutional roles and formulates the governing question about the hybrid institution; it remains a return to an existing model, not a new origination."
   },
   {
     "id": "F3-029",
@@ -738,6 +795,8 @@
     "analysis_text": "Interiority ↔ Evidence. What feels like thinking aloud becomes durable textual evidence.\n\nConfidentiality ↔ Victim protection. Protected disclosure can aid repentance or de-escalation, but secrecy can also expose an identifiable third person to grave harm.\n\nDe-escalation ↔ Surveillance. […]\n\nPersuasion ↔ Autonomy. A powerful generative system may help someone turn away from evil, but the same persuasive capacity can become manipulation.\n\nPrediction ↔ Personhood. […] Predict acts, do not define persons.\n\nCorporate competence ↔ Legitimate authority. […]\n\nMemory ↔ Conversion. […] What happened remains true, but it need not remain the final definition of the person.\n\nConfession ↔ Legibility. A person may need to make dangerous thoughts speakable in order to confront and abandon them; institutions may need those same thoughts to become legible in order to protect others. But institutional legibility can consume the trust that made honest disclosure possible.\n\nAnd we later identified a possible ninth tension: Immediate rescue ↔ Ecological safety. […]\n\nTechnology has recombined powers that our moral and juridical traditions learned to separate.",
     "representation": "selected_excerpt",
     "functions": [
+      "distinction",
+      "qualification",
       "formalisation",
       "synthesis"
     ],
@@ -752,7 +811,8 @@
     ],
     "rationale": "Recaps eight tensions and preserves the possible ninth as provisional; this is a later consolidation, not evidence that the full framework was present at the start.",
     "review_status": "provisional",
-    "context_note": "Selected historical assistant wording; its claims and interpretations are not independently verified by this edition. […] marks omissions between selected passages."
+    "context_note": "Selected historical assistant wording; its claims and interpretations are not independently verified by this edition. […] marks omissions between selected passages.",
+    "coding_audit": "The recap explicitly separates paired concepts and limits several relationships: persuasion can become manipulation, prediction should not define persons, and past action need not exhaust future identity."
   },
   {
     "id": "F3-031",

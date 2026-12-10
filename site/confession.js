@@ -49,6 +49,32 @@ export function chooseGraph(neighbours, k, mode, metric = 'lexical') {
   const rows = neighbours?.[`k${k}`] || [];
   return rows.find(g=>g.mode===mode && (g.metric || 'lexical')===metric) || null;
 }
+// Similarity selection and documented interpretation remain separate edge channels.
+// Undirected display pairs are deduplicated; each annotation retains its direction.
+export function combineGraphEdges(graphEdges, relationships, allowedIds, includeDocumented = true) {
+  const allowed = allowedIds instanceof Set ? allowedIds : new Set(allowedIds);
+  const edges = new Map();
+  const keyFor = (source,target) => [source,target].sort().join('::');
+  for (const edge of graphEdges || []) {
+    if (edge.source === edge.target || !allowed.has(edge.source) || !allowed.has(edge.target)) continue;
+    const key = keyFor(edge.source,edge.target);
+    if (!edges.has(key)) edges.set(key,{...edge,similarity:true,relation_ids:[],relationships:[]});
+  }
+  if (includeDocumented) for (const relation of relationships || []) {
+    if (relation.source === relation.target || !allowed.has(relation.source) || !allowed.has(relation.target)) continue;
+    const key = keyFor(relation.source,relation.target);
+    if (!edges.has(key)) {
+      const [source,target] = [relation.source,relation.target].sort();
+      edges.set(key,{source,target,similarity:false,relation_ids:[],relationships:[]});
+    }
+    const edge = edges.get(key);
+    if (!edge.relation_ids.includes(relation.id)) {
+      edge.relation_ids.push(relation.id);
+      edge.relationships.push({...relation});
+    }
+  }
+  return [...edges.values()].map(edge=>({...edge,kind:edge.similarity?(edge.relationships.length?'both':'similarity'):'documented'}));
+}
 export function similaritySlice(metric, ids) {
   if (!metric?.available) return {ids:[],matrix:[]};
   const indices = (metric.ids || []).map((id,i)=>({id,i})).filter(x=>ids.has(x.id));
@@ -85,7 +111,7 @@ function app(data) {
   const messages=data.messages || [], articles=data.articles || [], relations=data.relationships || [], functions=data.codebook?.functions || [], themes=data.codebook?.themes || [];
   const articlesById=new Map(articles.map(a=>[a.id,a]));
   const byId=new Map(messages.map(m=>[m.id,m])), sections=new Map(articles.flatMap(a=>a.sections.map(s=>[s.id,{...s,article:a}])));
-  const state={filters:{thread:'all',speaker:'all',phase:'all',theme:'all'}, selected:new Set(), metric:'lexical',k:3,mode:'union',themeMeasure:'count',relationType:'all',relationSourceThread:'all',relationTargetThread:'all',allPatterns:false};
+  const state={filters:{thread:'all',speaker:'all',phase:'all',theme:'all'}, selected:new Set(), metric:'lexical',k:3,mode:'union',includeDocumented:true,themeMeasure:'count',relationType:'all',relationSourceThread:'all',relationTargetThread:'all',allPatterns:false};
   let visible=messages, visibleIds=new Set(messages.map(m=>m.id));
   const name=(items,id)=>items.find(x=>x.id===id)?.label || pretty(id);
   const buttons=(ids,label='Read source')=>`<div class="source-buttons">${[...new Set(ids || [])].map(id=>`<button class="source-button" data-source="${E(id)}" title="${E(label)} ${E(id)}">${E(id)} ↗</button>`).join('')}</div>`;
@@ -107,7 +133,7 @@ function app(data) {
     const m=byId.get(id);if(!m)return;
     const links=relations.filter(r=>r.source===id||r.target===id);
     const aligned=[...sections.values()].filter(s=>(s.source_ids||[]).includes(id));
-    inspector(m.title,`${m.id} · ${roleLabel(m.speaker)} · ${pretty(m.phase)}`,`<div class="source-buttons">${m.themes.map(t=>`<span class="chip">${E(name(themes,t))}</span>`).join('')}</div><div class="inspector-quote">${E(m.text)}</div><p class="representation-label">${E(pretty(m.representation))} · ${m.eligible?'Included in analysis':'Editorial record · excluded from analysis'}</p><hr class="inspector-rule"><h3>Why this is coded</h3><p>${E(m.rationale)}</p><div class="source-buttons">${m.functions.map(f=>`<span class="chip">${E(name(functions,f))}</span>`).join('')}</div>${m.context_note?`<p class="context-note">${E(m.context_note)}</p>`:''}${links.length?`<hr class="inspector-rule"><h3>Interpretive relationships</h3><ul class="evidence-list">${links.map(r=>`<li class="evidence-item"><button data-relation="${E(r.id)}">${E(r.source)} → ${E(r.target)}<small>${E(pretty(r.type))} · provisional</small></button></li>`).join('')}</ul>`:''}${aligned.length?`<h3>Article alignment</h3>${buttons(aligned.map(s=>s.id),'Read article section')}`:''}`, [id]);
+    inspector(m.title,`${m.id} · ${roleLabel(m.speaker)} · ${pretty(m.phase)}`,`<div class="source-buttons">${m.themes.map(t=>`<span class="chip">${E(name(themes,t))}</span>`).join('')}</div><div class="inspector-quote">${E(m.text)}</div><p class="representation-label">${E(pretty(m.representation))} · ${m.eligible?'Included in analysis':'Editorial record · excluded from analysis'}</p><hr class="inspector-rule"><h3>Why this is coded</h3><p>${E(m.rationale)}</p><div class="source-buttons">${m.functions.map(f=>`<span class="chip">${E(name(functions,f))}</span>`).join('')}</div>${m.context_note?`<p class="context-note">${E(m.context_note)}</p>`:''}${m.coding_audit?`<h3>Coding review</h3><p class="context-note">${E(typeof m.coding_audit==='string'?m.coding_audit:JSON.stringify(m.coding_audit))}</p>`:''}${links.length?`<hr class="inspector-rule"><h3>Interpretive relationships</h3><ul class="evidence-list">${links.map(r=>`<li class="evidence-item"><button data-relation="${E(r.id)}">${E(r.source)} → ${E(r.target)}<small>${E(pretty(r.type))} · provisional</small></button></li>`).join('')}</ul>`:''}${aligned.length?`<h3>Article alignment</h3>${buttons(aligned.map(s=>s.id),'Read article section')}`:''}`, [id]);
   }
   function showArticle(id) {
     const article=articlesById.get(id);if(!article)return;
@@ -233,16 +259,21 @@ function app(data) {
   }
   function network() {
     const graph=chooseGraph(data.neighbours,state.k,state.mode,state.metric);
-    if(!graph) {empty('neighbour-network',`No ${state.metric} ${state.mode} graph is available for k = ${state.k}.`);$('network-note').textContent='Unavailable measures are not substituted with another measure.';return;}
-    const nodeIds=(graph.nodes || data[state.metric]?.ids || []).map(n=>typeof n==='string'?n:n.id).filter(id=>visibleIds.has(id)),allowed=new Set(nodeIds),edges=(graph.edges || []).filter(e=>allowed.has(e.source)&&allowed.has(e.target));
-    if(!nodeIds.length){empty('neighbour-network','No eligible vector-bearing messages match the filters.');$('network-note').textContent='';return;}
+    const nodeIds=(graph?.nodes || data[state.metric]?.ids || messages.filter(m=>m.eligible).map(m=>m.id)).map(n=>typeof n==='string'?n:n.id).filter(id=>visibleIds.has(id)&&byId.get(id)?.eligible),allowed=new Set(nodeIds);
+    const edges=combineGraphEdges(graph?.edges || [],relations,allowed,state.includeDocumented);
+    if(!nodeIds.length){empty('neighbour-network','No eligible messages match the filters.');$('network-note').textContent='';return;}
+    if(!graph&&!state.includeDocumented){empty('neighbour-network',`No ${state.metric} ${state.mode} graph is available for k = ${state.k}.`);$('network-note').textContent='Unavailable similarity measures are not substituted with another measure.';return;}
     const points=forceLayout(nodeIds,edges,760,500),pos=new Map(points.map(p=>[p.id,p]));
-    let html=rootSvg(760,500,`${state.metric} ${state.mode} nearest-neighbour network k=${state.k}`,'network-svg');
-    edges.forEach((edge,i)=>{const a=pos.get(edge.source),b=pos.get(edge.target),interpreted=(edge.relation_ids||[]).length>0,label=`${edge.source} and ${edge.target}, cosine ${formatScore(edge.weight ?? edge.score)}${interpreted?', also an interpretive relationship':''}`;html+=`<line class="network-line ${interpreted?'interpreted':''}" x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}"/><line class="network-hit" x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}" role="button" tabindex="0" data-network-edge="${i}" aria-label="${E(label)}"><title>${E(label)}</title></line>`;});
+    let html=rootSvg(760,500,`${state.metric} ${state.mode} neighbours k=${state.k}${state.includeDocumented?' with documented relationships':''}`,'network-svg');
+    edges.forEach((edge,i)=>{
+      const a=pos.get(edge.source),b=pos.get(edge.target),label=`${edge.source} and ${edge.target}: ${edge.kind==='both'?'similarity neighbour and documented relationship':edge.kind==='documented'?'documented relationship, outside the selected similarity neighbours':'similarity neighbour'}${edge.similarity?`, cosine ${formatScore(edge.weight ?? edge.score)}`:''}`;
+      html+=`<line class="network-line ${edge.kind}" x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}"/><line class="network-hit" x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}" role="button" tabindex="0" data-network-edge="${i}" aria-label="${E(label)}"><title>${E(label)}</title></line>`;
+    });
     points.forEach(p=>{const m=byId.get(p.id),label=`${p.id}: ${m?.title || 'Message'}`;html+=`<circle class="network-node" cx="${p.x}" cy="${p.y}" r="5.5" fill="${m?.speaker==='human'?'#254f56':'#b16b43'}" ${mark(p.id,label)}><title>${E(label)}</title></circle>`;});
     html+='</svg>';$('neighbour-network').innerHTML=html;
     $('neighbour-network')._edges=edges;
-    $('network-note').textContent=`${nodeIds.length} messages · ${edges.length} visible edges · ${state.metric} cosine · ${state.mode==='mutual'?'Both messages must choose each other.':'An edge appears when either message chooses the other.'} Rust edges also have a curated interpretive relationship. Filters show the induced subgraph; neighbours are not recomputed.`;
+    const similarityOnly=edges.filter(e=>e.kind==='similarity').length,documentedOnly=edges.filter(e=>e.kind==='documented').length,both=edges.filter(e=>e.kind==='both').length;
+    $('network-note').textContent=`${nodeIds.length} messages · ${edges.length} displayed pairs (${similarityOnly} similarity only, ${documentedOnly} documented only, ${both} both). ${graph?`${pretty(state.metric)} k=${state.k}: ${state.mode==='mutual'?'both messages choose each other':'either message chooses the other'}.`:'The selected similarity graph is unavailable; only documented relationships are shown.'} ${state.includeDocumented?'Documented links remain visible even outside the selected neighbourhood.':'Documented relationships are hidden.'} Filters retain both endpoints; similarity neighbours are not recomputed.`;
   }
   function projection() {
     const projection=data.projections?.[state.metric] || (data.projection?.metric===state.metric?data.projection:null);
@@ -288,7 +319,7 @@ function app(data) {
     for(const metric of ['lexical','semantic']){const m=data[metric];if(m){flat.push([`${metric} availability`,m.available?'Available':'Unavailable']);for(const key of ['method','model','model_id','revision','reason'])if(m[key])flat.push([`${metric} ${pretty(key)}`,typeof m[key]==='object'?JSON.stringify(m[key]):String(m[key])]);}}
     $('method-details').innerHTML=`<details class="method-details"><summary>Computed method metadata</summary><dl>${flat.map(([key,value])=>`<dt>${E(key)}</dt><dd>${E(value)}</dd>`).join('')}</dl></details>`;
   }
-  function render() {visible=filterMessages(messages,state.filters);visibleIds=new Set(visible.map(m=>m.id));messageMap();relationshipMap();patterns();observedPatterns();recurrence();design();articleViews();updateSelection();}
+  function render() {visible=filterMessages(messages,state.filters);visibleIds=new Set(visible.map(m=>m.id));messageMap();relationshipMap();patterns();observedPatterns();recurrence();design();articleViews();updateSelection();document.dispatchEvent(new CustomEvent('confession:render',{detail:{data,visibleIds:[...visibleIds]}}));}
   document.addEventListener('click',event=>{
     const target=event.target.closest('[data-message],[data-source],[data-relation],[data-episode],[data-heatmap],[data-profile],[data-sim-source],[data-network-edge],[data-design],[data-design-group],[data-pattern]');if(!target)return;
     if(target.dataset.message)showMessage(target.dataset.message);
@@ -297,9 +328,13 @@ function app(data) {
     else if(target.dataset.pattern)showPattern(target.dataset.pattern);
     else if(target.dataset.episode){const ep=data.featured.find(e=>e.id===target.dataset.episode);evidenceList(ep.title,ep.description,[...(ep.message_ids || []),...(ep.article_ids || [])],'Featured inquiry episode');}
     else if(target.dataset.heatmap){const i=+target.dataset.row,j=+target.dataset.col;if(target.dataset.heatmap==='theme'){const ids=visible.filter(m=>m.eligible&&m.themes.includes(themes[i].id)&&m.functions.includes(functions[j].id)).map(m=>m.id);evidenceList(`${themes[i].label} × ${functions[j].label}`,`${ids.length} of ${themeStats.denominators[i]} eligible messages with this theme also carry this function.`,ids,'Theme × function');}else{const t=transitionStats[target.dataset.heatmap],pairs=t.evidence[i][j];inspector(`${pretty(functions[i].id)} → ${pretty(functions[j].id)}`,`${target.dataset.heatmap==='human_to_assistant'?'Human → AI':'AI → Human'} · ${formatPercent(t.rates[i][j])}`,`<p>${pairs.length} of ${t.denominators[i]} consecutive eligible pairs beginning with the source function also contain the target function. Both turns must match the active filters.</p>${pairs.map(p=>`<div class="evidence-item"><p class="relation-label">${E(p.source)} → ${E(p.target)}</p>${buttons([p.source,p.target])}</div>`).join('')}${!pairs.length?'<p>No matching pairs.</p>':''}`,pairs.flatMap(p=>[p.source,p.target]));}}
-    else if(target.dataset.profile){const ids=visible.filter(m=>m.eligible&&m.speaker===target.dataset.role&&m.functions.includes(target.dataset.profile)).map(m=>m.id),denom=visible.filter(m=>m.eligible&&m.speaker===target.dataset.role).length;evidenceList(`${roleLabel(target.dataset.role)} · ${name(functions,target.dataset.profile)}`,`${ids.length} of ${denom} eligible turns by this speaker.`,ids,'Contribution profile');}
+    else if(target.dataset.profile){const definition=functions.find(f=>f.id===target.dataset.profile),ids=visible.filter(m=>m.eligible&&m.speaker===target.dataset.role&&m.functions.includes(target.dataset.profile)).map(m=>m.id),denom=visible.filter(m=>m.eligible&&m.speaker===target.dataset.role).length;evidenceList(`${roleLabel(target.dataset.role)} · ${name(functions,target.dataset.profile)}`,`${definition?.description || ''} Calculation: ${ids.length} eligible messages bearing this code ÷ ${denom} eligible messages by this speaker = ${formatPercent(denom?ids.length/denom:null)}. Active filters apply to both counts. The same definition applies to both speakers; a question can also introduce a distinction or proposal. These frequencies do not measure intellectual value or authorship share.`,ids,'Coded function · supporting excerpts');}
     else if(target.dataset.simSource){let extras='';if(target.dataset.recurrence){const r=data.recurrences.find(r=>r.id===target.dataset.recurrence&&(r.metric || 'lexical')===state.metric),p=r?.earlier_nonadjacent;if(p)extras=`<p class="context-note">Candidate pool: ${p.candidate_count ?? r.earlier_candidate_count ?? 'not recorded'} earlier non-adjacent eligible messages. Local position gap: ${p.position_gap ?? 'not recorded'}. ${p.excluded_between?.length?`${p.excluded_between.length} excluded turns lie between these sources.`:'No excluded turns lie between these sources.'} ${p.tied_ids?.length>1?`${p.tied_ids.length} sources tie for this maximum.`:''}</p>`;}showPair(target.dataset.simSource,target.dataset.simTarget,target.dataset.score===''?null:+target.dataset.score,`${pretty(state.metric)} comparison`,extras);}
-    else if(target.dataset.networkEdge!==undefined){const edge=$('neighbour-network')._edges[+target.dataset.networkEdge],rids=edge.relation_ids || [];showPair(edge.source,edge.target,edge.weight ?? edge.score,`${pretty(state.metric)} neighbour`,rids.length?`<p>Also connected by interpretive evidence:</p>${rids.map(id=>`<button class="source-button" data-relation="${E(id)}">${E(id)} ↗</button>`).join('')}`:'');}
+    else if(target.dataset.networkEdge!==undefined){
+      const edge=$('neighbour-network')._edges[+target.dataset.networkEdge],metric=data[state.metric],i=metric?.ids?.indexOf(edge.source),j=metric?.ids?.indexOf(edge.target),score=metric?.available&&i>=0&&j>=0?metric.matrix[i][j]:null;
+      const extras=`<p class="context-note">${edge.similarity?`This pair is selected by the ${state.metric} k=${state.k} ${state.mode} neighbourhood.`:`This pair is retained because of its documented relationship. It is not selected by the current similarity neighbourhood.`} The numeric similarity is unchanged. Interpretation and retrieval are separate evidence channels.</p>${edge.relationships.length?`<h3>Documented relationships</h3>${edge.relationships.map(r=>`<div class="evidence-item"><button data-relation="${E(r.id)}">${E(r.source)} → ${E(r.target)}<small>${E(pretty(r.type))} · provisional</small></button><p>${E(r.rationale)}</p></div>`).join('')}`:''}`;
+      showPair(edge.source,edge.target,score,edge.kind==='documented'?'Documented relationship':edge.kind==='both'?'Similarity + documented relationship':`${pretty(state.metric)} neighbour`,extras);
+    }
     else if(target.dataset.design)showDesign([target.dataset.design]);
     else if(target.dataset.designGroup)showDesign(target.dataset.designGroup.split('|'));
   });
@@ -318,6 +353,7 @@ function app(data) {
   $('all-patterns').addEventListener('click',()=>{state.allPatterns=!state.allPatterns;observedPatterns();});
   $('graph-k').addEventListener('change',event=>{state.k=+event.target.value;network();updateSelection();});
   $('graph-mode').addEventListener('change',event=>{state.mode=event.target.value;network();updateSelection();});
+  $('graph-relationships').addEventListener('change',event=>{state.includeDocumented=event.target.checked;network();updateSelection();});
   $('close-inspector').addEventListener('click',()=>{$('inspector').classList.remove('has-selection');state.selected.clear();$('inspector-content').innerHTML='<h2>Follow a<br><em>connection.</em></h2><p>Select a message, cell, edge or section to inspect its public text and analytical basis.</p>';updateSelection();});
   overview();render();methodDetails();$('load-status').textContent='';
 }

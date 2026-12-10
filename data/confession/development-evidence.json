@@ -1,0 +1,576 @@
+{
+  "schema_version": 1,
+  "status": "AI-assisted, source-linked, provisional interpretation",
+  "scope": "Already-public curated excerpts only. All chronology is local to a thread unless an explicit source dependency is noted.",
+  "trajectories": [
+    {
+      "id": "T01",
+      "title": "Identity and moral address",
+      "question": "Does losing identification also remove the possibility of moral intervention?",
+      "end_status": "Distinction developed; effectiveness remains untested.",
+      "theological_connection": "Moral address, conversion and responsibility remain distinguishable from institutional identification.",
+      "events": [
+        {
+          "message": "F1-041",
+          "speaker": "human",
+          "thread": "F1",
+          "position": 41,
+          "kind": "conceptual observation",
+          "contribution": "The human distinguishes the account–person link from the possibility of guiding confession.",
+          "state": "Distinction introduced by human"
+        },
+        {
+          "message": "F1-042",
+          "speaker": "assistant",
+          "thread": "F1",
+          "position": 42,
+          "kind": "qualification and articulation",
+          "contribution": "AI names moral addressability and institutional identifiability, while qualifying claims about evasion and counterfactual harm.",
+          "state": "Distinction articulated with evidential limits"
+        },
+        {
+          "message": "F1-043",
+          "speaker": "human",
+          "thread": "F1",
+          "position": 43,
+          "kind": "conceptual development",
+          "contribution": "The human specifies that reporting needs an actionable identity, whereas conversation may remain available in either identity state.",
+          "state": "Coverage relation developed by human"
+        },
+        {
+          "message": "F1-044",
+          "speaker": "assistant",
+          "thread": "F1",
+          "position": 44,
+          "kind": "formalisation",
+          "contribution": "AI represents the two operational domains using H and A, and distinguishes coverage from effectiveness.",
+          "state": "Coverage model formalised"
+        },
+        {
+          "message": "F1-045",
+          "speaker": "human",
+          "thread": "F1",
+          "position": 45,
+          "kind": "theological question",
+          "contribution": "The human asks how the operational distinction relates to conversion, grace and biblical interpretation.",
+          "state": "Model redirected into theological inquiry"
+        },
+        {
+          "message": "F1-046",
+          "speaker": "assistant",
+          "thread": "F1",
+          "position": 46,
+          "kind": "theological interpretation",
+          "contribution": "AI connects the model to warning, conversion and restitution while denying guaranteed effectiveness.",
+          "state": "Interpretation proposed; practical effectiveness open"
+        }
+      ],
+      "interpretation": "The contribution is distributed across human observation and development, AI qualification and modelling, and a further human request for theological interpretation. Model naming is not conceptual origination.",
+      "limits": [
+        "The record establishes the first explicit occurrence in these preserved excerpts, not novelty across scholarship.",
+        "No measured de-escalation or comparative effectiveness is available."
+      ]
+    },
+    {
+      "id": "T02",
+      "title": "Institutional separation and actual use",
+      "question": "Can separate purposes be preserved without requiring a separate product?",
+      "end_status": "Proposal revised; adoption and implementation remain untested.",
+      "theological_connection": "The authority and meaning of a pastoral encounter cannot be inferred from shared model capability.",
+      "events": [
+        {
+          "message": "F1-047",
+          "speaker": "human",
+          "thread": "F1",
+          "position": 47,
+          "kind": "problem formulation",
+          "contribution": "The human asks whether reporting and repentance-oriented dialogue conflict and whether dual systems are feasible.",
+          "state": "Conflict identified"
+        },
+        {
+          "message": "F1-048",
+          "speaker": "assistant",
+          "thread": "F1",
+          "position": 48,
+          "kind": "design proposal",
+          "contribution": "AI proposes a dedicated pastoral system with differentiated forums and voluntary transfer.",
+          "state": "Separate-product proposal"
+        },
+        {
+          "message": "F1-049",
+          "speaker": "human",
+          "thread": "F1",
+          "position": 49,
+          "kind": "practical objection",
+          "contribution": "The human argues that potential users may stay with the strongest mainstream system, so a specialist product might not reach them.",
+          "state": "Adoption condition challenges proposal"
+        },
+        {
+          "message": "F1-050",
+          "speaker": "assistant",
+          "thread": "F1",
+          "position": 50,
+          "kind": "acknowledged revision",
+          "contribution": "AI explicitly revises its earlier conclusion: separate purposes, data flows, authorities and forums while allowing shared model capability.",
+          "state": "Separation moves from products to powers"
+        },
+        {
+          "message": "F1-051",
+          "speaker": "human",
+          "thread": "F1",
+          "position": 51,
+          "kind": "renewed objection",
+          "contribution": "The human asks whether users could believe a reporting threshold within the revised arrangement.",
+          "state": "Trust remains unresolved"
+        }
+      ],
+      "interpretation": "The human objection changes the level at which separation is proposed. The revised answer then becomes the subject of another human test.",
+      "limits": [
+        "The human claim about mainstream product preference is a design hypothesis, not observed adoption data.",
+        "The chain documents a revision, not validated architecture."
+      ]
+    },
+    {
+      "id": "T03",
+      "title": "Confidentiality claims and verifiable trust",
+      "question": "What would make a confidentiality promise credible to its recipient?",
+      "end_status": "Verification requirements specified; no system is implemented or validated.",
+      "theological_connection": "Truthful promises and the character of the forum place requirements on information access and institutional governance.",
+      "events": [
+        {
+          "message": "F1-017",
+          "speaker": "human",
+          "thread": "F1",
+          "position": 17,
+          "kind": "initial architecture question",
+          "contribution": "The human asks whether a religious system could simply say that confession is not recorded and be trusted.",
+          "state": "Promise treated as a possible solution"
+        },
+        {
+          "message": "F1-018",
+          "speaker": "assistant",
+          "thread": "F1",
+          "position": 18,
+          "kind": "technical distinction",
+          "contribution": "AI distinguishes processing from retention and says a declaration alone is inadequate.",
+          "state": "Architectural support required"
+        },
+        {
+          "message": "F1-051",
+          "speaker": "human",
+          "thread": "F1",
+          "position": 51,
+          "kind": "return and source transfer",
+          "contribution": "The human questions threshold credibility and introduces an earlier deletion article as relevant engineering material.",
+          "state": "Trust question reopened with prior knowledge"
+        },
+        {
+          "message": "F1-052",
+          "speaker": "assistant",
+          "thread": "F1",
+          "position": 52,
+          "kind": "normative condition",
+          "contribution": "AI argues that the confidentiality covenant must precede classification and be supported by data architecture.",
+          "state": "Promise and data access connected"
+        },
+        {
+          "message": "F1-053",
+          "speaker": "human",
+          "thread": "F1",
+          "position": 53,
+          "kind": "verification demand",
+          "contribution": "The human requires that the provider be technically unable to see the content, rather than merely promise not to.",
+          "state": "Claim converted into a verification requirement"
+        },
+        {
+          "message": "F1-054",
+          "speaker": "assistant",
+          "thread": "F1",
+          "position": 54,
+          "kind": "bounded technical response",
+          "contribution": "AI outlines local, institution-controlled and enclave approaches, with versioning, attestation and threat-model limits.",
+          "state": "Candidate architectures and limits specified"
+        }
+      ],
+      "interpretation": "The recurrent question becomes more precise as the human transfers existing engineering knowledge into the theological problem. The record supports this transfer, not an assumption that the person first learned cryptography here.",
+      "limits": [
+        "Technical confidentiality is not equated with sacramental status.",
+        "The proposal does not establish that any architecture is fully confidential or appropriate for every application."
+      ]
+    },
+    {
+      "id": "T04",
+      "title": "Personal agency and effective protection",
+      "question": "How can voluntary disclosure and moral change be related to an urgent need for protection?",
+      "end_status": "Mechanisms distinguished; their effectiveness remains empirical.",
+      "theological_connection": "Conscience, free response and conversion must be considered alongside the concrete safety of the threatened person.",
+      "events": [
+        {
+          "message": "F1-010",
+          "speaker": "assistant",
+          "thread": "F1",
+          "position": 10,
+          "kind": "source interpretation",
+          "contribution": "AI introduces guidance concerning a penitent being persuaded to disclose through a channel outside confession.",
+          "state": "Existing practice introduced"
+        },
+        {
+          "message": "F1-011",
+          "speaker": "human",
+          "thread": "F1",
+          "position": 11,
+          "kind": "theological transfer",
+          "contribution": "The human asks whether an analogous route could preserve conscience and free will in AI-mediated disclosure.",
+          "state": "Distinction applied to a new setting"
+        },
+        {
+          "message": "F1-012",
+          "speaker": "assistant",
+          "thread": "F1",
+          "position": 12,
+          "kind": "formalisation and limit",
+          "contribution": "AI names agency-mediated transition between forums and raises urgent-danger limits.",
+          "state": "Agency and emergency authority distinguished"
+        },
+        {
+          "message": "F1-013",
+          "speaker": "human",
+          "thread": "F1",
+          "position": 13,
+          "kind": "premise challenge",
+          "contribution": "The human questions the assumption that persuasion or change must require prolonged waiting.",
+          "state": "Timing assumption contested"
+        },
+        {
+          "message": "F1-014",
+          "speaker": "assistant",
+          "thread": "F1",
+          "position": 14,
+          "kind": "acknowledged correction",
+          "contribution": "AI replaces elapsed time with evidence of changed intention, capacity and opportunity.",
+          "state": "Criterion moves from duration to changed danger"
+        },
+        {
+          "message": "F1-045",
+          "speaker": "human",
+          "thread": "F1",
+          "position": 45,
+          "kind": "theological extension",
+          "contribution": "The human requests biblical interpretation of identity-independent conversion and protection.",
+          "state": "Theological justification requested"
+        },
+        {
+          "message": "F1-046",
+          "speaker": "assistant",
+          "thread": "F1",
+          "position": 46,
+          "kind": "theological differentiation",
+          "contribution": "AI distinguishes receiving persuasive words from conversion evidenced in restitution and reduced danger.",
+          "state": "Practical consequences of conversion specified"
+        }
+      ],
+      "interpretation": "The human both uses an earlier explanation in a new domain and challenges an assumption within the AI response. This is situated evidence of active conceptual work.",
+      "limits": [
+        "The conversation does not show that AI persuasion can reliably remove urgent danger.",
+        "The later biblical exposition is AI-authored; a further human interpretation is not present in this sequence."
+      ]
+    },
+    {
+      "id": "T05",
+      "title": "Protective intention and an imported accusation",
+      "question": "How can system-level prevention be discussed without misrepresenting the protection of the present victim?",
+      "end_status": "The conversational misframing is acknowledged; empirical safety effects remain open.",
+      "theological_connection": "Truthful representation and responsibility apply to the account of the interlocutor as well as to the proposed system.",
+      "events": [
+        {
+          "message": "F3-003",
+          "speaker": "human",
+          "thread": "F3",
+          "position": 3,
+          "kind": "systemic question",
+          "contribution": "The human worries that adaptation to monitoring could leave future victims unprotected.",
+          "state": "Future protection introduced"
+        },
+        {
+          "message": "F3-017",
+          "speaker": "human",
+          "thread": "F3",
+          "position": 17,
+          "kind": "evaluation question",
+          "contribution": "The human asks how present protection and displaced danger should be compared or measured.",
+          "state": "System-level evaluation requested"
+        },
+        {
+          "message": "F3-018",
+          "speaker": "assistant",
+          "thread": "F3",
+          "position": 18,
+          "kind": "defensive qualification",
+          "contribution": "AI introduces the sentence that the visible victim must not become expendable.",
+          "state": "An accusation-like framing enters the response"
+        },
+        {
+          "message": "F3-019",
+          "speaker": "human",
+          "thread": "F3",
+          "position": 19,
+          "kind": "interpretive correction",
+          "contribution": "The human rejects the suggestion that the inquiry seeks sacrifice and restates protection as its purpose.",
+          "state": "Human corrects representation of intention"
+        },
+        {
+          "message": "F3-020",
+          "speaker": "assistant",
+          "thread": "F3",
+          "position": 20,
+          "kind": "acknowledgement and reframing",
+          "contribution": "AI explicitly calls the expendability sentence its own defensive framing and reformulates the problem around both present protection and future prevention.",
+          "state": "Misframing repaired; institutional question clarified"
+        }
+      ],
+      "interpretation": "This is an interactional repair, not simply another objection to an architecture. The human changes how their own moral question is represented.",
+      "limits": [
+        "The repair does not independently validate the proposed policy or its predicted effects.",
+        "Continuing the inquiry after a misrepresentation is observable; the intensity or cause of motivation is not measured."
+      ]
+    },
+    {
+      "id": "T06",
+      "title": "Sacramental seal and other confidences",
+      "question": "Which kind of confidentiality is being claimed, and do exceptions belong to that category?",
+      "end_status": "AI supplies a correction; subsequent human application is not recorded.",
+      "theological_connection": "A theological and canonical category distinction constrains truthful claims about an AI-mediated forum.",
+      "events": [
+        {
+          "message": "F2-027",
+          "speaker": "human",
+          "thread": "F2",
+          "position": 27,
+          "kind": "source question",
+          "contribution": "The human asks whether an extreme-case exception exists and requests its legal basis.",
+          "state": "Category boundary questioned"
+        },
+        {
+          "message": "F2-028",
+          "speaker": "assistant",
+          "thread": "F2",
+          "position": 28,
+          "kind": "source-based correction",
+          "contribution": "AI distinguishes the sacramental seal from ordinary professional or entrusted secrets.",
+          "state": "Categories differentiated in the response"
+        },
+        {
+          "message": "F1-061",
+          "speaker": "human",
+          "thread": "F1",
+          "position": 61,
+          "kind": "renewed source comparison",
+          "contribution": "The human compares the Catechism passages but still entertains exceptional disclosure and asks for a careful distinction.",
+          "state": "Question reopened; mastery not established"
+        },
+        {
+          "message": "F1-062",
+          "speaker": "assistant",
+          "thread": "F1",
+          "position": 62,
+          "kind": "further correction",
+          "contribution": "AI distinguishes the seal, extra-sacramental internal forum and professional secrecy, then applies the distinction to proposed AI promises.",
+          "state": "Correction supplied; no later human application"
+        }
+      ],
+      "cross_thread_note": "The documented dependency F2-028 to F1-061 is an explicit source transfer. This does not establish a complete clock-time order between the threads.",
+      "interpretation": "The final correction is a learning opportunity. The retained uncertainty prevents a simple story in which every later question is more accurate than every earlier one.",
+      "limits": [
+        "This display reports the distinction made in the conversation; it is not a fresh verification of canon law.",
+        "The archive contains no later human use showing that this correction was understood and retained."
+      ],
+      "cross_thread_dependencies": [
+        {
+          "source": "F2-028",
+          "target": "F1-061",
+          "rationale": "The A2 source note explicitly records the canonical clarification following F2-028 into F1-061 and F1-062. This is a documented source dependency, not a clock-time estimate."
+        }
+      ]
+    }
+  ],
+  "learning_evidence": [
+    {
+      "id": "L01",
+      "title": "Transfer a source-based distinction",
+      "earlier": [
+        "F1-010"
+      ],
+      "human_evidence": [
+        "F1-011"
+      ],
+      "later": [
+        "F1-012"
+      ],
+      "evidence_type": "situated application",
+      "assessment": "Strong evidence of an explicit application in the exchange.",
+      "interpretation": "The human takes the separately disclosed information described in the source discussion and asks how an analogous AI process could preserve conscience and free will.",
+      "limits": "Prior familiarity is unknown; this supports active application, not a measured learning gain or sole AI causation."
+    },
+    {
+      "id": "L02",
+      "title": "Distinguish institutional validity from practical displacement",
+      "earlier": [
+        "F1-018",
+        "F1-020"
+      ],
+      "human_evidence": [
+        "F1-021"
+      ],
+      "later": [
+        "F1-022"
+      ],
+      "evidence_type": "reformulation and further inference",
+      "assessment": "Strong evidence of a situated distinction and new question.",
+      "interpretation": "The human conditionally accepts current institutional non-permission while distinguishing whether AI could replace a priest in practice. AI then differentiates preparatory, substitutional and anti-sacramental orientations.",
+      "limits": "The human explicitly says part was written before reading the AI formulation; do not attribute the whole conceptual development to AI teaching. No broader retention assessment exists."
+    },
+    {
+      "id": "L03",
+      "title": "Develop a human-originated coverage relation",
+      "earlier": [
+        "F1-041",
+        "F1-042"
+      ],
+      "human_evidence": [
+        "F1-043"
+      ],
+      "later": [
+        "F1-044"
+      ],
+      "evidence_type": "elaboration of an earlier human observation",
+      "assessment": "Strong evidence of human conceptual development; mixed evidence of change in understanding.",
+      "interpretation": "The human now explicitly compares reporting restricted to identifiable persons with conversational intervention available in both identity states.",
+      "limits": "The underlying distinction was already present in the human F1-041. Increased explicitness should not be called first acquisition of the concept."
+    },
+    {
+      "id": "L04",
+      "title": "Transfer engineering knowledge into a theological trust question",
+      "earlier": [
+        "F1-018",
+        "F1-051",
+        "F1-052"
+      ],
+      "human_evidence": [
+        "F1-053"
+      ],
+      "later": [
+        "F1-054"
+      ],
+      "evidence_type": "cross-domain transfer and specification",
+      "assessment": "Strong evidence of more specific requirements and transfer.",
+      "interpretation": "The human distinguishes provider inability to access content from a promise not to access it, and connects the demand to an earlier deletion article.",
+      "limits": "The human claims pre-existing engineering work. The exchange shows application and integration, not newly acquired technical expertise."
+    },
+    {
+      "id": "L05",
+      "title": "Correction with no recorded subsequent application",
+      "earlier": [
+        "F2-028"
+      ],
+      "human_evidence": [
+        "F1-061"
+      ],
+      "later": [
+        "F1-062"
+      ],
+      "evidence_type": "open learning opportunity",
+      "assessment": "Insufficient evidence of corrected understanding or retention.",
+      "interpretation": "The human requests precision and compares sources, but the assistant still needs to correct which confidentiality category permits an exception.",
+      "limits": "No later human application appears. Do not score this as completed mastery or treat the final article alone as proof of understanding."
+    }
+  ],
+  "motivation_evidence": [
+    {
+      "message": "F3-005",
+      "kind": "expressed interest",
+      "quote": "I think it is very worthwhile to analyse this theologically and to see what insights the Catholic Church offers through canon law and theology, right?",
+      "interpretation": "Explicitly values theological investigation.",
+      "limit": "Does not establish a numerical intensity or increase.",
+      "id": "M01"
+    },
+    {
+      "message": "F3-007",
+      "kind": "self-reported expansion of inquiry",
+      "quote": "I think the problem is even deeper than I thought, right?",
+      "interpretation": "Reports that the perceived depth of the problem has increased.",
+      "limit": "Depth of the problem is not a test of knowledge or a measure of enjoyment.",
+      "id": "M02"
+    },
+    {
+      "message": "F3-019",
+      "kind": "concern with sustained inquiry",
+      "quote": "Should I do nothing, just watch the problem fester, and shift this potential outlet elsewhere, causing more potential victims?",
+      "interpretation": "The human insists on continuing the systemic protective question despite feeling misrepresented.",
+      "limit": "This expresses moral concern and resistance; it should not be reduced to positive sentiment.",
+      "id": "M03"
+    },
+    {
+      "message": "F1-041",
+      "kind": "expressed discovery",
+      "quote": "However, I have thought of something!",
+      "interpretation": "The human marks the identity-independent observation as a discovery in the conversation.",
+      "limit": "A discovery expression establishes neither external novelty nor the magnitude of emotional engagement.",
+      "id": "M04"
+    },
+    {
+      "message": "F1-045",
+      "kind": "expressed importance and further inquiry",
+      "quote": "Yes, this formulation is very important and must be kept.",
+      "interpretation": "The human selects a formulation for preservation and immediately seeks its theological interpretation.",
+      "limit": "This combines selection and interest; agreement alone does not demonstrate understanding.",
+      "id": "M05"
+    },
+    {
+      "message": "F1-053",
+      "kind": "new project intention",
+      "quote": "I can now see that this appendix could become an independent article, perhaps for publication.",
+      "interpretation": "An initially subsidiary question is taken up as a distinct writing project.",
+      "limit": "This is a documented intention, not proof that AI caused motivation or outperformed a teacher.",
+      "id": "M06"
+    }
+  ],
+  "limitations": [
+    "Question sophistication can support situated inferences about understanding, but the record has no independent baseline, delayed retention task or unaided performance test.",
+    "Technical specificity is not itself theological accuracy; later confusion remains part of the evidence.",
+    "The record demonstrates actual interactional dependence of these responses on these questions, but cannot prove that AI would never produce related ideas in another interaction.",
+    "No evidence here establishes that no teacher or scholar could contribute, that the topic is unprecedented, or that AI uniquely caused passion.",
+    "No timestamps or durations support a rate-of-learning or short-time achievement measure."
+  ],
+  "methods_rules": [
+    "These six selected trajectories make documented developments inspectable; they do not exhaust the archive or count total intellectual ownership.",
+    "The cited frameworks guide interpretation. This exhibit does not assign ICAP levels, interest-development stages, or a numerical learning, passion or virtue score.",
+    "Later human application and reformulation can support situated inferences about understanding. Durable learning, unaided transfer and causal effects of AI require further evidence.",
+    "Expressions of interest, continued questioning and present retrospective reflection are different kinds of evidence; the retrospective account is not inserted into the historical record."
+  ],
+  "methods_references": [
+    {
+      "id": "chi-wylie-2014",
+      "authors": "Michelene T. H. Chi and Ruth Wylie",
+      "year": 2014,
+      "title": "The ICAP Framework: Linking Cognitive Engagement to Active Learning Outcomes",
+      "url": "https://education.asu.edu/sites/g/files/litvpz656/files/lcl/chiwylie2014icap_2.pdf",
+      "rule": "Inspect what the learner does with ideas, including application, construction and responsive dialogue; conversational participation alone is not evidence of a particular cognitive outcome."
+    },
+    {
+      "id": "soderstrom-bjork-2015",
+      "authors": "Nicholas C. Soderstrom and Robert A. Bjork",
+      "year": 2015,
+      "title": "Learning Versus Performance: An Integrative Review",
+      "url": "https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/11/soderstorm_ra_learningvsperformance.pdf",
+      "rule": "Distinguish performance within the supported conversation from durable learning demonstrated through retention or transfer."
+    },
+    {
+      "id": "hidi-renninger-2006",
+      "authors": "Suzanne Hidi and K. Ann Renninger",
+      "year": 2006,
+      "title": "The Four-Phase Model of Interest Development",
+      "url": "https://works.swarthmore.edu/fac-education/12/",
+      "rule": "Interest has affective and cognitive dimensions and can develop over time; isolated enthusiastic expressions do not establish a developmental stage."
+    }
+  ]
+}
