@@ -34,6 +34,10 @@ def build():
             raise ValueError('Stale collaboration analysis: rerun scripts/analyze_collaboration.py')
     chapters = json.loads((ROOT / 'data/edition-chapters.json').read_text())
     blocks = {b['id']: b for b in data['article']['blocks']}
+    development_path = ROOT / 'data/development-drafts.json'
+    development_blocks = set()
+    if development_path.exists():
+        development_blocks = {link['article_block_id'] for link in json.loads(development_path.read_text()).get('article_links', [])}
     inquiry = load_sources(ROOT, blocks)
     aligned_blocks = {p for item in inquiry['excerpts'] for p in item['paragraph_ids']}
     episode_index = {item['id']: item for item in report['episodes']}
@@ -92,6 +96,8 @@ def build():
             url=urljoin(ARTICLE_URL,l['url'])
             if urlparse(url).scheme in ('http','https'):
                 links.append(f'<a href="{e(url)}" target="_blank" rel="noopener">{e(l["text"])}</a>')
+        if b['id'] in development_blocks:
+            links.append(f'<a href="development.html?article={e(b["id"])}#article">Trace this passage through the conversation and drafts</a>')
         current.append(f'<div class="full-paragraph" id="text-{e(b["id"])}"><a class="para-ref" href="#text-{e(b["id"])}">{e(b["id"])}</a><span class="paragraph-text">{e(b["text"])}</span>'+ (f'<div class="article-links">{"".join(links)}</div>' if links else '')+'</div>')
     close_section()
     terms=''.join(f'<option value="{e(k)}">{e(k.capitalize())} · {v} matches</option>' for k,v in data['summary']['literal_term_occurrences'].items())

@@ -105,6 +105,7 @@ def main(argv=None):
     run([sys.executable, "scripts/build_data.py"], cwd=ROOT)
     run([sys.executable, "scripts/analyze_collaboration.py"], cwd=ROOT)
     run([sys.executable, "scripts/build_edition.py"], cwd=ROOT)
+    run([sys.executable, "scripts/build_development.py"], cwd=ROOT)
     run([sys.executable, "-m", "unittest", "discover", "-s", "tests", "-v"], cwd=ROOT)
     files = package_files()
     if existing is None:

@@ -6,13 +6,26 @@ The complete reader combines the Synoptic Edition’s typography and parallel re
 
 Live edition: https://yin-renlong.github.io/ai4theology-analysis/
 
+## Development: conversation, drafts and article
+
+The [Development workspace](https://yin-renlong.github.io/ai4theology-analysis/development.html) adds the recorded inquiry behind the article while preserving the existing edition. Three connected views provide:
+
+- A 63-message chronology, with readable public excerpts, speaker/function filters, proposed conceptual relationships and selected interaction patterns.
+- Function counts and Jaccard co-occurrence, plus TF–IDF and sentence-embedding similarity matrices for the 42 eligible substantive excerpts. Each selected result opens its source text.
+- Five complete observed drafts, adjacent-version differences and three source-checked cases in which the drafts revise their account of the conversation.
+- Links between final article paragraphs, earlier exchanges and candidate draft passages. These links distinguish computational retrieval from provisional interpretation.
+
+Human public readings have been edited for grammar and clarity without replacing their substantive claims. Private correspondence is omitted or represented by labelled contextual notes. The original archive is not distributed. Codes and relationships remain provisional; counts do not measure learning or allocate authorship.
+
+Inputs are `data/development-messages.json`, `data/development-drafts.json` and the pinned, locally generated `data/development-embeddings.json`. The builder writes `site/development.html` and `site/data/development-analysis.json`. See [scope, calculations and reproducibility](docs/development-method.md) for the relation to StuGPTViz, public-text preparation and optional embedding regeneration.
+
 ## Run locally
 
 On a Mac, double-click **Start Demo.command** after extracting the ZIP, or run
 `python3 scripts/preview.py` from the project directory. This opens the browser
 and uses an available local port, so an existing ChainForge server can keep running.
 
-Python 3.9 or newer is sufficient. The data pipeline uses the standard library. There is no package installation, API key, or language-model call.
+Python 3.9 or newer is sufficient for normal builds. The data pipeline uses the standard library and the supplied semantic-vector cache; it needs no package installation, API key or language-model call. Regenerating that cache uses the optional dependencies documented in the Development method.
 
 From the repository directory:
 
@@ -20,6 +33,7 @@ From the repository directory:
 python3 scripts/build_data.py
 python3 scripts/analyze_collaboration.py
 python3 scripts/build_edition.py
+python3 scripts/build_development.py
 python3 -m unittest discover -s tests -v
 node --test tests/*.test.mjs
 python3 -m http.server 8000 --directory site
