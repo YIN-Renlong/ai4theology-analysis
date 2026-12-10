@@ -1,0 +1,129 @@
+id,thread,position,speaker,phase,eligible,title,functions,themes,representation,review_status
+F3-001,F3,1,human,inquiry,True,A case changes disclosure,question;source,confession;confidentiality;protection,lightly_edited_excerpt,provisional
+F3-002,F3,2,assistant,inquiry,True,Felt privacy and institutional privacy,distinction;proposal,confidentiality;evidence;authority,selected_excerpt,provisional
+F3-003,F3,3,human,inquiry,True,Adaptation and missing replies,objection;question;qualification,protection;evidence,lightly_edited_excerpt,provisional
+F3-004,F3,4,assistant,inquiry,True,Absence does not prove concealment,objection;qualification;proposal,evidence;authority,selected_excerpt,provisional
+F3-005,F3,5,human,inquiry,True,Why keep talking after refusal?,direction;objection;source,confession;evidence;inquiry,lightly_edited_excerpt,provisional
+F3-006,F3,6,assistant,inquiry,True,Refusal need not end conversation,qualification;distinction;proposal,evidence;protection;agency,selected_excerpt,provisional
+F3-007,F3,7,human,inquiry,True,How deep is the problem?,question;direction,inquiry,lightly_edited_excerpt,provisional
+F3-008,F3,8,assistant,inquiry,True,Externalized interiority,formalisation;distinction;synthesis,confession;evidence;identity;authority,selected_excerpt,provisional
+F3-009,F3,9,human,inquiry,True,"Capacity, authority and conversion",question;qualification;direction;synthesis,agency;conversion;authority;evidence;inquiry,lightly_edited_excerpt,provisional
+F3-010,F3,10,assistant,inquiry,True,An occasion for free change,qualification;revision;proposal;synthesis,conversion;agency;identity;design,selected_excerpt,provisional
+F3-011,F3,11,human,inquiry,True,Text becomes evidence,distinction;question;objection;reflection,evidence;authority;protection;inquiry,lightly_edited_excerpt,provisional
+F3-012,F3,12,assistant,inquiry,True,Expression is not completed action,formalisation;distinction;qualification,evidence;authority;agency,selected_excerpt,provisional
+F3-013,F3,13,human,inquiry,True,Prevention through moral change,question;objection;synthesis;reflection,conversion;protection;confidentiality;authority;inquiry,lightly_edited_excerpt,provisional
+F3-014,F3,14,assistant,inquiry,True,Feedback and publication limits,revision;qualification;proposal,protection;design;inquiry,selected_excerpt,provisional
+F3-015,F3,15,human,inquiry,True,Does capacity bring responsibility?,question;source;objection,conversion;agency;authority;evidence,lightly_edited_excerpt,provisional
+F3-016,F3,16,assistant,inquiry,True,Dual-use intimacy and its limits,formalisation;qualification;objection;distinction,confidentiality;agency;authority;evidence,selected_excerpt,provisional
+F3-017,F3,17,human,inquiry,True,Where does the danger go?,question;qualification;synthesis,protection;confidentiality;authority;confession,lightly_edited_excerpt,provisional
+F3-018,F3,18,assistant,inquiry,True,Three preventive models,proposal;qualification;distinction,design;protection;confidentiality,selected_excerpt,provisional
+F3-019,F3,19,human,inquiry,True,Rejecting an imported accusation,objection;revision;question;reflection;direction,protection;authority;confidentiality;inquiry,lightly_edited_excerpt,provisional
+F3-020,F3,20,assistant,inquiry,True,Correcting the defensive framing,revision;formalisation;synthesis,confession;confidentiality;authority;protection,selected_excerpt,provisional
+F3-021,F3,21,human,inquiry,True,Continuing while reporting,objection;question,protection;authority;confidentiality,lightly_edited_excerpt,provisional
+F3-022,F3,22,assistant,inquiry,True,Conditions for dual-track intervention,formalisation;qualification;proposal,design;confidentiality;evidence;authority;protection,selected_excerpt,provisional
+F3-023,F3,23,human,inquiry,True,Keep legitimacy an open question,question;qualification;synthesis,evidence;confession;authority;protection,lightly_edited_excerpt,provisional
+F3-024,F3,24,assistant,inquiry,True,Recordability and unresolved legitimacy,qualification;revision;distinction,evidence;protection;authority;confession,selected_excerpt,provisional
+F3-025,F3,25,human,inquiry,True,Is the record itself a trap?,question;qualification,evidence;authority;confession,lightly_edited_excerpt,provisional
+F3-026,F3,26,assistant,inquiry,True,A plea leaves evidentiary questions open,qualification;distinction;question;formalisation,evidence;authority;design,selected_excerpt,provisional
+F3-027,F3,27,human,editorial,False,Retrieving the role model,,inquiry,editorial_summary,provisional
+F3-028,F3,28,assistant,reflection,True,Institutional role compression,formalisation;synthesis,authority;evidence;confidentiality,selected_excerpt,provisional
+F3-029,F3,29,human,editorial,False,Retrieving the tensions,,inquiry,editorial_summary,provisional
+F3-030,F3,30,assistant,reflection,True,Eight tensions and a ninth,formalisation;synthesis,evidence;confidentiality;agency;protection;identity;authority;conversion,selected_excerpt,provisional
+F3-031,F3,31,human,drafting,False,Requesting a third drafting pass,,inquiry,editorial_summary,provisional
+F3-032,F3,32,assistant,drafting,False,Preparing the integration prompt,,inquiry,editorial_summary,provisional
+F3-033,F3,33,human,editorial,False,Refining the editing instruction,,inquiry,editorial_summary,provisional
+F3-034,F3,34,assistant,editorial,False,Supplying the short instruction,,inquiry,editorial_summary,provisional
+F3-035,F3,35,human,editorial,False,Preparing a covering message,,inquiry,editorial_summary,provisional
+F3-036,F3,36,assistant,drafting,False,Drafting the covering message,,inquiry,editorial_summary,provisional
+F3-037,F3,37,human,editorial,False,Changing the form of address,,inquiry,editorial_summary,provisional
+F3-038,F3,38,assistant,editorial,False,Revising the covering message,,inquiry,editorial_summary,provisional
+F1-001,F1,1,human,reflection,False,Request to revisit the discussion,reflection,inquiry,editorial_summary,provisional
+F1-002,F1,2,assistant,inquiry,True,A record that joins care and institutional power,synthesis;distinction;qualification,evidence;authority;protection;conversion,selected_excerpt,provisional
+F1-003,F1,3,human,inquiry,True,Safety beyond the immediate event,qualification;question;direction,protection;inquiry,lightly_edited_excerpt,provisional
+F1-004,F1,4,assistant,inquiry,True,Safety across time and the whole system,formalisation;qualification,protection;conversion;authority,selected_excerpt,provisional
+F1-005,F1,5,human,inquiry,True,Ask for three missing considerations,question;direction,inquiry,lightly_edited_excerpt,provisional
+F1-006,F1,6,assistant,inquiry,True,"Agency, jurisdiction and the life of the record",proposal;question;distinction,protection;agency;authority;evidence,selected_excerpt,provisional
+F1-007,F1,7,human,inquiry,True,A question about the protective next step,question;source;qualification,protection;authority;inquiry,lightly_edited_excerpt,provisional
+F1-008,F1,8,assistant,inquiry,True,"Reporting is a beginning, and causation remains open",proposal;qualification;source,protection;agency;authority;inquiry,selected_excerpt,provisional
+F1-009,F1,9,human,inquiry,True,Ask for evidence of dangerous disclosures in confession,question;source,confession;protection;inquiry,lightly_edited_excerpt,provisional
+F1-010,F1,10,assistant,inquiry,True,Different transitions and the limits of confessional evidence,distinction;source;proposal;qualification,confession;confidentiality;protection;evidence,selected_excerpt,provisional
+F1-011,F1,11,human,inquiry,True,The person’s own agency as the route to disclosure,proposal;question;distinction,agency;authority;confession;evidence,lightly_edited_excerpt,provisional
+F1-012,F1,12,assistant,inquiry,True,Agency-mediated disclosure and emergency authority,formalisation;qualification;distinction;proposal,agency;confidentiality;authority;evidence;protection,selected_excerpt,provisional
+F1-013,F1,13,human,inquiry,True,Challenge the assumption that persuasion must be slow,objection;question;direction,conversion;protection;confession;authority,lightly_edited_excerpt,provisional
+F1-014,F1,14,assistant,inquiry,True,From conversational reassurance to verified reduction of danger,revision;distinction;qualification,conversion;protection;agency;authority,selected_excerpt,provisional
+F1-015,F1,15,human,inquiry,True,Ask what canon law could change,question;direction,authority;confession,lightly_edited_excerpt,provisional
+F1-016,F1,16,assistant,inquiry,True,Canonical responsibility for the surrounding infrastructure,proposal;distinction;formalisation,confession;confidentiality;authority;evidence;design,selected_excerpt,provisional
+F1-017,F1,17,human,inquiry,True,Pre-sacramental purpose and the problem of recording,proposal;question;objection,confession;conversion;confidentiality;design,lightly_edited_excerpt,provisional
+F1-018,F1,18,assistant,inquiry,True,"Separate processing, retention and the promise of privacy",distinction;proposal;qualification,confession;confidentiality;design;authority,selected_excerpt,provisional
+F1-019,F1,19,human,inquiry,True,Challenge the categorical sacramental exclusion,objection;question,confession;conversion;authority,lightly_edited_excerpt,provisional
+F1-020,F1,20,assistant,inquiry,True,Correct the scope of “receive confession”,revision;distinction;qualification;question,confession;conversion;authority;agency,selected_excerpt,provisional
+F1-021,F1,21,human,inquiry,True,Practical displacement before institutional permission,objection;qualification;direction,confession;conversion;authority,lightly_edited_excerpt,provisional
+F1-022,F1,22,assistant,inquiry,True,The practical confessor and differing orientations,formalisation;revision;distinction;qualification,confession;conversion;design;authority,selected_excerpt,provisional
+F1-023,F1,23,human,reflection,True,Request a history of the inquiry,direction;reflection,inquiry,lightly_edited_excerpt,provisional
+F1-024,F1,24,assistant,reflection,False,Retrospective chronology of the argument,synthesis;reflection,inquiry;confession;authority;evidence,editorial_summary,provisional
+F1-025,F1,25,human,drafting,False,Request the first research article,direction,inquiry,editorial_summary,provisional
+F1-026,F1,26,assistant,drafting,False,First complete article draft,synthesis,inquiry;confession;authority;evidence;conversion,editorial_summary,provisional
+F1-027,F1,27,human,drafting,False,Request recovery of omitted tensions,objection;revision;direction,inquiry,editorial_summary,provisional
+F1-028,F1,28,assistant,drafting,False,Expanded article restores tensions,revision;synthesis,inquiry;protection;confession;evidence;authority,editorial_summary,provisional
+F1-029,F1,29,human,drafting,False,Request restoration of the thinking process,direction;reflection;revision,inquiry,editorial_summary,provisional
+F1-030,F1,30,assistant,drafting,False,Article reconstructs conceptual transitions,revision;synthesis;reflection,inquiry;authority;evidence;confession;design,editorial_summary,provisional
+F1-031,F1,31,human,drafting,False,Request integration of roles and tensions,direction;revision,inquiry;authority;design,editorial_summary,provisional
+F1-032,F1,32,assistant,drafting,False,Assistant prepares the structural revision prompt,formalisation;direction,inquiry;authority;agency;protection,editorial_summary,provisional
+F1-033,F1,33,human,drafting,False,Authorize the third-pass article,direction,inquiry,editorial_summary,provisional
+F1-034,F1,34,assistant,drafting,False,Complete article with institutional models,revision;synthesis,inquiry;confidentiality;authority;agency;design,editorial_summary,provisional
+F1-035,F1,35,human,reflection,True,Ask about controversy and research value,question;reflection,inquiry,lightly_edited_excerpt,provisional
+F1-036,F1,36,assistant,reflection,True,Qualify claims before publication,qualification;reflection,inquiry;evidence;confession;protection,selected_excerpt,provisional
+F1-037,F1,37,human,translation,False,Private review preparation,direction,inquiry,editorial_summary,provisional
+F1-038,F1,38,assistant,translation,False,Private review message edited,revision,inquiry,editorial_summary,provisional
+F1-039,F1,39,human,editorial,False,Request a confidentiality qualification,revision;direction,inquiry,editorial_summary,provisional
+F1-040,F1,40,assistant,translation,False,Private review qualification added,revision,inquiry,editorial_summary,provisional
+F1-041,F1,41,human,inquiry,True,Moral address can survive account changes,objection;proposal;question,identity;conversion;protection;design,lightly_edited_excerpt,provisional
+F1-042,F1,42,assistant,inquiry,True,Name the attribution–address distinction,qualification;distinction;formalisation,identity;protection;conversion;design,selected_excerpt,provisional
+F1-043,F1,43,human,inquiry,True,Treat identity failure as an engineering condition,objection;qualification;proposal,identity;design;protection;conversion,lightly_edited_excerpt,provisional
+F1-044,F1,44,assistant,inquiry,True,Formalise identity-state coverage,revision;formalisation;qualification,identity;design;agency;protection,selected_excerpt,provisional
+F1-045,F1,45,human,inquiry,True,Ask for the theology of identity-independent conversion,synthesis;source;direction;qualification,identity;conversion;confession;protection,lightly_edited_excerpt,provisional
+F1-046,F1,46,assistant,inquiry,True,Connect coverage to biblical conversion,source;synthesis;qualification,identity;conversion;agency;protection;confession,selected_excerpt,provisional
+F1-047,F1,47,human,inquiry,True,Question the conflict between reporting and confession,question;objection;proposal,confidentiality;conversion;agency;authority;design,lightly_edited_excerpt,provisional
+F1-048,F1,48,assistant,inquiry,True,Propose differentiated forums and a voluntary bridge,distinction;formalisation;proposal,confidentiality;agency;evidence;authority;design,selected_excerpt,provisional
+F1-049,F1,49,human,inquiry,True,Reject a specialist system people will not use,objection;proposal;revision;direction,design;authority;confidentiality;conversion,lightly_edited_excerpt,provisional
+F1-050,F1,50,assistant,inquiry,True,Revise separation from products to powers,revision;proposal;formalisation;qualification,design;authority;agency;confidentiality,selected_excerpt,provisional
+F1-051,F1,51,human,inquiry,True,Ask whether users can believe a reporting threshold,question;objection;source;synthesis,confidentiality;design;confession;agency,lightly_edited_excerpt,provisional
+F1-052,F1,52,assistant,inquiry,True,Require the covenant before classification,formalisation;proposal;qualification;synthesis,confidentiality;design;authority;evidence,selected_excerpt,provisional
+F1-053,F1,53,human,inquiry,True,"Demand verifiable trust, not a declaration",objection;source;direction;synthesis,design;confidentiality;inquiry;authority,lightly_edited_excerpt,provisional
+F1-054,F1,54,assistant,inquiry,True,Specify verifiable and bounded confidentiality,source;synthesis;proposal;qualification,design;confidentiality;authority;confession,selected_excerpt,provisional
+F1-055,F1,55,human,drafting,False,Request the independent trust article,direction,inquiry;confidentiality;design,editorial_summary,provisional
+F1-056,F1,56,assistant,drafting,False,First standalone article repeats earlier ground,synthesis,inquiry;confidentiality;design;confession,editorial_summary,provisional
+F1-057,F1,57,human,editorial,True,Restart from the appendix’s new problem,objection;revision;direction,inquiry,lightly_edited_excerpt,provisional
+F1-058,F1,58,assistant,drafting,False,Rewrite around the former appendix,revision;synthesis,inquiry;identity;confidentiality;design,editorial_summary,provisional
+F1-059,F1,59,human,drafting,False,Request genealogy and missing mathematical models,revision;direction;reflection,inquiry;identity;design,editorial_summary,provisional
+F1-060,F1,60,assistant,drafting,False,Restore the models in the complete article,revision;synthesis,inquiry;identity;design;confidentiality,editorial_summary,provisional
+F1-061,F1,61,human,editorial,True,Request precision about exceptional disclosure,objection;source;revision;qualification,confession;confidentiality;inquiry,lightly_edited_excerpt,provisional
+F1-062,F1,62,assistant,editorial,True,Correct three confidentiality categories,source;distinction;revision;qualification,confession;confidentiality;design,selected_excerpt,provisional
+F2-001,F2,1,human,translation,False,A faithful Italian translation,,,editorial_summary,provisional
+F2-002,F2,2,assistant,translation,False,Translation delivery,,,editorial_summary,provisional
+F2-003,F2,3,human,editorial,False,Italian title alternatives,,,editorial_summary,provisional
+F2-004,F2,4,assistant,editorial,False,Proposed titles,,,editorial_summary,provisional
+F2-005,F2,5,human,drafting,False,Request for an abstract,,,editorial_summary,provisional
+F2-006,F2,6,assistant,drafting,False,Italian abstract,,,editorial_summary,provisional
+F2-007,F2,7,human,reflection,True,Questioning the article’s substance,question;reflection,inquiry,lightly_edited_excerpt,provisional
+F2-008,F2,8,assistant,reflection,True,Conceptual abundance and evidential limits,qualification;reflection,inquiry;evidence;protection,selected_excerpt,provisional
+F2-009,F2,9,human,reflection,True,Locating the method,question;reflection,inquiry,lightly_edited_excerpt,provisional
+F2-010,F2,10,assistant,reflection,True,Computation as object and method,distinction;qualification;reflection,inquiry,selected_excerpt,provisional
+F2-011,F2,11,human,reflection,True,Testing interdisciplinarity,question;reflection,inquiry,lightly_edited_excerpt,provisional
+F2-012,F2,12,assistant,reflection,True,Integration without equal authority,distinction;qualification;synthesis,inquiry;authority;design,selected_excerpt,provisional
+F2-013,F2,13,human,reflection,True,Urgency and controversy,question;reflection,inquiry,lightly_edited_excerpt,provisional
+F2-014,F2,14,assistant,reflection,True,Research urgency and reputational exposure,qualification;reflection,inquiry;protection;authority,selected_excerpt,provisional
+F2-015,F2,15,human,reflection,True,Questioning the reputational diagnosis,question;reflection,inquiry;protection,lightly_edited_excerpt,provisional
+F2-016,F2,16,assistant,reflection,True,A case judgment and an institutional judgment,distinction;qualification;reflection,protection;authority;inquiry,selected_excerpt,provisional
+F2-017,F2,17,human,editorial,True,Clarifying without abandoning the argument,question;direction;revision,inquiry;protection,lightly_edited_excerpt,provisional
+F2-018,F2,18,assistant,editorial,True,Structural revision for protection and legitimacy,proposal;revision;distinction,protection;authority;inquiry,selected_excerpt,provisional
+F2-019,F2,19,human,reflection,True,Researchers inside the controversy,question;reflection;synthesis,inquiry;protection,lightly_edited_excerpt,provisional
+F2-020,F2,20,assistant,reflection,True,A possible second-order chilling effect,formalisation;qualification;reflection,inquiry;protection;evidence,selected_excerpt,provisional
+F2-021,F2,21,human,reflection,True,A separate research question,question;proposal;direction,inquiry,lightly_edited_excerpt,provisional
+F2-022,F2,22,assistant,reflection,True,A research agenda with evidential boundaries,formalisation;proposal;qualification,inquiry;evidence;protection,selected_excerpt,provisional
+F2-023,F2,23,human,editorial,False,Request for Italian replacement instructions,,,editorial_summary,provisional
+F2-024,F2,24,assistant,editorial,False,Italian revision instructions,,,editorial_summary,provisional
+F2-025,F2,25,human,reflection,True,Testing the remaining risk,question;qualification;direction,inquiry;protection,lightly_edited_excerpt,provisional
+F2-026,F2,26,assistant,reflection,True,Limits of editorial risk reduction,qualification;reflection;revision,inquiry;protection;authority,selected_excerpt,provisional
+F2-027,F2,27,human,inquiry,True,An exception to the sacramental seal?,question;source;qualification,confession;confidentiality;authority,lightly_edited_excerpt,provisional
+F2-028,F2,28,assistant,inquiry,True,Sacramental secrecy and other confidences,source;distinction;qualification,confession;confidentiality;authority,selected_excerpt,provisional

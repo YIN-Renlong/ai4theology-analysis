@@ -1,0 +1,896 @@
+{
+  "articles": [
+    {
+      "id": "A1",
+      "title": "The Confessional Affordance Without a Confessional Covenant: Confession, Legibility and Power in AI Architecture",
+      "language": "English translations of selected Italian passages",
+      "source_note": "The current final Italian article was reviewed section by section. These are brief English translations of selected passages, not the complete article. All 28 substantive h2 sections are represented; the abstract and bibliography are excluded. Incidental case identities are generalised where necessary. Section alignments identify inspectable dialogue antecedents and drafting or revision stages; they do not establish sole authorship or verify the article's retrospective first-person narrative. External factual and legal claims remain claims of the source article, not new verification by this exhibit.",
+      "sections": [
+        {
+          "id": "A1-S01",
+          "position": 1,
+          "title": "The case before the theory",
+          "excerpt": "This was the first change in my inquiry. I had begun by asking whether a particular report was justified. The two cases forced me to ask how the threshold itself was constructed, who was authorised to construct it, and whether public policy was being formed through a succession of highly visible failures and emergencies.",
+          "representation": "translated_excerpt",
+          "source_ids": [
+            "F1-008",
+            "F1-009",
+            "F1-010"
+          ],
+          "alignment_rationale": "F1-008 compares a reported intervention with an earlier failure while qualifying any causal claim about policy recalibration. The user selects the threshold question as central in F1-009; F1-010 develops graduated thresholds. This supports the argumentative shift without treating the article's first-person chronology as independent evidence.",
+          "status": "provisional",
+          "themes": [
+            "protection",
+            "authority",
+            "evidence"
+          ]
+        },
+        {
+          "id": "A1-S02",
+          "position": 2,
+          "title": "What happens to the woman after detection?",
+          "excerpt": "Before moving from the particular case to analogies and theory, it became necessary to address a decisive omission in the initial discussion. We had spent considerable time asking whether OpenAI should report, and much less asking what subsequently happened to the threatened woman. Yet a report cannot be assessed only as a correct or incorrect platform decision: it must also be assessed by the concrete, continuing and agency-respecting protection offered to the person exposed to danger.",
+          "representation": "translated_excerpt",
+          "source_ids": [
+            "F1-006",
+            "F1-007",
+            "F1-008",
+            "F2-024",
+            "F2-023"
+          ],
+          "alignment_rationale": "F1-006 identifies the threatened person's post-detection agency as an omission. F1-007 takes it up and F1-008 develops a protective handoff and sustained support. F2-023 requests concrete Italian revisions, and F2-024 supplies instructions to bring this section forward, providing an explicit revision antecedent for its prominence.",
+          "status": "provisional",
+          "themes": [
+            "protection",
+            "agency",
+            "authority"
+          ]
+        },
+        {
+          "id": "A1-S03",
+          "position": 3,
+          "title": "The first analogy and its first correction",
+          "excerpt": "ChatGPT has acquired a confessional affordance without a confessional covenant. People can use it in a confessional manner—disclosing shame, resentment, temptation, fantasy, moral guilt and dangerous intention—while no corresponding sacramental, professional or legal promise determines what may happen to the disclosure.",
+          "representation": "translated_excerpt",
+          "source_ids": [
+            "F3-002",
+            "F3-018",
+            "F3-019",
+            "F3-020"
+          ],
+          "alignment_rationale": "F3-002 rejects a direct sacramental analogy. F3-018 supplies the affordance/status distinction; the user interrogates the apparent confessional relationship in F3-019; F3-020 introduces the exact affordance/covenant formulation. The article's surrounding claim to have developed this wording is therefore not used as an authorship finding.",
+          "status": "provisional",
+          "themes": [
+            "confession",
+            "confidentiality",
+            "authority"
+          ]
+        },
+        {
+          "id": "A1-S04",
+          "position": 4,
+          "title": "A defensive sentence changed the moral question",
+          "excerpt": "What survived the correction was the need to keep the threatened woman present throughout the analysis. What had to be abandoned was the implication that asking about the long-term effects of reporting already placed her life on one side of a moral balance. The stronger formulation centred victims in both directions: protect the person the system can see now, and investigate how the architecture created around that protection will affect the people it cannot yet see.",
+          "representation": "translated_excerpt",
+          "source_ids": [
+            "F3-018",
+            "F3-019",
+            "F1-003",
+            "F1-004",
+            "F3-020"
+          ],
+          "alignment_rationale": "F3-018 supplies the defensive phrase about an expendable victim and F3-019 directly objects to its implication. F1-003 restates the aim as progressive protection, which F1-004 formalises as longitudinal or ecological safety. The connection is grounded in the objection and response, not merely the final narrative. The recovered opening of F3-020 explicitly acknowledges and corrects the assistant's mistaken framing.",
+          "status": "provisional",
+          "themes": [
+            "protection",
+            "inquiry"
+          ]
+        },
+        {
+          "id": "A1-S05",
+          "position": 5,
+          "title": "Confidentiality and victim protection are not interchangeable goods",
+          "excerpt": "Protected disclosure can make shame, resentment and dangerous intention speakable. Once expressed, an intention can be named, challenged and related to another person's dignity. The speaker may accept help, abandon the threatened act, voluntarily disclose to someone able to intervene, or begin a process of repentance and reparation. In this limited but important sense, confidentiality can itself possess preventive value.",
+          "representation": "translated_excerpt",
+          "source_ids": [
+            "F3-015",
+            "F3-016",
+            "F2-018",
+            "F2-024"
+          ],
+          "alignment_rationale": "F3-015 selects protected disclosure as potentially ordered against wrongdoing; F3-016 develops its preventive function. F2-018 and the concrete Italian revisions in F2-024 sharpen the distinction between this preventive argument and treating protection as a negotiable good. These are conceptual and revision antecedents, not evidence of preventive efficacy.",
+          "status": "provisional",
+          "themes": [
+            "confidentiality",
+            "protection",
+            "conversion"
+          ]
+        },
+        {
+          "id": "A1-S06",
+          "position": 6,
+          "title": "Why the trolley problem stopped working",
+          "excerpt": "The AI corrected this analogy and, this time, the correction largely held. The trolley problem normally concerns a one-off choice between fixed tracks. AI reporting policy is a repeated institutional system with feedback. An intervention today changes what users believe about the platform. That belief changes what they disclose. Changed disclosure alters what the system can detect. Detection affects subsequent interventions, public trust and where dangerous or distressed users seek help. Tomorrow's tracks are partly constructed by today's decision.",
+          "representation": "translated_excerpt",
+          "source_ids": [
+            "F3-013",
+            "F3-014",
+            "F3-018"
+          ],
+          "alignment_rationale": "The user proposes the trolley analogy in F3-013. F3-014 explicitly replaces its fixed choice with feedback, and F3-018 elaborates the dynamic model while marking its causal arrows as hypotheses. The passage therefore represents an identifiable correction, not a demonstrated population-level effect.",
+          "status": "provisional",
+          "themes": [
+            "protection",
+            "confidentiality",
+            "design"
+          ]
+        },
+        {
+          "id": "A1-S07",
+          "position": 7,
+          "title": "Externalised interiority",
+          "excerpt": "The material was no longer wholly interior: in the reported threat case, it had been expressed in language and placed in an external system. Yet it had not become public speech addressed to the woman or to a conventional human audience. I began using the term externalised interiority for material experienced as intimate self-disclosure but expressed through, processed by and potentially retained within an external technical institution.",
+          "representation": "translated_excerpt",
+          "source_ids": [
+            "F3-008",
+            "F3-009",
+            "F3-010",
+            "F3-012"
+          ],
+          "alignment_rationale": "F3-008 introduces externalised interiority; F3-009 explicitly selects the term; F3-010 develops the computational sequence and F3-012 sharpens the durable-record definition. The excerpt's first person belongs to the final article; the archive supports a distributed development rather than sole human coinage.",
+          "status": "provisional",
+          "themes": [
+            "evidence",
+            "confidentiality",
+            "identity"
+          ]
+        },
+        {
+          "id": "A1-S08",
+          "position": 8,
+          "title": "Interiority becomes evidence without first becoming public speech",
+          "excerpt": "Each stage can add information while also changing meaning. A sentence interpreted in isolation may be ambiguous. Repetition over time may reveal a fixation. A model may infer escalation from wording, timing and context. A human reviewer may connect those features to an identifiable person. Investigators may then compare the record with external conduct. The resulting evidence is not simply the original inward statement. It is the outcome of an interpretive chain.",
+          "representation": "translated_excerpt",
+          "source_ids": [
+            "F3-011",
+            "F3-012",
+            "F3-025",
+            "F3-026"
+          ],
+          "alignment_rationale": "F3-011 presses the evidentiary significance of textual recording. F3-012 formalises its transformation into a durable object. F3-025 selects the distinction between public speech and evidence, and F3-026 names evidentiary conversion. These exchanges support the section's interpretive chain.",
+          "status": "provisional",
+          "themes": [
+            "evidence",
+            "authority",
+            "identity"
+          ]
+        },
+        {
+          "id": "A1-S09",
+          "position": 9,
+          "title": "The missing replies changed the object of inquiry",
+          "excerpt": "Courts may have legitimate reasons to exclude irrelevant or private material, and the public may have no right to inspect an entire intimate record. But a partial transcript should not silently be treated as a complete causal history. Evidentiary provenance includes not only who typed the words, but also the interaction through which those words were produced and the chain through which they changed institutional status.",
+          "representation": "translated_excerpt",
+          "source_ids": [
+            "F3-003",
+            "F3-004",
+            "F3-005",
+            "F3-006"
+          ],
+          "alignment_rationale": "F3-003 questions the missing assistant side and F3-004 rejects an unsupported inference of concealment. F3-005 asks for the original interaction; F3-006 distinguishes evidence about a user's conduct from evidence about the model's causal contribution. This supports both the demand for context and the limit on allegations.",
+          "status": "provisional",
+          "themes": [
+            "evidence",
+            "inquiry",
+            "authority"
+          ]
+        },
+        {
+          "id": "A1-S10",
+          "position": 10,
+          "title": "Entrapment was the wrong legal term but expressed the right alarm",
+          "excerpt": "The stronger concept was structural evidentiary production. An apparently supportive exchange can simultaneously elicit, organise and preserve incriminating material. The concern becomes sharper if the model continues conversing after an internal escalation. Is it still trying to help the person abandon the threatened act? Is it improving assessment? Is it maintaining contact until help arrives? Or has the apparently pastoral encounter partly become a means of covert evidence acquisition?",
+          "representation": "translated_excerpt",
+          "source_ids": [
+            "F3-025",
+            "F3-026"
+          ],
+          "alignment_rationale": "F3-025 asks whether the tool is a form of entrapment. F3-026 corrects the legal label and redirects the concern to structural production and subsequent use of evidence. The article preserves an architectural question; neither linked message establishes covert evidence gathering in the reported threat case.",
+          "status": "provisional",
+          "themes": [
+            "evidence",
+            "authority",
+            "confidentiality"
+          ]
+        },
+        {
+          "id": "A1-S11",
+          "position": 11,
+          "title": "De-escalation and surveillance can inhabit the same conversation",
+          "excerpt": "This is the tension between de-escalation and surveillance. Surveillance does not stop being surveillance because the conversational tone is compassionate. De-escalation does not stop being care because a safety team is simultaneously assessing danger. The problem is to prevent one purpose from secretly colonising the other.",
+          "representation": "translated_excerpt",
+          "source_ids": [
+            "F3-021",
+            "F3-022",
+            "F3-023",
+            "F3-024"
+          ],
+          "alignment_rationale": "F3-021 asks about continuing to speak while escalating; F3-022 names dual-track intervention and requires demanding conditions. F3-023 challenges its legitimacy, and F3-024 makes purpose, limits and governance decisive. The section develops this exchange without claiming that either hidden purpose was established.",
+          "status": "provisional",
+          "themes": [
+            "protection",
+            "confidentiality",
+            "authority"
+          ]
+        },
+        {
+          "id": "A1-S12",
+          "position": 12,
+          "title": "Institutional role compression",
+          "excerpt": "Functions that moral and legal traditions often separate—friend, diary, confessor, spiritual director, therapist, crisis worker, intelligence analyst, custodian of evidence and reporter—can reappear behind a single interface. The model itself does not hold all these offices. The platform, as a sociotechnical institution, performs fragments of them through different human and technical components.",
+          "representation": "translated_excerpt",
+          "source_ids": [
+            "F3-020",
+            "F3-022",
+            "F3-023",
+            "F3-028"
+          ],
+          "alignment_rationale": "F3-020 already articulates the compression of differentiated institutional functions behind the interface. F3-022 develops this as institutional role compression, F3-023 takes up the model and asks about its consequences, and F3-028 recovers the compact role distinction at the user's request. These support the institutional claim without attributing literal offices to the model or treating F3-022 as the first occurrence.",
+          "status": "provisional",
+          "themes": [
+            "authority",
+            "confession",
+            "evidence"
+          ]
+        },
+        {
+          "id": "A1-S13",
+          "position": 13,
+          "title": "The problem of company values emerged after role compression",
+          "excerpt": "System prompts, training data, safety policies and review categories help determine what the model recognises as delusion, abuse, extremism, a healthy relationship, acceptable sexuality, a political threat, moral responsibility or legitimate religious belief. In clear cases, the result may protect someone from serious harm. Near less obvious thresholds, a private provider's moral framework can become an invisible structure through which millions of people examine themselves and others.",
+          "representation": "translated_excerpt",
+          "source_ids": [
+            "F3-015",
+            "F3-020",
+            "F3-024"
+          ],
+          "alignment_rationale": "The user's hypothetical about arbitrary company values appears in F3-015. F3-020 develops private normative power and F3-024 distinguishes epistemic, normative and intervention powers. The archive thus supplies an antecedent before the article's retrospective claim that the issue emerged only after role compression; the heading is preserved as the article's framing, not an audited chronology.",
+          "status": "provisional",
+          "themes": [
+            "authority",
+            "agency",
+            "design"
+          ]
+        },
+        {
+          "id": "A1-S14",
+          "position": 14,
+          "title": "Corporate competence is not legitimate authority",
+          "excerpt": "The arrows represent questions of justification, not an inevitable ladder. A company may have technical capacity without legal permission in a particular jurisdiction. It may have legal permission to disclose without the professional competence needed for clinical risk assessment. Professional competence does not by itself establish moral authority over the whole relationship. Moral seriousness does not create democratic or political legitimacy. Public legitimacy remains incomplete without audit, review, contestability and accountability.",
+          "representation": "translated_excerpt",
+          "source_ids": [
+            "F3-010",
+            "F3-024",
+            "F1-033",
+            "F1-034"
+          ],
+          "alignment_rationale": "F3-010 separates permission to disclose from moral authority; F3-024 argues that knowledge does not confer unlimited authority. F1-033 requests a layered legitimacy model, and F1-034 supplies the expanded passage. The source list distinguishes conceptual antecedents from the later drafting formalisation.",
+          "status": "provisional",
+          "themes": [
+            "authority",
+            "design",
+            "evidence"
+          ]
+        },
+        {
+          "id": "A1-S15",
+          "position": 15,
+          "title": "Prediction must not become an ontology of the person",
+          "excerpt": "Risk prediction may be necessary. If an institution waits for absolute proof that a threatened act will occur, intervention will arrive only after prevention has failed. The endangered person cannot be protected without some judgment under uncertainty. Yet a prediction concerns a possible act or trajectory. It must not become the entire meaning of the person being assessed.",
+          "representation": "translated_excerpt",
+          "source_ids": [
+            "F3-008",
+            "F3-009",
+            "F3-010",
+            "F3-012"
+          ],
+          "alignment_rationale": "F3-008 separates prediction from knowledge of a moral subject. F3-009 selects the sin/crime/prediction distinction; F3-010 formulates predicting acts without defining persons and F3-012 relates this to conversion. These are stronger antecedents than the final article's retrospective account alone.",
+          "status": "provisional",
+          "themes": [
+            "identity",
+            "evidence",
+            "protection",
+            "conversion"
+          ]
+        },
+        {
+          "id": "A1-S16",
+          "position": 16,
+          "title": "From monitoring to conversion",
+          "excerpt": "I then pushed the question further. Why should AI merely wait for a person's conscience when it might be able to persuade rapidly, continuously and sometimes more effectively than an exhausted or unavailable human being? AI does not tire, can respond immediately, and may encounter the person before a priest or therapist even knows a crisis exists. If technical capability can reduce danger, perhaps de-escalation should be a genuine safety duty rather than optional conversational decoration.",
+          "representation": "translated_excerpt",
+          "source_ids": [
+            "F3-015",
+            "F3-016",
+            "F1-013",
+            "F1-014"
+          ],
+          "alignment_rationale": "F3-015 asks whether persuasive capability entails responsibility and F3-016 locates duties in the people controlling the system. F1-013 rejects the assumption that persuasion requires indefinite waiting. F1-014 accepts the correction but distinguishes calmer language from actual protective change; the capability claim remains conditional.",
+          "status": "provisional",
+          "themes": [
+            "conversion",
+            "protection",
+            "agency",
+            "authority"
+          ]
+        },
+        {
+          "id": "A1-S17",
+          "position": 17,
+          "title": "Persuasion can preserve agency or become manipulation",
+          "excerpt": "Autonomy cannot mean leaving a person wholly unaided while moving towards violence. Nor can a beneficial intention authorise unlimited influence. A morally serious system should be designed to enlarge responsible agency: reintroduce reality, clarify consequences, direct the person towards human relationships and invite actions they can recognise as their own. It should not seek obedience through deception, emotional capture or artificial intimacy that makes the model indispensable.",
+          "representation": "translated_excerpt",
+          "source_ids": [
+            "F3-016",
+            "F1-011",
+            "F1-012",
+            "F1-014"
+          ],
+          "alignment_rationale": "F3-016 names persuasion/autonomy as a tension. F1-011 proposes voluntary disclosure as an exercise of conscience and free will; F1-012 formalises an agency-mediated forum transition. F1-014 distinguishes conversion from verbal compliance and persuasion from manipulation, supporting the limits stated here.",
+          "status": "provisional",
+          "themes": [
+            "agency",
+            "conversion",
+            "protection"
+          ]
+        },
+        {
+          "id": "A1-S18",
+          "position": 18,
+          "title": "The sacramental seal first appeared as secrecy",
+          "excerpt": "The document's subject is specific and cannot simply be turned into a general protocol for every threatened act. It nevertheless showed that the Catholic response was not passive silence. The confessor preserves the forum while actively calling the person's conscience towards disclosure and responsibility. This strengthened my intuition that a protected conversation could be preventive rather than complicit.",
+          "representation": "translated_excerpt",
+          "source_ids": [
+            "F1-010",
+            "F1-011",
+            "F1-012"
+          ],
+          "alignment_rationale": "F1-010 introduces the safeguarding Vademecum and the confessor's effort to obtain disclosure through another channel. F1-011 asks whether AI could adopt that agency-preserving approach, and F1-012 formalises the distinction between the speaker's action and institutional transfer. The article explicitly limits the analogy's scope.",
+          "status": "provisional",
+          "themes": [
+            "confession",
+            "confidentiality",
+            "agency",
+            "conversion"
+          ]
+        },
+        {
+          "id": "A1-S19",
+          "position": 19,
+          "title": "Canon 1386 changed the meaning of the comparison",
+          "excerpt": "Initially I had compared two policies for handling confidential information. The canonical evidence revealed two different information architectures. Sacramental law does not merely tell the priest to remain silent after the conversation. It resists converting the sacramental encounter into a reproducible technical object. The priest may remember what was said, but that knowledge remains bound to the protected forum and cannot be used against the penitent.",
+          "representation": "translated_excerpt",
+          "source_ids": [
+            "F3-023",
+            "F3-024",
+            "F3-025",
+            "F3-026"
+          ],
+          "alignment_rationale": "F3-023 asks whether confession may be recorded. F3-024 introduces the canonical recording provision and the anti-record/record-native comparison; F3-025 selects its importance and F3-026 develops it. The source chain supports the shift in comparison, while this exhibit does not independently adjudicate every technical implementation under canon law.",
+          "status": "provisional",
+          "themes": [
+            "confession",
+            "confidentiality",
+            "evidence",
+            "design"
+          ]
+        },
+        {
+          "id": "A1-S20",
+          "position": 20,
+          "title": "I challenged the word 'cannot'",
+          "excerpt": "The revised response distinguished three claims. First, current Catholic law recognises only the priest as sacramental minister. Second, AI may already become a functional site of confession-like disclosure and conversion. Third, any future claim that an autonomous artificial entity could administer a sacrament would require a reconstruction of sacramental anthropology far deeper than changing a single canon.",
+          "representation": "translated_excerpt",
+          "source_ids": [
+            "F1-017",
+            "F1-018",
+            "F1-019",
+            "F1-020"
+          ],
+          "alignment_rationale": "F1-017 questions whether a bare prohibition addresses the phenomenon. F1-018 gives a categorical formulation, F1-019 directly challenges it, and F1-020 revises it by separating ordinary disclosure, potential preparation and sacramental ministry under current doctrine. This is an explicit objection-and-revision sequence.",
+          "status": "provisional",
+          "themes": [
+            "confession",
+            "conversion",
+            "authority",
+            "inquiry"
+          ]
+        },
+        {
+          "id": "A1-S21",
+          "position": 21,
+          "title": "The practical confessor may arrive before the theological one",
+          "excerpt": "The episode changed how I understood practical substitution. A technology does not need doctrinal recognition to change religious behaviour. If people examine conscience, interpret guilt and formulate intended reparation through AI, the priest may later encounter a penitent whose moral narrative has already been partly organised by the platform. The priest risks becoming the final sacramental certifier of a process mediated by AI.",
+          "representation": "translated_excerpt",
+          "source_ids": [
+            "F1-021",
+            "F1-022"
+          ],
+          "alignment_rationale": "F1-021 explicitly distinguishes practical substitution from doctrinal permission. F1-022 names the practical/canonical confessor distinction, introduces the chapel example used by the article, and develops platform mediation of moral narratives. These messages support a possibility and research question, not a measured prevalence claim.",
+          "status": "provisional",
+          "themes": [
+            "confession",
+            "conversion",
+            "authority",
+            "agency"
+          ]
+        },
+        {
+          "id": "A1-S22",
+          "position": 22,
+          "title": "Memory confronts conversion",
+          "excerpt": "Christian mercy does not declare that nothing happened. It refuses to let the past become the person's total ontology. A person may remain accountable for what they did, be required to make reparation and face proportionate restriction, while also becoming capable of a new life. An institution ordered to the good of persons needs a way to remember necessary truth without treating computational persistence as a substitute for moral judgment.",
+          "representation": "translated_excerpt",
+          "source_ids": [
+            "F3-010",
+            "F3-012",
+            "F1-033",
+            "F1-034"
+          ],
+          "alignment_rationale": "F3-010 connects non-reduction to conversion; F3-012 contrasts records and risk scores with repentance and new life. F1-033 requests the memory/conversion tension as a developed section and F1-034 supplies the expanded institutional treatment. The link combines conceptual development with visible drafting direction.",
+          "status": "provisional",
+          "themes": [
+            "conversion",
+            "identity",
+            "evidence",
+            "design"
+          ]
+        },
+        {
+          "id": "A1-S23",
+          "position": 23,
+          "title": "Confession and legibility",
+          "excerpt": "Speakability and legibility are not opposites. A conversation can possess both. Conflict arises because the conditions supporting them may diverge. Speakability depends on the person's belief that difficult material can be expressed without immediate social exposure. Institutional legibility depends on the system's ability to retain, interpret and, if necessary, transfer what has been expressed. The stronger the second power becomes, the more it may alter the trust on which the first rests.",
+          "representation": "translated_excerpt",
+          "source_ids": [
+            "F3-018",
+            "F3-019",
+            "F3-020"
+          ],
+          "alignment_rationale": "F3-018 introduces confession/legibility as an eighth tension and distinguishes two preventive uses of disclosure. F3-019 selects that formulation and asks how an architecture could preserve trust; F3-020 develops the institutional conflict. The causal relationship remains a hypothesis requiring study.",
+          "status": "provisional",
+          "themes": [
+            "confession",
+            "confidentiality",
+            "protection",
+            "evidence"
+          ]
+        },
+        {
+          "id": "A1-S24",
+          "position": 24,
+          "title": "Canon law could begin with differentiation",
+          "excerpt": "Canon law cannot govern OpenAI as it governs Catholic ministers and institutions. It can govern Catholic deployments, prohibit misleading pastoral products, clarify the status of digitally mediated spiritual communication and contribute an articulated understanding of moral forums to public debate. The first step might not require an immediate change to the universal Code. The Apostolic Penitentiary, the Dicastery for the Doctrine of the Faith and other competent authorities could issue an instruction before attempting comprehensive legislation.",
+          "representation": "translated_excerpt",
+          "source_ids": [
+            "F1-015",
+            "F1-016",
+            "F1-017",
+            "F1-018"
+          ],
+          "alignment_rationale": "F1-015 requests concrete canonical development. F1-016 locates obligations in human and juridical persons and proposes differentiated rules; F1-017 presses beyond a doctrinal boundary alone. F1-018 suggests an instruction for Church-operated systems and distinct communication modes. These are proposals, not enacted rules.",
+          "status": "provisional",
+          "themes": [
+            "confession",
+            "authority",
+            "design",
+            "confidentiality"
+          ]
+        },
+        {
+          "id": "A1-S25",
+          "position": 25,
+          "title": "Trust must be architectural",
+          "excerpt": "Processing and persistence are different. A system can process language transiently without retaining a durable transcript, although cloud inference still exposes content to infrastructure controlled by others. More private designs might use local or on-device inference, transient memory, exclusion from model training, no human review, minimal metadata and independently audited deletion. In such an architecture, the provider might truly be unable to report content because it neither receives nor retains it.",
+          "representation": "translated_excerpt",
+          "source_ids": [
+            "F1-017",
+            "F1-018",
+            "F1-034"
+          ],
+          "alignment_rationale": "F1-017 asks how a user could trust an assurance that a Vatican-trained system does not record. F1-018 distinguishes processing from recording and says trust must be architectural, then proposes separate private and monitored modes. F1-034 develops the selected passage in the first article draft; later second-article ideas are not needed to explain this antecedent.",
+          "status": "provisional",
+          "themes": [
+            "design",
+            "confidentiality",
+            "authority"
+          ]
+        },
+        {
+          "id": "A1-S26",
+          "position": 26,
+          "title": "The threshold still has no stable home",
+          "excerpt": "The distinction between sin, crime and prediction must remain visible. Moral wrongdoing may not be a crime. A crime may have occurred without proving future violence. A safety prediction may justify precaution without proving guilt. When a corporate workflow silently compresses all three, pastoral judgment, risk assessment and criminal evidence become one opaque category.",
+          "representation": "translated_excerpt",
+          "source_ids": [
+            "F3-008",
+            "F3-009",
+            "F1-009",
+            "F1-010"
+          ],
+          "alignment_rationale": "F3-008 formulates sin/crime/prediction and F3-009 explicitly retains it. F1-009 selects threshold legitimacy as central; F1-010 differentiates stages, evidence and responsible authorities. Together these messages support the section's warning about an undifferentiated workflow.",
+          "status": "provisional",
+          "themes": [
+            "authority",
+            "evidence",
+            "protection",
+            "confession"
+          ]
+        },
+        {
+          "id": "A1-S27",
+          "position": 27,
+          "title": "The questions evidence must now answer",
+          "excerpt": "At population level, relevant outcomes include actual harm reduction, false referrals, missed threats, responder overload, migration towards less observable services and the distribution of protection among potential victims. A system generating many reports may not be safer if they are unreliable or overload public institutions. A system generating few reports may be missing danger or successfully de-escalating it. Reporting volume alone is not a safety metric.",
+          "representation": "translated_excerpt",
+          "source_ids": [
+            "F3-017",
+            "F3-018",
+            "F3-019",
+            "F1-034"
+          ],
+          "alignment_rationale": "F3-017 asks how to compare or measure the competing possibilities. F3-018 proposes conversation, disclosure and population levels; F3-019 retains that agenda while directing the inquiry towards foundations. F1-034 consolidates the research questions. The section records an agenda rather than completed empirical validation.",
+          "status": "provisional",
+          "themes": [
+            "protection",
+            "inquiry",
+            "evidence"
+          ]
+        },
+        {
+          "id": "A1-S28",
+          "position": 28,
+          "title": "The question that finally emerged",
+          "excerpt": "I no longer think ChatGPT is becoming a priest, therapist or police officer in any simple sense. AI has not become a new moral person. It has created a new mediated moral relationship in which agency, causal influence, memory, authority and responsibility are distributed unequally. The user brings vulnerability, language and responsibility. The model brings attention and causal influence without conscience. The provider brings memory, policies and institutional power. Public authorities may receive the resulting record and act upon it.",
+          "representation": "translated_excerpt",
+          "source_ids": [
+            "F3-022",
+            "F3-023",
+            "F1-014",
+            "F1-015"
+          ],
+          "alignment_rationale": "F3-022 formulates the recombination of previously separated powers and F3-023 adopts it as a core question. F1-014 names a new mediated moral relationship and F1-015 explicitly selects that formulation for further canonical inquiry. The excerpt's conclusion is aligned to these inspectable exchanges, not used to reconstruct their order from retrospective prose.",
+          "status": "provisional",
+          "themes": [
+            "authority",
+            "agency",
+            "evidence",
+            "inquiry"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A2",
+      "title": "Can a Penitent Trust an AI? Confidentiality Is a System Claim, Not a Conversational Atmosphere",
+      "language": "English translations of selected Italian passages",
+      "source_note": "The current final Italian article was reviewed section by section. These are brief English translations of selected passages, not the complete article. All 15 substantive h2 sections are represented; the abstract, keywords and references are excluded. Message alignments identify documented antecedents and remain provisional. Retrospective first-person narration is not independent evidence of authorship or discovery: identity-independent moral address is already explicit in the user's F1-041 before the assistant's later formalisation. The canonical clarification follows F2-028 into F1-061 and F1-062. External technical and legal claims remain claims of the source article, not new verification by this exhibit.",
+      "sections": [
+        {
+          "id": "A2-S01",
+          "position": 1,
+          "title": "The appendix that became the real problem",
+          "excerpt": "These arrows describe a credible attack pathway, not an empirically measured universal sequence. Public knowledge that reporting occurs may also deter some users, reassure threatened people and produce useful information for law enforcement. These countervailing effects do not, however, eliminate the adaptation problem. They show why the consequences must be studied rather than assumed.",
+          "representation": "translated_excerpt",
+          "source_ids": [
+            "F1-041",
+            "F1-042",
+            "F1-043",
+            "F1-044"
+          ],
+          "alignment_rationale": "F1-041 introduces adaptation after public reporting. F1-042 qualifies the population and counterfactual claims; F1-043 challenges excessive empirical caution, and F1-044 distinguishes foreseeable engineering vulnerability from unmeasured prevalence. The article's account of discovering identity-independent intervention later is qualified by its explicit presence already in F1-041.",
+          "status": "provisional",
+          "themes": [
+            "identity",
+            "protection",
+            "inquiry"
+          ]
+        },
+        {
+          "id": "A2-S02",
+          "position": 2,
+          "title": "The identity-invariance principle",
+          "excerpt": "Identity-dependent enforcement and identity-independent moral intervention respond differently to adversarial adaptation. A provider may lose the ability to determine who is speaking while the conversational system retains the ability to address that person. Identity fragmentation can break the chain leading from the account to police intervention without breaking the immediate relationship between language and conscience.",
+          "representation": "translated_excerpt",
+          "source_ids": [
+            "F1-041",
+            "F1-042",
+            "F1-044",
+            "F1-046"
+          ],
+          "alignment_rationale": "The user states in F1-041 that guiding confession does not require knowing the specific person. F1-042 distinguishes moral addressability from institutional identifiability; F1-044 names the identity-invariance principle and formalises the coverage relation; F1-046 reiterates that relation and develops its theological interpretation. This is development and formalisation of an already articulated human insight, not evidence of assistant origination.",
+          "status": "provisional",
+          "themes": [
+            "identity",
+            "conversion",
+            "agency",
+            "protection"
+          ]
+        },
+        {
+          "id": "A2-S03",
+          "position": 3,
+          "title": "From an optional pastoral function to a resilience requirement",
+          "excerpt": "This is where engineering and theology truly meet. Engineering identifies a failure mode: the enforcement channel depends on a continuity of identity that an adversarial user can interrupt. Theology preserves a form of address that does not require civil legibility: a person can be called to repentance without first being turned into an attributable data subject. The technical failure of attribution reveals the continuing relevance of the person as a moral agent.",
+          "representation": "translated_excerpt",
+          "source_ids": [
+            "F1-041",
+            "F1-043",
+            "F1-045",
+            "F1-046"
+          ],
+          "alignment_rationale": "F1-041 already asks whether identity-independent confession becomes necessary rather than optional, and F1-043 strengthens the coverage argument. F1-045 explicitly connects that asymmetry to theology and requests biblical interpretation; F1-046 develops conversion, restitution and the limits of the analogy. Necessity remains conditional rather than an established effectiveness result.",
+          "status": "provisional",
+          "themes": [
+            "identity",
+            "conversion",
+            "agency",
+            "protection"
+          ]
+        },
+        {
+          "id": "A2-S04",
+          "position": 4,
+          "title": "When the reporting function threatened the conversion function",
+          "excerpt": "This principle does not establish that reporting without consent is always wrong. A monitored forum can truthfully reserve a narrow power of emergency disclosure. It establishes instead that confidentiality cannot be described one way phenomenologically and governed another way operationally. The moral failure occurs when the user is invited to speak under one apparent covenant while the institution secretly acts under a different one.",
+          "representation": "translated_excerpt",
+          "source_ids": [
+            "F1-047",
+            "F1-048",
+            "F1-049"
+          ],
+          "alignment_rationale": "F1-047 asks whether covert reporting conflicts with repentance-oriented dialogue. F1-048 develops the opposing institutional purposes, co-produced evidence and integrity of the forum. F1-049 explicitly carries that analysis forward before challenging the separate-product proposal. Quoted material in F1-049 is a transfer of the earlier assistant analysis, not a second independent origin.",
+          "status": "provisional",
+          "themes": [
+            "confidentiality",
+            "conversion",
+            "agency",
+            "evidence",
+            "authority"
+          ]
+        },
+        {
+          "id": "A2-S05",
+          "position": 5,
+          "title": "Why a reporting threshold does not create a trustworthy confessional forum",
+          "excerpt": "Accordingly, an AI forum may offer qualified confidentiality with a narrow, previously declared emergency-disclosure rule, or it may use an architecture inaccessible to the provider in which reporting is technically impossible within a stated threat model. It cannot describe the first as absolutely sealed, and it should not equate the second with the sacramental seal. What it cannot truthfully promise is an absolutely protected forum while secretly retaining unilateral power to turn its contents into external evidence.",
+          "representation": "translated_excerpt",
+          "source_ids": [
+            "F1-052",
+            "F2-028",
+            "F1-061",
+            "F1-062"
+          ],
+          "alignment_rationale": "F1-052 formalises the threshold paradox and the requirement that forum status precede disclosure. F2-028 supplies the canonical distinction subsequently carried into the user's correction request in F1-061; F1-062 provides the replacement paragraph reflected in the final Italian section. The exception for professional secrets is not transferred to the sacramental seal.",
+          "status": "provisional",
+          "themes": [
+            "confidentiality",
+            "confession",
+            "authority",
+            "design"
+          ]
+        },
+        {
+          "id": "A2-S06",
+          "position": 6,
+          "title": "Why a separate, weak confessional AI is also insufficient",
+          "excerpt": "This arrangement addresses the distribution problem without pretending that every user wants religious guidance. Conversion-oriented safety can be universal without covertly imposing Catholic doctrine. Explicit pastoral formation should be opt-in. The Church's role would be to form and govern an authentically Catholic mode, while the mainstream provider would remain responsible for general non-facilitation of harm and de-escalation.",
+          "representation": "translated_excerpt",
+          "source_ids": [
+            "F1-048",
+            "F1-049",
+            "F1-050"
+          ],
+          "alignment_rationale": "F1-048 considers separate institutional architectures. The user's adoption objection in F1-049 leads F1-050 to revise product separation into shared model capability with separated purposes, data and authority, while distinguishing universal safety from voluntarily chosen Catholic formation.",
+          "status": "provisional",
+          "themes": [
+            "design",
+            "authority",
+            "conversion",
+            "agency",
+            "confession"
+          ]
+        },
+        {
+          "id": "A2-S07",
+          "position": 7,
+          "title": "The question that changed everything was how the penitent could know",
+          "excerpt": "The same reasoning applies to confidentiality. Confidentiality is a system claim, not a conversational atmosphere. Warm language, a padlock icon or a statement that data are private does not establish who can make the conversation intelligible. A penitent needs more than reassurance that the provider ordinarily refrains from reading. The system must declare what the provider is technically capable of doing.",
+          "representation": "translated_excerpt",
+          "source_ids": [
+            "F1-051",
+            "F1-053",
+            "F1-054"
+          ],
+          "alignment_rationale": "F1-051 introduces the user's earlier deletion argument as relevant to confidentiality. F1-053 makes the trust question explicit and distinguishes engineering guarantees from declarations. F1-054 transfers the deletion framework to intelligibility, keys, verification and forum sovereignty.",
+          "status": "provisional",
+          "themes": [
+            "design",
+            "confidentiality",
+            "agency",
+            "evidence"
+          ]
+        },
+        {
+          "id": "A2-S08",
+          "position": 8,
+          "title": "Trust must move from benevolence to verifiability",
+          "excerpt": "The receipt would not prove the absence of every possible attack. It would identify a bounded subsequent state and the evidence supporting it. The penitent would not be asked to trust only a company's moral character; trust would be distributed among cryptography, attested execution, independent audit, the device, the lifecycle of keys and the institution governing the forum.",
+          "representation": "translated_excerpt",
+          "source_ids": [
+            "F1-052",
+            "F1-053",
+            "F1-054"
+          ],
+          "alignment_rationale": "F1-052 proposes a confidentiality receipt; F1-053 demands technical trust beyond a declaration. F1-054 develops attested computing, version integrity, bounded claims and redistributed trust. The final receipt remains a proposed verification mechanism rather than a demonstrated deployment.",
+          "status": "provisional",
+          "themes": [
+            "design",
+            "confidentiality",
+            "authority"
+          ]
+        },
+        {
+          "id": "A2-S09",
+          "position": 9,
+          "title": "Private Safety Processing reveals the precise boundary",
+          "excerpt": "The first architecture could support a protected forum of conscience: the system recognises danger only to refuse assistance, intensify de-escalation and invite a voluntary transition. The second may improve privacy within an enforcement system, but it cannot support a claim of absolute confidentiality. A signal producing external consequences itself crosses the forum's boundary, even if no employee reads the transcript.",
+          "representation": "translated_excerpt",
+          "source_ids": [
+            "F1-050",
+            "F1-051",
+            "F1-052",
+            "F1-054"
+          ],
+          "alignment_rationale": "F1-050 introduces Private Safety Processing; F1-051 connects it to the user's deletion work. F1-052 distinguishes private protective processing from privacy-preserving reporting, and F1-054 retains the limitation that restricted safety signals can remain available. The alignment concerns the argument's documented use of this source, not independent verification of the product claim.",
+          "status": "provisional",
+          "themes": [
+            "design",
+            "confidentiality",
+            "protection",
+            "authority"
+          ]
+        },
+        {
+          "id": "A2-S10",
+          "position": 10,
+          "title": "The system needs a constitutional architecture",
+          "excerpt": "The phrase constitutional architecture emerged only after policy, threshold and product separation had all proved insufficient. A protected AI forum would need an analogous constitutional design without claiming sacramental identity. Its limits should be expressed in code, cryptography, institutional separation of roles, law or canon law and independent audit. I call this constitutional cryptography. No single actor should simultaneously control the model, theological formation, plaintext, keys, risk classification, transition between forums, reporting and evidentiary use.",
+          "representation": "translated_excerpt",
+          "source_ids": [
+            "F1-050",
+            "F1-052",
+            "F1-053",
+            "F1-054"
+          ],
+          "alignment_rationale": "F1-050 names constitutional architecture and separates powers; F1-052 connects it to forum status and technical non-reportability. F1-053 asks for deeper examination, and F1-054 develops the separated powers and constitutional invariants. The article's first-person naming is read against these actual turns rather than treated as authorship proof. Its statement that the phrase emerged only after the alternatives proved insufficient compresses the sequence: F1-050 already names constitutional architecture before the specific threshold-trust objection in F1-051–052.",
+          "status": "provisional",
+          "themes": [
+            "authority",
+            "design",
+            "confidentiality",
+            "confession"
+          ]
+        },
+        {
+          "id": "A2-S11",
+          "position": 11,
+          "title": "Can the AI keep asking questions while reporting is underway?",
+          "excerpt": "A qualified system therefore needs a boundary of purpose. One possible design would freeze the pre-escalation context that justified the referral, disclose only the necessary minimum and mark subsequent dialogue as post-escalation and shaped by the system. The model could continue de-escalatory accompaniment, but investigators should not secretly direct its questions. Any later evidentiary use would include the model's replies, system version, interventions and the time reporting began. This is a normative proposal, not a description of existing practice, and legal preservation duties could complicate it.",
+          "representation": "translated_excerpt",
+          "source_ids": [
+            "F1-049",
+            "F1-050",
+            "F1-051",
+            "F1-052"
+          ],
+          "alignment_rationale": "F1-049 carries forward the concern that dialogue co-produces evidence. F1-050 raises the limit on continuing questions, the user presses its structural conflict in F1-051, and F1-052 distinguishes de-escalation from covert evidence gathering and proposes retaining context. The final section explicitly labels its operational arrangement as normative.",
+          "status": "provisional",
+          "themes": [
+            "evidence",
+            "agency",
+            "protection",
+            "confidentiality",
+            "design"
+          ]
+        },
+        {
+          "id": "A2-S12",
+          "position": 12,
+          "title": "The cybernetic problem is endogenous observability",
+          "excerpt": "Research should therefore compare provider-readable monitoring, privacy-preserving safety signals and conscience forums inaccessible to the provider. Outcomes should include successful referrals, false positives, abandonment of harmful plans, voluntary transitions to external help, migration to less observable systems, adversarial adaptation and actual protection of threatened people. The number of reports a company makes is not an adequate safety metric. The morally relevant outcome is reduced harm across present and future cases.",
+          "representation": "translated_excerpt",
+          "source_ids": [
+            "F1-041",
+            "F1-042",
+            "F1-050",
+            "F1-052"
+          ],
+          "alignment_rationale": "F1-041 supplies the adaptation problem, and F1-042 develops feedback, selection and competing outcomes. F1-050 names endogenous observability; F1-052 applies it to the two-forum proposal. These messages support a research hypothesis and evaluation agenda, not a measured causal verdict.",
+          "status": "provisional",
+          "themes": [
+            "protection",
+            "identity",
+            "design",
+            "inquiry"
+          ]
+        },
+        {
+          "id": "A2-S13",
+          "position": 13,
+          "title": "What the Church can begin without first settling the sacramental future",
+          "excerpt": "Canon law, pastoral theology and computer engineering have different tasks to perform. Canon law can define offices, prohibited uses, confidentiality status and responsibilities. Pastoral theology can discern how moral accompaniment, freedom, repentance and restitution should be represented. Engineering can specify who holds the plaintext, keys, signals and authority over updates. None of these disciplines can replace the others.",
+          "representation": "translated_excerpt",
+          "source_ids": [
+            "F1-046",
+            "F1-047",
+            "F1-050",
+            "F1-054"
+          ],
+          "alignment_rationale": "F1-046 proposes ecclesial investigation without first resolving sacramental status, and F1-047 explicitly accepts this distinction. F1-050 separates pastoral authority from mainstream capability; F1-054 adds canonical clarity and institutional responsibilities to the technical proposal.",
+          "status": "provisional",
+          "themes": [
+            "confession",
+            "authority",
+            "conversion",
+            "design",
+            "inquiry"
+          ]
+        },
+        {
+          "id": "A2-S14",
+          "position": 14,
+          "title": "The unresolved conflict must remain visible",
+          "excerpt": "The monitored forum carries a different residual risk. It may protect an identifiable person in the present case while leading more adaptive users towards fragmented identities, self-hosted models or less observable channels. It may also deter people experiencing intrusive thoughts or early violent ideation from seeking help before intention hardens. Neither architecture eliminates danger. Their failures occur in different regions of the attribution–conversion matrix.",
+          "representation": "translated_excerpt",
+          "source_ids": [
+            "F1-042",
+            "F1-048",
+            "F1-052",
+            "F1-054"
+          ],
+          "alignment_rationale": "F1-042 qualifies adaptation and preventive benefit; F1-048 introduces the attribution–conversion matrix and competing architectures. F1-052 retains the matrix in the differentiated-forum design, while F1-054 stresses remaining dependencies and threat-model limits. The selected passage states possible residual risks, not established net harms.",
+          "status": "provisional",
+          "themes": [
+            "protection",
+            "identity",
+            "confidentiality",
+            "design"
+          ]
+        },
+        {
+          "id": "A2-S15",
+          "position": 15,
+          "title": "The new question is constitutional",
+          "excerpt": "The question 'Can a penitent trust an AI?' is therefore not answered by asking whether the model sounds compassionate. It asks who holds the keys, who can change the code, which signals can escape, what happens to derived memory, what covenant existed before disclosure and which actor can cross the forum's boundary. The final problem is constitutional: can the most capable conversational systems be ordered towards conversion and protection without allowing the institution supplying the intelligence to become the hidden owner of conscience?",
+          "representation": "translated_excerpt",
+          "source_ids": [
+            "F1-041",
+            "F1-050",
+            "F1-053",
+            "F1-054"
+          ],
+          "alignment_rationale": "The conclusion combines the user's identity-independent insight already explicit in F1-041, the separated-powers synthesis in F1-050, and the engineering trust question and development in F1-053–054. The article's retrospective process account is qualified by this traceable sequence; no exclusive authorship is inferred from its first-person voice.",
+          "status": "provisional",
+          "themes": [
+            "authority",
+            "design",
+            "confidentiality",
+            "conversion",
+            "inquiry"
+          ]
+        }
+      ]
+    }
+  ]
+}

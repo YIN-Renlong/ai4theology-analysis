@@ -1,0 +1,264 @@
+{
+  "design_links": [
+    {
+      "id": "D01",
+      "theme": "agency",
+      "principle": "Disclosure can preserve personal agency",
+      "proposal": "Offer a voluntary transition to external help",
+      "evidence_ids": [
+        "F1-011",
+        "F1-012",
+        "F1-013",
+        "F1-014"
+      ],
+      "article_ids": [
+        "A1",
+        "A2"
+      ],
+      "rationale": "The human transfers guidance about disclosure outside confession into the AI question, then challenges the assumption that moral change must take a long time. The assistant distinguishes conversational, volitional, behavioural and protective change. The proposed design remains subject to the demands of immediate protection.",
+      "status": "provisional"
+    },
+    {
+      "id": "D02",
+      "theme": "identity",
+      "principle": "Moral address need not depend on civil identification",
+      "proposal": "Retain de-escalatory dialogue when attribution is uncertain",
+      "evidence_ids": [
+        "F1-041",
+        "F1-042",
+        "F1-043",
+        "F1-044",
+        "F1-045",
+        "F1-046"
+      ],
+      "article_ids": [
+        "A2-S02",
+        "A2-S03"
+      ],
+      "rationale": "F1-041 already contains the human observation that guidance can continue without knowing the specific person. The assistant subsequently distinguishes the channels and names the identity-invariance principle. This is a conditional design argument, not evidence that conversion or protection has occurred.",
+      "status": "provisional"
+    },
+    {
+      "id": "D03",
+      "theme": "authority",
+      "principle": "Different purposes require accountable institutional roles",
+      "proposal": "Share model capability while separating authority and data access",
+      "evidence_ids": [
+        "F1-047",
+        "F1-048",
+        "F1-049",
+        "F1-050"
+      ],
+      "article_ids": [
+        "A2-S04",
+        "A2-S06",
+        "A2-S10"
+      ],
+      "rationale": "The separate-product suggestion meets a human objection about likely uptake. The assistant acknowledges the objection and shifts towards shared capability with differentiated roles and voluntarily chosen pastoral formation. Adoption and effectiveness remain open empirical questions.",
+      "status": "provisional"
+    },
+    {
+      "id": "D04",
+      "theme": "confidentiality",
+      "principle": "A confidentiality promise must match operational powers",
+      "proposal": "Declare the forum's disclosure boundary before disclosure",
+      "evidence_ids": [
+        "F1-051",
+        "F1-052",
+        "F1-053",
+        "F1-054",
+        "F1-061",
+        "F1-062"
+      ],
+      "article_ids": [
+        "A2-S05",
+        "A2-S07",
+        "A2-S08"
+      ],
+      "rationale": "The human asks how someone could know that a promise is supported by the system. The response shifts from benevolent intention to bounded engineering verification. The later canonical correction distinguishes sacramental, extra-sacramental and professional secrecy instead of treating them as interchangeable.",
+      "status": "provisional"
+    },
+    {
+      "id": "D05",
+      "theme": "evidence",
+      "principle": "A recorded statement belongs to an interactional context",
+      "proposal": "Preserve model replies and separate accompaniment from evidence gathering",
+      "evidence_ids": [
+        "F3-011",
+        "F3-012",
+        "F3-021",
+        "F3-022",
+        "F3-025",
+        "F3-026",
+        "F1-051",
+        "F1-052"
+      ],
+      "article_ids": [
+        "A1",
+        "A2-S11"
+      ],
+      "rationale": "The inquiry follows the move from interior speech to a record with institutional consequences. Later questions ask whether continued questioning after escalation changes the purpose of the exchange. The suggested safeguard concerns context and role separation, not a claim that any particular evidentiary practice is lawful.",
+      "status": "provisional"
+    },
+    {
+      "id": "D06",
+      "theme": "protection",
+      "principle": "Protection concerns present persons and future prevention",
+      "proposal": "Evaluate several safety outcomes rather than report counts alone",
+      "evidence_ids": [
+        "F3-017",
+        "F3-018",
+        "F3-019",
+        "F3-020",
+        "F1-003",
+        "F1-004",
+        "F1-041",
+        "F1-042"
+      ],
+      "article_ids": [
+        "A1",
+        "A2-S12",
+        "A2-S14"
+      ],
+      "rationale": "The human rejects the implication that asking about longer-term effects makes the threatened person expendable; the assistant acknowledges that mistaken framing. The resulting research agenda includes displacement, deterrence, voluntary help and actual harm reduction without assuming a net effect.",
+      "status": "provisional"
+    },
+    {
+      "id": "D07",
+      "theme": "design",
+      "principle": "Trust is supported by verifiable, bounded responsibilities",
+      "proposal": "Separate keys, model operation, pastoral governance and audit",
+      "evidence_ids": [
+        "F1-050",
+        "F1-051",
+        "F1-053",
+        "F1-054"
+      ],
+      "article_ids": [
+        "A2-S07",
+        "A2-S08",
+        "A2-S10",
+        "A2-S15"
+      ],
+      "rationale": "The user's earlier work on deletion is transferred to confidentiality: who can make retained data intelligible, who can change the system, and who can cross the forum boundary? The assistant develops a proposed architecture and its dependencies; the record contains no implementation or security evaluation.",
+      "status": "provisional"
+    },
+    {
+      "id": "D08",
+      "theme": "confession",
+      "principle": "An analogy needs distinctions about ministry and secrecy",
+      "proposal": "Make pastoral status and confidentiality status explicit",
+      "evidence_ids": [
+        "F1-015",
+        "F1-016",
+        "F1-019",
+        "F1-020",
+        "F2-027",
+        "F2-028",
+        "F1-061",
+        "F1-062"
+      ],
+      "article_ids": [
+        "A1",
+        "A2-S05",
+        "A2-S13"
+      ],
+      "rationale": "Questions about possible pastoral functions develop alongside distinctions concerning sacramental ministry. The final correction separates types of secrecy and prevents a professional-secret exception being transferred to the sacramental seal. The visualisation records this development, rather than settling the theological debate.",
+      "status": "provisional"
+    }
+  ],
+  "featured": [
+    {
+      "id": "E01",
+      "title": "An objection changes the account of conversion",
+      "description": "A human challenge to the assumption of prolonged waiting leads to a more differentiated account of moral and protective change.",
+      "message_ids": [
+        "F1-011",
+        "F1-012",
+        "F1-013",
+        "F1-014"
+      ],
+      "article_ids": [
+        "A1",
+        "A2-S03"
+      ]
+    },
+    {
+      "id": "E02",
+      "title": "A conceptual contribution precedes its formal name",
+      "description": "The human states that guidance need not depend on knowing a person's identity; the assistant later articulates and formalises the distinction. The article's retrospective narration requires checking against these messages.",
+      "message_ids": [
+        "F1-041",
+        "F1-042",
+        "F1-043",
+        "F1-044",
+        "F1-046"
+      ],
+      "article_ids": [
+        "A2-S01",
+        "A2-S02",
+        "A2-S03"
+      ]
+    },
+    {
+      "id": "E03",
+      "title": "An adoption objection changes a technical proposal",
+      "description": "A separate pastoral product is challenged on practical grounds. The assistant revises the proposal towards shared capability and separated institutional roles.",
+      "message_ids": [
+        "F1-047",
+        "F1-048",
+        "F1-049",
+        "F1-050"
+      ],
+      "article_ids": [
+        "A2-S04",
+        "A2-S06",
+        "A2-S10"
+      ]
+    },
+    {
+      "id": "E04",
+      "title": "From a promise to a verification question",
+      "description": "The human transfers an earlier deletion inquiry into confidentiality and asks how the promise could be known to hold. Technical and institutional conditions then become part of the argument.",
+      "message_ids": [
+        "F1-051",
+        "F1-052",
+        "F1-053",
+        "F1-054"
+      ],
+      "article_ids": [
+        "A2-S07",
+        "A2-S08",
+        "A2-S10"
+      ]
+    },
+    {
+      "id": "E05",
+      "title": "Source distinctions correct a later formulation",
+      "description": "A question about exceptional disclosure prompts a distinction between sacramental and other forms of secrecy, then enters the final article as a correction.",
+      "message_ids": [
+        "F2-027",
+        "F2-028",
+        "F1-061",
+        "F1-062"
+      ],
+      "article_ids": [
+        "A2-S05"
+      ]
+    }
+  ],
+  "cross_thread_links": [
+    {
+      "id": "X01",
+      "source": "F3-026",
+      "target": "F1-001",
+      "type": "source_transfer",
+      "rationale": "The first part of F3 is imported into F1 as the source conversation. This records an archive dependency, not an exact elapsed-time sequence.",
+      "evidence_ids": [
+        "F3-026",
+        "F1-001"
+      ],
+      "status": "provisional"
+    }
+  ]
+}

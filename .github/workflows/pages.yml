@@ -28,6 +28,8 @@ jobs:
         run: python3 scripts/build_edition.py
       - name: Build the conversation and draft development workspace
         run: python3 scripts/build_development.py
+      - name: Build the confession inquiry and computational views
+        run: python3 scripts/build_confession.py
       - name: Verify the analysis export
         run: python3 -m unittest discover -s tests -v
       - name: Set up Node for visualization checks

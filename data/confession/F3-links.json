@@ -1,0 +1,243 @@
+[
+  {
+    "id": "R3-01",
+    "source": "F3-001",
+    "target": "F3-002",
+    "type": "develops",
+    "rationale": "The initial question about confession and protection becomes a distinction between experienced privacy and institutional confidentiality.",
+    "evidence_ids": [
+      "F3-001",
+      "F3-002"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R3-02",
+    "source": "F3-002",
+    "target": "F3-003",
+    "type": "challenges",
+    "rationale": "The human questions future efficacy after publicity and asks how continued dialogue could occur under model refusals.",
+    "evidence_ids": [
+      "F3-002",
+      "F3-003"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R3-03",
+    "source": "F3-003",
+    "target": "F3-004",
+    "type": "qualifies",
+    "rationale": "The assistant rejects inferring intentional suppression from missing assistant replies, preserving uncertainty about the evidentiary gap.",
+    "evidence_ids": [
+      "F3-003",
+      "F3-004"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R3-04",
+    "source": "F3-005",
+    "target": "F3-006",
+    "type": "qualifies",
+    "rationale": "The assistant replaces the human’s apparent impossibility of continued engagement with an explanation that separates refusal from conversational rejection.",
+    "evidence_ids": [
+      "F3-005",
+      "F3-006"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R3-05",
+    "source": "F3-007",
+    "target": "F3-008",
+    "type": "formalises",
+    "rationale": "The request for a deeper account leads to externalized interiority and the explicit separation of sin, crime, and prediction.",
+    "evidence_ids": [
+      "F3-007",
+      "F3-008"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R3-06",
+    "source": "F3-008",
+    "target": "F3-009",
+    "type": "develops",
+    "rationale": "The human takes up the framework through questions about moral change, authority, evidence, and relevance beyond Catholic theology.",
+    "evidence_ids": [
+      "F3-008",
+      "F3-009"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R3-07",
+    "source": "F3-009",
+    "target": "F3-010",
+    "type": "qualifies",
+    "rationale": "The assistant distinguishes AI as an occasion for human conversion from AI as the agent of conversion.",
+    "evidence_ids": [
+      "F3-009",
+      "F3-010"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R3-08",
+    "source": "F3-011",
+    "target": "F3-012",
+    "type": "formalises",
+    "rationale": "The human’s observation that text creates evidence becomes a distinction among thought, recorded expression, preparation, and action.",
+    "evidence_ids": [
+      "F3-011",
+      "F3-012"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R3-09",
+    "source": "F3-012",
+    "target": "F3-013",
+    "type": "challenges",
+    "rationale": "The human questions a detection-centred response, asks about change and institutional responsibility, and rejects confidence that framing can prevent misinterpretation.",
+    "evidence_ids": [
+      "F3-012",
+      "F3-013"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R3-10",
+    "source": "F3-013",
+    "target": "F3-014",
+    "type": "revises",
+    "rationale": "The assistant revises the trolley analogy into a redesign problem and acknowledges that prose cannot eliminate publication consequences.",
+    "evidence_ids": [
+      "F3-013",
+      "F3-014"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R3-11",
+    "source": "F3-015",
+    "target": "F3-016",
+    "type": "source_transfer",
+    "rationale": "The human introduces the Penitentiary note; the assistant transfers its account of protected disclosure into a qualified analysis of AI intimacy.",
+    "evidence_ids": [
+      "F3-015",
+      "F3-016"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R3-12",
+    "source": "F3-015",
+    "target": "F3-016",
+    "type": "qualifies",
+    "rationale": "The assistant rejects an unsupported superiority claim about AI persuasion and again distinguishes absent replies from concealment.",
+    "evidence_ids": [
+      "F3-015",
+      "F3-016"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R3-13",
+    "source": "F3-017",
+    "target": "F3-018",
+    "type": "formalises",
+    "rationale": "The request to compare preventive pathways becomes a three-model comparison and an explicit statement that the net effect is unknown.",
+    "evidence_ids": [
+      "F3-017",
+      "F3-018"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R3-14",
+    "source": "F3-018",
+    "target": "F3-019",
+    "type": "challenges",
+    "rationale": "The human rejects the assistant’s “expendable” framing as an accusation inconsistent with the aim of protecting more people.",
+    "evidence_ids": [
+      "F3-018",
+      "F3-019"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R3-15",
+    "source": "F3-019",
+    "target": "F3-020",
+    "type": "revises",
+    "rationale": "The restored preface explicitly accepts the objection and identifies the accusation as the assistant’s own defensive framing.",
+    "evidence_ids": [
+      "F3-019",
+      "F3-020"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R3-16",
+    "source": "F3-020",
+    "target": "F3-021",
+    "type": "challenges",
+    "rationale": "The human presses the role-compression model with a concrete question about continuing engagement while reporting.",
+    "evidence_ids": [
+      "F3-020",
+      "F3-021"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R3-17",
+    "source": "F3-021",
+    "target": "F3-022",
+    "type": "formalises",
+    "rationale": "The question about continuing and reporting becomes dual-track intervention, with conditions on purpose, disclosure, and accountability.",
+    "evidence_ids": [
+      "F3-021",
+      "F3-022"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R3-18",
+    "source": "F3-023",
+    "target": "F3-024",
+    "type": "revises",
+    "rationale": "The human’s objection to closure leads the assistant to qualify both the rescue claim and the moral legitimacy of continued engagement.",
+    "evidence_ids": [
+      "F3-023",
+      "F3-024"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R3-19",
+    "source": "F3-025",
+    "target": "F3-026",
+    "type": "qualifies",
+    "rationale": "The assistant limits the human’s inference that a case outcome settles the legitimacy of chat evidence and leaves the architecture question open.",
+    "evidence_ids": [
+      "F3-025",
+      "F3-026"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R3-20",
+    "source": "F3-020",
+    "target": "F3-028",
+    "type": "returns_to",
+    "rationale": "After a retrieval request, the assistant consolidates the earlier role-separation model rather than presenting it as a new discovery.",
+    "evidence_ids": [
+      "F3-020",
+      "F3-027",
+      "F3-028"
+    ],
+    "status": "provisional"
+  }
+]

@@ -1,0 +1,363 @@
+[
+  {
+    "id": "R1-01",
+    "source": "F1-003",
+    "target": "F1-004",
+    "type": "formalises",
+    "rationale": "The assistant names longitudinal or ecological safety after the human extends protection beyond the immediate event.",
+    "evidence_ids": [
+      "F1-003",
+      "F1-004"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R1-02",
+    "source": "F1-007",
+    "target": "F1-008",
+    "type": "qualifies",
+    "rationale": "The assistant qualifies the human’s proposed causal link with an earlier failure and the suggestion of immediate action, while developing a protective handoff.",
+    "evidence_ids": [
+      "F1-007",
+      "F1-008"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R1-03",
+    "source": "F1-009",
+    "target": "F1-010",
+    "type": "develops",
+    "rationale": "The assistant responds to the request for Catholic examples by distinguishing confidential source limits and several intervention thresholds.",
+    "evidence_ids": [
+      "F1-009",
+      "F1-010"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R1-04",
+    "source": "F1-011",
+    "target": "F1-012",
+    "type": "applies",
+    "rationale": "The assistant applies the human’s proposed transfer of the confessor’s invitation to voluntary disclosure to AI, with emergency qualifications.",
+    "evidence_ids": [
+      "F1-011",
+      "F1-012"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R1-05",
+    "source": "F1-012",
+    "target": "F1-013",
+    "type": "challenges",
+    "rationale": "The human challenges the assumption that conversion-oriented dialogue must require too much time and presses AI’s possible speed and responsibility.",
+    "evidence_ids": [
+      "F1-012",
+      "F1-013"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R1-06",
+    "source": "F1-013",
+    "target": "F1-014",
+    "type": "revises",
+    "rationale": "The assistant changes the criterion from elapsed time to evidence of reduced danger after the human’s objection.",
+    "evidence_ids": [
+      "F1-013",
+      "F1-014"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R1-07",
+    "source": "F1-018",
+    "target": "F1-019",
+    "type": "challenges",
+    "rationale": "The human disputes the categorical exclusion of AI from receiving confession and asks why practical capacities do not reopen the theological question.",
+    "evidence_ids": [
+      "F1-018",
+      "F1-019"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R1-08",
+    "source": "F1-019",
+    "target": "F1-020",
+    "type": "revises",
+    "rationale": "The assistant explicitly narrows its claim to present sacramental ministry and revises the claim about discerning contrition.",
+    "evidence_ids": [
+      "F1-019",
+      "F1-020"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R1-09",
+    "source": "F1-021",
+    "target": "F1-022",
+    "type": "formalises",
+    "rationale": "The assistant differentiates practical and canonical confessors and three possible orientations after the human foregrounds lived adoption.",
+    "evidence_ids": [
+      "F1-021",
+      "F1-022"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R1-10",
+    "source": "F1-004",
+    "target": "F1-041",
+    "type": "returns_to",
+    "rationale": "The human returns to ecological safety through the feedback effects of public reporting, then adds the original distinction between identity linkage and moral address.",
+    "evidence_ids": [
+      "F1-004",
+      "F1-041"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R1-11",
+    "source": "F1-041",
+    "target": "F1-042",
+    "type": "formalises",
+    "rationale": "The assistant names institutional identifiability and moral addressability in response to the human’s parenthetical discovery; it also qualifies evasion and counterfactual-harm claims.",
+    "evidence_ids": [
+      "F1-041",
+      "F1-042"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R1-12",
+    "source": "F1-042",
+    "target": "F1-043",
+    "type": "challenges",
+    "rationale": "The human challenges prevalence-first caution and argues that technically foreseeable identity failure must shape the design.",
+    "evidence_ids": [
+      "F1-042",
+      "F1-043"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R1-13",
+    "source": "F1-043",
+    "target": "F1-044",
+    "type": "revises",
+    "rationale": "The assistant acknowledges the engineering objection and revises its earlier caution while retaining uncertainty about prevalence.",
+    "evidence_ids": [
+      "F1-043",
+      "F1-044"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R1-14",
+    "source": "F1-041",
+    "target": "F1-044",
+    "type": "formalises",
+    "rationale": "The H/A/R/C model formalises the human-originated insight that confession-like moral address can survive a broken account-to-person link.",
+    "evidence_ids": [
+      "F1-041",
+      "F1-044"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R1-15",
+    "source": "F1-045",
+    "target": "F1-046",
+    "type": "applies",
+    "rationale": "The assistant answers the human’s request for biblical interpretation through warning, conversion and restitution, with a distinction between coverage and effectiveness.",
+    "evidence_ids": [
+      "F1-045",
+      "F1-046"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R1-16",
+    "source": "F1-047",
+    "target": "F1-048",
+    "type": "formalises",
+    "rationale": "The assistant turns the human’s dual-function objection into forum integrity, an attribution–conversion matrix and a proposed separation of systems.",
+    "evidence_ids": [
+      "F1-047",
+      "F1-048"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R1-17",
+    "source": "F1-048",
+    "target": "F1-049",
+    "type": "challenges",
+    "rationale": "The human rejects the proposed specialist pastoral product because intended users may not adopt it, making encounter probability central to design.",
+    "evidence_ids": [
+      "F1-048",
+      "F1-049"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R1-18",
+    "source": "F1-049",
+    "target": "F1-050",
+    "type": "revises",
+    "rationale": "The assistant explicitly revises product-level separation into shared capability with separated purposes, data flows and institutional powers.",
+    "evidence_ids": [
+      "F1-049",
+      "F1-050"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R1-19",
+    "source": "F1-022",
+    "target": "F1-050",
+    "type": "returns_to",
+    "rationale": "The later design response returns to the earlier practical-adoption problem: pastoral capacity must reach the general-purpose systems people already use.",
+    "evidence_ids": [
+      "F1-022",
+      "F1-050"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R1-20",
+    "source": "F1-018",
+    "target": "F1-051",
+    "type": "returns_to",
+    "rationale": "The human returns to the early conflict among non-recording, institutional access and reporting, now asking whether people can trust a threshold at all.",
+    "evidence_ids": [
+      "F1-018",
+      "F1-051"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R1-21",
+    "source": "F1-050",
+    "target": "F1-051",
+    "type": "challenges",
+    "rationale": "The human challenges whether the revised two-forum proposal will match users’ experience and asks about technical confidentiality.",
+    "evidence_ids": [
+      "F1-050",
+      "F1-051"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R1-22",
+    "source": "F1-051",
+    "target": "F1-052",
+    "type": "formalises",
+    "rationale": "The assistant names the threshold paradox and requires the confidentiality covenant to precede classification.",
+    "evidence_ids": [
+      "F1-051",
+      "F1-052"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R1-23",
+    "source": "F1-052",
+    "target": "F1-053",
+    "type": "challenges",
+    "rationale": "The human accepts prior forum choice but asks how a penitent could know the promise is trustworthy, pressing beyond declaration.",
+    "evidence_ids": [
+      "F1-052",
+      "F1-053"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R1-24",
+    "source": "F1-051",
+    "target": "F1-054",
+    "type": "source_transfer",
+    "rationale": "The human’s deletion essay, introduced in F1-051 and emphasized in F1-053, is transferred into the assistant’s engineering account of confidentiality and verifiable trust.",
+    "evidence_ids": [
+      "F1-051",
+      "F1-053",
+      "F1-054"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R1-25",
+    "source": "F1-053",
+    "target": "F1-054",
+    "type": "develops",
+    "rationale": "The assistant develops the human’s request for provider blindness into bounded architectures, attestation, version integrity and separated verification powers.",
+    "evidence_ids": [
+      "F1-053",
+      "F1-054"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R1-26",
+    "source": "F1-056",
+    "target": "F1-057",
+    "type": "challenges",
+    "rationale": "The human rejects duplication in the first standalone draft and redirects the new article to the former appendix’s identity-adaptation question.",
+    "evidence_ids": [
+      "F1-056",
+      "F1-057"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R1-27",
+    "source": "F1-057",
+    "target": "F1-058",
+    "type": "revises",
+    "rationale": "The assistant rewrites the article around the scope correction instead of repeating the earlier case-centred argument.",
+    "evidence_ids": [
+      "F1-057",
+      "F1-058"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R1-28",
+    "source": "F1-044",
+    "target": "F1-059",
+    "type": "returns_to",
+    "rationale": "The human asks the later article to restore the earlier mathematical identity-coverage model; the copied formulas are not counted as a new discovery.",
+    "evidence_ids": [
+      "F1-044",
+      "F1-059"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R1-29",
+    "source": "F1-060",
+    "target": "F1-061",
+    "type": "challenges",
+    "rationale": "After broad but qualified approval, the human reopens the complete draft’s confidentiality categories using Catechism passages.",
+    "evidence_ids": [
+      "F1-060",
+      "F1-061"
+    ],
+    "status": "provisional"
+  },
+  {
+    "id": "R1-30",
+    "source": "F1-061",
+    "target": "F1-062",
+    "type": "revises",
+    "rationale": "The assistant distinguishes the sacramental seal, extra-sacramental pastoral confidentiality and professional secrets; the record contains no later human assent.",
+    "evidence_ids": [
+      "F1-061",
+      "F1-062"
+    ],
+    "status": "provisional"
+  }
+]

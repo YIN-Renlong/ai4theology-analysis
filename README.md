@@ -213,3 +213,12 @@ The script works through a temporary checkout and preserves the current local pr
 The bundled GSAP 3.14.2 files are distributed under the [GSAP Standard License](https://gsap.com/standard-license/). Their copyright and license notices are retained in the vendor files. GSAP’s terms apply to those files; this repository does not relicense them.
 
 Research and conception: **YIN Renlong**, Faculty of Theology and Religion, University of Oxford. Implementation and provisional analytical coding were developed with AI assistance.
+
+
+## AI and confession: three conversations, two articles
+
+The [AI and confession workspace](https://yin-renlong.github.io/ai4theology-analysis/ai-and-confession.html) adds a separate, continuous case page. It retains all 128 archive positions, computes on 89 curated substantive excerpts, and covers all 43 substantive sections of two articles with short translated passages. Private transcripts and complete private articles are not published.
+
+Linked views connect the three-thread record to theme/function counts, human/AI profiles, directional transitions, lexical and semantic recurrence, nearest-neighbour graphs, PCA, theological design proposals and article alignment. Each selected result exposes its source IDs, edited excerpts and provisional interpretation. This case extends the StuGPTViz-inspired workflow without replacing the earlier Development page.
+
+Run `python3 scripts/build_confession.py` to regenerate the page and public data. The build validates the curated records and the hash-bound local semantic cache, then writes reproducible JSON and CSV exports. Embeddings can be regenerated with `scripts/embed_confession.py`; all inference is local. See [the complete method and counting rules](docs/confession-method.md).

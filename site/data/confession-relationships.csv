@@ -1,0 +1,62 @@
+id,source,target,type,rationale,status
+R3-01,F3-001,F3-002,develops,The initial question about confession and protection becomes a distinction between experienced privacy and institutional confidentiality.,provisional
+R3-02,F3-002,F3-003,challenges,The human questions future efficacy after publicity and asks how continued dialogue could occur under model refusals.,provisional
+R3-03,F3-003,F3-004,qualifies,"The assistant rejects inferring intentional suppression from missing assistant replies, preserving uncertainty about the evidentiary gap.",provisional
+R3-04,F3-005,F3-006,qualifies,The assistant replaces the human’s apparent impossibility of continued engagement with an explanation that separates refusal from conversational rejection.,provisional
+R3-05,F3-007,F3-008,formalises,"The request for a deeper account leads to externalized interiority and the explicit separation of sin, crime, and prediction.",provisional
+R3-06,F3-008,F3-009,develops,"The human takes up the framework through questions about moral change, authority, evidence, and relevance beyond Catholic theology.",provisional
+R3-07,F3-009,F3-010,qualifies,The assistant distinguishes AI as an occasion for human conversion from AI as the agent of conversion.,provisional
+R3-08,F3-011,F3-012,formalises,"The human’s observation that text creates evidence becomes a distinction among thought, recorded expression, preparation, and action.",provisional
+R3-09,F3-012,F3-013,challenges,"The human questions a detection-centred response, asks about change and institutional responsibility, and rejects confidence that framing can prevent misinterpretation.",provisional
+R3-10,F3-013,F3-014,revises,The assistant revises the trolley analogy into a redesign problem and acknowledges that prose cannot eliminate publication consequences.,provisional
+R3-11,F3-015,F3-016,source_transfer,The human introduces the Penitentiary note; the assistant transfers its account of protected disclosure into a qualified analysis of AI intimacy.,provisional
+R3-12,F3-015,F3-016,qualifies,The assistant rejects an unsupported superiority claim about AI persuasion and again distinguishes absent replies from concealment.,provisional
+R3-13,F3-017,F3-018,formalises,The request to compare preventive pathways becomes a three-model comparison and an explicit statement that the net effect is unknown.,provisional
+R3-14,F3-018,F3-019,challenges,The human rejects the assistant’s “expendable” framing as an accusation inconsistent with the aim of protecting more people.,provisional
+R3-15,F3-019,F3-020,revises,The restored preface explicitly accepts the objection and identifies the accusation as the assistant’s own defensive framing.,provisional
+R3-16,F3-020,F3-021,challenges,The human presses the role-compression model with a concrete question about continuing engagement while reporting.,provisional
+R3-17,F3-021,F3-022,formalises,"The question about continuing and reporting becomes dual-track intervention, with conditions on purpose, disclosure, and accountability.",provisional
+R3-18,F3-023,F3-024,revises,The human’s objection to closure leads the assistant to qualify both the rescue claim and the moral legitimacy of continued engagement.,provisional
+R3-19,F3-025,F3-026,qualifies,The assistant limits the human’s inference that a case outcome settles the legitimacy of chat evidence and leaves the architecture question open.,provisional
+R3-20,F3-020,F3-028,returns_to,"After a retrieval request, the assistant consolidates the earlier role-separation model rather than presenting it as a new discovery.",provisional
+R1-01,F1-003,F1-004,formalises,The assistant names longitudinal or ecological safety after the human extends protection beyond the immediate event.,provisional
+R1-02,F1-007,F1-008,qualifies,"The assistant qualifies the human’s proposed causal link with an earlier failure and the suggestion of immediate action, while developing a protective handoff.",provisional
+R1-03,F1-009,F1-010,develops,The assistant responds to the request for Catholic examples by distinguishing confidential source limits and several intervention thresholds.,provisional
+R1-04,F1-011,F1-012,applies,"The assistant applies the human’s proposed transfer of the confessor’s invitation to voluntary disclosure to AI, with emergency qualifications.",provisional
+R1-05,F1-012,F1-013,challenges,The human challenges the assumption that conversion-oriented dialogue must require too much time and presses AI’s possible speed and responsibility.,provisional
+R1-06,F1-013,F1-014,revises,The assistant changes the criterion from elapsed time to evidence of reduced danger after the human’s objection.,provisional
+R1-07,F1-018,F1-019,challenges,The human disputes the categorical exclusion of AI from receiving confession and asks why practical capacities do not reopen the theological question.,provisional
+R1-08,F1-019,F1-020,revises,The assistant explicitly narrows its claim to present sacramental ministry and revises the claim about discerning contrition.,provisional
+R1-09,F1-021,F1-022,formalises,The assistant differentiates practical and canonical confessors and three possible orientations after the human foregrounds lived adoption.,provisional
+R1-10,F1-004,F1-041,returns_to,"The human returns to ecological safety through the feedback effects of public reporting, then adds the original distinction between identity linkage and moral address.",provisional
+R1-11,F1-041,F1-042,formalises,The assistant names institutional identifiability and moral addressability in response to the human’s parenthetical discovery; it also qualifies evasion and counterfactual-harm claims.,provisional
+R1-12,F1-042,F1-043,challenges,The human challenges prevalence-first caution and argues that technically foreseeable identity failure must shape the design.,provisional
+R1-13,F1-043,F1-044,revises,The assistant acknowledges the engineering objection and revises its earlier caution while retaining uncertainty about prevalence.,provisional
+R1-14,F1-041,F1-044,formalises,The H/A/R/C model formalises the human-originated insight that confession-like moral address can survive a broken account-to-person link.,provisional
+R1-15,F1-045,F1-046,applies,"The assistant answers the human’s request for biblical interpretation through warning, conversion and restitution, with a distinction between coverage and effectiveness.",provisional
+R1-16,F1-047,F1-048,formalises,"The assistant turns the human’s dual-function objection into forum integrity, an attribution–conversion matrix and a proposed separation of systems.",provisional
+R1-17,F1-048,F1-049,challenges,"The human rejects the proposed specialist pastoral product because intended users may not adopt it, making encounter probability central to design.",provisional
+R1-18,F1-049,F1-050,revises,"The assistant explicitly revises product-level separation into shared capability with separated purposes, data flows and institutional powers.",provisional
+R1-19,F1-022,F1-050,returns_to,The later design response returns to the earlier practical-adoption problem: pastoral capacity must reach the general-purpose systems people already use.,provisional
+R1-20,F1-018,F1-051,returns_to,"The human returns to the early conflict among non-recording, institutional access and reporting, now asking whether people can trust a threshold at all.",provisional
+R1-21,F1-050,F1-051,challenges,The human challenges whether the revised two-forum proposal will match users’ experience and asks about technical confidentiality.,provisional
+R1-22,F1-051,F1-052,formalises,The assistant names the threshold paradox and requires the confidentiality covenant to precede classification.,provisional
+R1-23,F1-052,F1-053,challenges,"The human accepts prior forum choice but asks how a penitent could know the promise is trustworthy, pressing beyond declaration.",provisional
+R1-24,F1-051,F1-054,source_transfer,"The human’s deletion essay, introduced in F1-051 and emphasized in F1-053, is transferred into the assistant’s engineering account of confidentiality and verifiable trust.",provisional
+R1-25,F1-053,F1-054,develops,"The assistant develops the human’s request for provider blindness into bounded architectures, attestation, version integrity and separated verification powers.",provisional
+R1-26,F1-056,F1-057,challenges,The human rejects duplication in the first standalone draft and redirects the new article to the former appendix’s identity-adaptation question.,provisional
+R1-27,F1-057,F1-058,revises,The assistant rewrites the article around the scope correction instead of repeating the earlier case-centred argument.,provisional
+R1-28,F1-044,F1-059,returns_to,The human asks the later article to restore the earlier mathematical identity-coverage model; the copied formulas are not counted as a new discovery.,provisional
+R1-29,F1-060,F1-061,challenges,"After broad but qualified approval, the human reopens the complete draft’s confidentiality categories using Catechism passages.",provisional
+R1-30,F1-061,F1-062,revises,"The assistant distinguishes the sacramental seal, extra-sacramental pastoral confidentiality and professional secrets; the record contains no later human assent.",provisional
+R2-001,F2-009,F2-010,formalises,The question about computational theology is answered through an explicit distinction between computation as a research method and computational systems as an object of theological inquiry.,provisional
+R2-002,F2-011,F2-012,formalises,The question about interdisciplinarity receives a criterion of integration together with a limit on equal disciplinary authority.,provisional
+R2-003,F2-014,F2-016,develops,The earlier warning about reputational vulnerability is explained through case-versus-system judgments and the asymmetry between immediate danger and uncertain future effects.,provisional
+R2-004,F2-016,F2-018,revises,"The reception problem becomes a proposed structural revision: move protection earlier and separate justification of an intervention from legitimacy of the larger system. This records a proposal, not verified completion.",provisional
+R2-005,F2-016,F2-019,develops,The human extends discussion of reputational vulnerability to a question about researchers and unexplored problems; the connection is interpretive and provisional.,provisional
+R2-006,F2-019,F2-020,formalises,The human’s research-process paradox receives a proposed second-order chilling mechanism and an explicit limit on what the individual experience can establish.,provisional
+R2-007,F2-020,F2-022,develops,"Following the human’s standalone-article proposal, the researcher-level chilling hypothesis becomes a research agenda that separates conceptual formulation from empirical testing.",provisional
+R2-008,F2-018,F2-026,qualifies,The later assessment preserves the structural revision while stating that clearer writing cannot remove deliberate distortion or every substantive controversy.,provisional
+R2-009,F2-018,F2-028,qualifies,"The later source response distinguishes sacramental secrecy from other confidences, qualifying the earlier drafting proposal’s broad language about confidentiality and serious threats.",provisional
+R2-010,F2-028,F1-061,returns_to,Proposed cross-thread link: the later human source comparison revisits the distinction between an absolute sacramental seal and exceptional disclosure of other secrets. The cross-thread ordering remains provisional.,provisional
+X01,F3-026,F1-001,source_transfer,"The first part of F3 is imported into F1 as the source conversation. This records an archive dependency, not an exact elapsed-time sequence.",provisional
