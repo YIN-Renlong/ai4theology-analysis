@@ -89,6 +89,9 @@ def build():
     template = (ROOT / 'site/confession-template.html').read_text(encoding='utf-8')
     if template.count('__CONFESSION_STATIC__') != 1:
         raise ValueError('Template requires exactly one static index placeholder.')
+    for stylesheet in ('confession.css', 'confession-development.css'):
+        version = hashlib.sha256((ROOT / 'site' / stylesheet).read_bytes()).hexdigest()[:12]
+        template = template.replace(f'href="{stylesheet}"', f'href="{stylesheet}?v={version}"')
     (ROOT / 'site/ai-and-confession.html').write_text(template.replace('__CONFESSION_STATIC__', static_index(messages, articles)), encoding='utf-8')
     rows = [{**m, 'functions': ';'.join(m['functions']), 'themes': ';'.join(m['themes'])} for m in messages]
     (out / 'confession-message-coding.csv').write_text(csv_text(['id','thread','position','speaker','phase','eligible','title','functions','themes','representation','review_status'], rows), encoding='utf-8')
