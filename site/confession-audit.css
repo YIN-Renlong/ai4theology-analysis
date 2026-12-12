@@ -1,0 +1,112 @@
+.audit-jump {
+  display: inline-flex;
+  gap: .8em;
+  align-items: baseline;
+  color: var(--human);
+  font: 600 13px var(--sans);
+}
+.audit-jump span { font-size: 17px }
+#evidence-checks { --audit-text: #495d5b; container-type: inline-size }
+#evidence-checks .figure-head { align-items: center; flex-wrap: wrap; gap: 12px }
+#evidence-checks .figure-note, #evidence-checks .section-head>p {
+  color: var(--audit-text);
+  font-size: 12px;
+}
+#evidence-checks .compact-control { min-width: 0; font-size: 10px }
+#evidence-checks .compact-control select { font-size: 12px; min-height: 36px; max-width: 100% }
+#evidence-checks h4 { font: 500 19px/1.2 var(--serif); margin: 22px 0 8px }
+#evidence-checks .source-button { min-height: 30px; font-size: 11px; margin-block: 2px }
+#evidence-checks details {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+  color: var(--audit-text);
+}
+#evidence-checks summary { cursor: pointer; font-weight: 600; color: var(--human) }
+#evidence-checks details[open] summary { margin-bottom: 10px }
+.audit-intro { margin-block: 18px; font-size: 14px; max-width: 76ch }
+.audit-bar {
+  display: grid;
+  grid-template-columns: 165px minmax(0,1fr) 52px 51px;
+  align-items: center;
+  gap: 12px;
+  margin-block: 10px;
+  font-size: 13px;
+}
+.audit-track {
+  display: block;
+  height: 17px;
+  background: repeating-linear-gradient(to right, transparent 0 calc(25% - 1px),var(--line) calc(25% - 1px) 25%),var(--wash);
+  border-left: 1px solid var(--human);
+}
+.audit-track i { height: 100%; display: block; background: var(--human) }
+.audit-alt .audit-track i { background: var(--assistant) }
+.audit-bar strong, .audit-pct { font: 13px var(--mono); text-align: right }
+.audit-bar strong { font-weight: 600 }
+.audit-pct { color: var(--audit-text) }
+.audit-reading {
+  padding: 12px 16px;
+  margin: 18px 0;
+  border-left: 3px solid var(--human);
+  background: #e7eee9;
+  font: 17px/1.45 var(--serif);
+}
+.audit-reading strong { color: var(--human) }
+#evidence-checks table { width: 100%; border-collapse: collapse; font: 13px/1.4 var(--sans); table-layout: fixed }
+#evidence-checks caption { text-align: left; font-size: 12px; color: var(--audit-text); padding-bottom: 6px }
+#evidence-checks th, #evidence-checks td {
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+  padding: 8px 6px;
+  font-weight: 400;
+}
+#evidence-checks thead th { font: 11px/1.4 var(--mono); color: var(--audit-text) }
+#evidence-checks th:first-child { width: 33%; padding-left: 0 }
+#evidence-checks .audit-coverage tr>*:last-child { width: 15%; text-align: right; padding-right: 0 }
+#evidence-checks .audit-coverage td:last-child { font-family: var(--mono) }
+#evidence-checks .audit-coverage tr:nth-child(4) { border-top: 2px solid var(--human) }
+.audit-fill { position: relative; display: block; text-align: center; background: #f0f0ea; padding: 6px 0 }
+.audit-fill i {
+  position: absolute;
+  inset: 0 auto 0 0;
+  background: #c5dcd6;
+  border-bottom: 3px solid var(--human);
+}
+.audit-fill b { position: relative; color: var(--ink); font: 600 13px var(--mono) }
+.audit-coverage td:nth-child(3) i { background: #efd9c6; border-color: var(--assistant) }
+.audit-extra { display: flex; gap: 4px 8px; flex-wrap: wrap; align-items: center; font-size: 12px }
+.audit-explorer { border-top: 1px solid var(--line); padding-top: 18px; margin-top: 18px }
+.audit-explorer select { width: fit-content; font-family: var(--mono) }
+.audit-ranks { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 9px; margin-block: 14px }
+.audit-ranks>div { display: grid; grid-template-rows: 1fr auto auto; padding: 12px; border: 1px solid var(--line); font-size: 12px; color: var(--audit-text) }
+.audit-ranks b { font: 30px/1.4 var(--serif); color: var(--ink) }
+.audit-ranks small { font: 11px/1.4 var(--mono) }
+.audit-ranks .audit-hit { background: var(--human); color: white; border-color: var(--human) }
+.audit-ranks .audit-hit b { color: inherit }
+.audit-rationale, .audit-endpoints, .audit-cases article { font-size: 13px }
+.audit-endpoints b { margin-left: 4px; font-weight: 600 }
+.audit-rationale { margin: 10px 0 0 }
+.audit-rationale button { margin-right: 5px }
+.audit-cases article { border-top: 1px solid var(--line); padding-bottom: 16px }
+.audit-cases article:last-child { padding-bottom: 0 }
+.audit-cases article p { max-width: 78ch; margin-bottom: 9px }
+#evidence-checks { scroll-margin-top: 0 }
+.audit-extra>span { min-width: 115px }
+@container (max-width: 575px) {
+  #evidence-checks .figure-card { margin-inline: 0 }
+  .audit-extra>span { width: 100% }
+  .audit-bar { grid-template-columns: 1fr auto auto; gap: 4px 10px; margin: 12px 0 }
+  .audit-track { grid-row: 2; grid-column: 1/-1; height: 12px }
+  .audit-ranks { gap: 4px }
+  .audit-ranks>div { padding: 7px; font-size: 11px }
+  .audit-ranks b { font-size: 23px }
+  #evidence-checks td, #evidence-checks th { padding: 7px 3px; font-size: 11px }
+  #evidence-checks thead th { font: 10px/1.25 var(--sans); overflow-wrap: anywhere }
+  #evidence-checks .audit-coverage tr>*:last-child { width: 17% }
+  .audit-fill b { font-size: 11px }
+  .audit-reading { font-size: 16px; padding: 10px }
+  .audit-explorer select { width: 100% }
+  #evidence-checks .control-row { flex-wrap: wrap }
+}
+@media print { #evidence-checks { container-type: normal } .audit-reading,.audit-ranks,.audit-bar,#evidence-checks tr { break-inside: avoid } }

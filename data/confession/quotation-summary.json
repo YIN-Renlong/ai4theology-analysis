@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "public_sha256": "1652f1b0c78970a80ef6d79d512da7408a598235a6e19cc00757f97d90fc7b50",
+  "F3_Saul": {
+    "raw": 7,
+    "edited": 1
+  },
+  "AI_to_human": {
+    "total": 37,
+    "challenge_total": 10,
+    "8": {
+      "raw": 28,
+      "edited": 1,
+      "challenges": 10,
+      "all_shared_runs_in_previous_message": 0,
+      "local_comparison": {
+        "n": 32,
+        "adjacent": 25,
+        "one_reply_earlier": 2
+      }
+    },
+    "12": {
+      "raw": 28,
+      "edited": 0,
+      "challenges": 10,
+      "all_shared_runs_in_previous_message": 0,
+      "local_comparison": {
+        "n": 32,
+        "adjacent": 25,
+        "one_reply_earlier": 1
+      }
+    },
+    "20": {
+      "raw": 27,
+      "edited": 0,
+      "challenges": 10,
+      "all_shared_runs_in_previous_message": 0,
+      "local_comparison": {
+        "n": 32,
+        "adjacent": 24,
+        "one_reply_earlier": 1
+      }
+    },
+    "30": {
+      "raw": 21,
+      "edited": 0,
+      "challenges": 6,
+      "all_shared_runs_in_previous_message": 0,
+      "local_comparison": {
+        "n": 32,
+        "adjacent": 19,
+        "one_reply_earlier": 1
+      }
+    }
+  },
+  "human_to_AI": {
+    "total": 42,
+    "challenge_total": 0,
+    "8": {
+      "raw": 8,
+      "edited": 0,
+      "challenges": 0,
+      "all_shared_runs_in_previous_message": 7,
+      "local_comparison": {
+        "n": 35,
+        "adjacent": 6,
+        "one_reply_earlier": 4
+      }
+    },
+    "12": {
+      "raw": 3,
+      "edited": 0,
+      "challenges": 0,
+      "all_shared_runs_in_previous_message": 3,
+      "local_comparison": {
+        "n": 35,
+        "adjacent": 3,
+        "one_reply_earlier": 1
+      }
+    },
+    "20": {
+      "raw": 3,
+      "edited": 0,
+      "challenges": 0,
+      "all_shared_runs_in_previous_message": 3,
+      "local_comparison": {
+        "n": 35,
+        "adjacent": 3,
+        "one_reply_earlier": 1
+      }
+    },
+    "30": {
+      "raw": 2,
+      "edited": 0,
+      "challenges": 0,
+      "all_shared_runs_in_previous_message": 2,
+      "local_comparison": {
+        "n": 35,
+        "adjacent": 2,
+        "one_reply_earlier": 1
+      }
+    }
+  }
+}

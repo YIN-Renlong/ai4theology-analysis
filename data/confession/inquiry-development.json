@@ -109,7 +109,7 @@
           "rationale": "The article retains the analogy as an affordance while distinguishing it from a corresponding covenant."
         }
       ],
-      "limits": "This records a documented contribution and subsequent use within the selected archive, not originality beyond it or independent confirmation of its truth."
+      "limits": "The comparison with confession already occurs in a supplied comment. The human selects it and asks about the consequences for future protection. The outcome remains an open question."
     },
     {
       "id": "C02",
@@ -407,7 +407,7 @@
       "source_ids": [
         "F3-013"
       ],
-      "proposition": "The human connects an already developing prevention-through-conversion question to the biblical Saul-to-Paul comparison and tests the problem through a trolley analogy.",
+      "proposition": "The human applies the earlier example of Saul and Paul to responsibility for preventing harm and tests the question through a trolley analogy.",
       "evidence": [
         {
           "source": "F3-013",
@@ -458,7 +458,7 @@
           "rationale": "The inquiry continues into active conversion-oriented safety and its responsibilities."
         }
       ],
-      "limits": "This extends a conversion question already present in F3-009 and F3-010; it is not coded as first invention of conversion. The proposed effectiveness remains untested."
+      "limits": "The full F3 record first mentions Saul and Paul in the assistant’s F3-008. The human takes up the comparison in F3-009 and develops it further in F3-013. The proposed preventive effect remains untested."
     },
     {
       "id": "C09",
@@ -755,7 +755,7 @@
           "rationale": "The article contrasts different information architectures rather than only different disclosure policies."
         }
       ],
-      "limits": "This records a documented contribution and subsequent use within the selected archive, not originality beyond it or independent confirmation of its truth."
+      "limits": "The assistant had already mentioned recording in F3-010. The human asks how the possibility of recording bears on the comparison between sacramental confession and AI text."
     },
     {
       "id": "C15",

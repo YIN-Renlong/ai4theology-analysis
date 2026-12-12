@@ -52,7 +52,7 @@
           "sources": [
             "F3-001"
           ],
-          "rationale": "The human explicitly compares the reported AI disclosure with a priest reporting information heard in confession. This introduces the analogy, not the later distinction between two forms of confidentiality."
+          "rationale": "The human selects a comparison already present in a supplied comment and asks what it implies for future protection. The assistant then distinguishes two forms of confidentiality."
         },
         {
           "kind": "introduce_relation",
@@ -444,7 +444,7 @@
       "id": "D07",
       "title": "Separate products or separated powers?",
       "strand": "design",
-      "before": "AI proposes a dedicated pastoral system with distinct purposes and disclosure rules.",
+      "before": "The assistant considers separate modes under one provider and recommends a dedicated pastoral product.",
       "after": "The human's adoption objection leads AI to relocate separation from products to purposes, data flows, authorities and forums while allowing shared model capability.",
       "source_ids": [
         "F1-047",
@@ -468,7 +468,7 @@
             "F1-048",
             "F1-050"
           ],
-          "rationale": "AI first specifies a dedicated pastoral arrangement and later develops an arrangement that shares model capability while separating institutional powers."
+          "rationale": "The assistant changes its recommendation after the objection and develops the option of shared model capability with separate institutional powers."
         },
         {
           "kind": "set_criterion",
@@ -732,7 +732,7 @@
       "id": "D11",
       "title": "Which confidentiality category permits an exception?",
       "strand": "trust",
-      "before": "The human asks about extreme-case exceptions and later compares passages about sacramental and professional secrecy while still entertaining an exception.",
+      "before": "The human asks about extreme cases. F1-061 quotes a distinction also found in F2-028 and still asks whether the seal admits an exception.",
       "after": "AI distinguishes the categories and applies the distinction to the promises an AI-mediated forum could make; subsequent human application is not recorded.",
       "source_ids": [
         "F2-027",

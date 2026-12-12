@@ -274,7 +274,7 @@
             "F1-033",
             "F1-034"
           ],
-          "alignment_rationale": "F3-010 separates permission to disclose from moral authority; F3-024 argues that knowledge does not confer unlimited authority. F1-033 requests a layered legitimacy model, and F1-034 supplies the expanded passage. The source list distinguishes conceptual antecedents from the later drafting formalisation.",
+          "alignment_rationale": "F3-010 separates permission to disclose from moral authority. F3-024 argues that knowledge does not confer unlimited authority. In F1-033 the human selects the layered treatment of legitimacy by reusing the assistant’s drafting instruction from F1-032. F1-034 develops the passage.",
           "status": "provisional",
           "themes": [
             "authority",
@@ -376,7 +376,7 @@
             "F3-025",
             "F3-026"
           ],
-          "alignment_rationale": "F3-023 asks whether confession may be recorded. F3-024 introduces the canonical recording provision and the anti-record/record-native comparison; F3-025 selects its importance and F3-026 develops it. The source chain supports the shift in comparison, while this exhibit does not independently adjudicate every technical implementation under canon law.",
+          "alignment_rationale": "The full reply at F3-010 already mentions the provision on recording confession. F3-023 asks how recording compares with digital text. F3-024 develops the contrast, F3-025 selects it for further attention and F3-026 elaborates it. The legal scope of the provision remains a separate question.",
           "status": "provisional",
           "themes": [
             "confession",
@@ -437,7 +437,7 @@
             "F1-033",
             "F1-034"
           ],
-          "alignment_rationale": "F3-010 connects non-reduction to conversion; F3-012 contrasts records and risk scores with repentance and new life. F1-033 requests the memory/conversion tension as a developed section and F1-034 supplies the expanded institutional treatment. The link combines conceptual development with visible drafting direction.",
+          "alignment_rationale": "F3-010 connects non-reduction to conversion. F3-012 contrasts records and risk scores with repentance and new life. In F1-033 the human reuses the assistant’s drafting instruction from F1-032 to request a section on memory and conversion. F1-034 expands the institutional argument.",
           "status": "provisional",
           "themes": [
             "conversion",
@@ -691,7 +691,7 @@
             "F1-049",
             "F1-050"
           ],
-          "alignment_rationale": "F1-048 considers separate institutional architectures. The user's adoption objection in F1-049 leads F1-050 to revise product separation into shared model capability with separated purposes, data and authority, while distinguishing universal safety from voluntarily chosen Catholic formation.",
+          "alignment_rationale": "F1-048 considers separate modes under one provider but recommends a specialist product. The human asks in F1-049 whether people would use it. F1-050 revises the recommendation and develops a shared interface with distinct purposes, data flows and authorities.",
           "status": "provisional",
           "themes": [
             "design",
@@ -712,7 +712,7 @@
             "F1-053",
             "F1-054"
           ],
-          "alignment_rationale": "F1-051 introduces the user's earlier deletion argument as relevant to confidentiality. F1-053 makes the trust question explicit and distinguishes engineering guarantees from declarations. F1-054 transfers the deletion framework to intelligibility, keys, verification and forum sovereignty.",
+          "alignment_rationale": "F1-018 already links confidentiality to architecture and independent audit. The human brings prior work on deletion into the inquiry in F1-051. After the assistant proposes a receipt in F1-052, the human asks in F1-053 what could warrant the penitent’s own trust. F1-054 develops the verification requirements.",
           "status": "provisional",
           "themes": [
             "design",

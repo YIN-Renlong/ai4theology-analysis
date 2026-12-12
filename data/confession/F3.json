@@ -22,7 +22,7 @@
     ],
     "rationale": "Introduces the reported threat case as a question about disclosure, the confessional analogy, and future protection; the request for verification is not coded as completed verification.",
     "review_status": "provisional",
-    "context_note": "Selected, grammar-corrected human wording; questions and uncertainty retained. The reported threat case is generalised; pasted news articles, comments, and personal identifiers are omitted. The opening request is excluded from analysis_text.",
+    "context_note": "Grammar and spelling edited. The reported case is generalised. A supplied comment already draws the comparison with confession. The human brings it into the inquiry and asks how disclosure might affect future behaviour and protection. Pasted material and personal identifiers are omitted.",
     "coding_audit": "The human connects the reported AI disclosure case with the priest-confession problem and its implications for future protection. The interrogative form does not erase the cross-domain connection."
   },
   {
@@ -208,7 +208,7 @@
     ],
     "rationale": "Names externalized interiority and distinguishes moral culpability, legal culpability, and risk prediction without collapsing them into one classification.",
     "review_status": "provisional",
-    "context_note": "Selected historical assistant wording; its claims and interpretations are not independently verified by this edition. […] marks omissions between selected passages.",
+    "context_note": "Selected historical assistant wording; its claims and interpretations are not independently verified by this edition. […] marks omissions between selected passages. In a passage outside this excerpt, the assistant makes the first recorded reference in F3 to Saul and Paul.",
     "coding_audit": "The assistant explicitly selects three domains for the analysis—moral theology, criminal law and threat assessment—and insists that their questions remain separate."
   },
   {
@@ -238,7 +238,7 @@
     ],
     "rationale": "Accepts the conceptual direction while asking unresolved questions about conversion, the limits of inference and authority, broader applicability, and publication.",
     "review_status": "provisional",
-    "context_note": "Selected, grammar-corrected human wording; questions and uncertainty retained. […] marks omissions between selected passages. The reported threat case is generalised. Copied assistant formulations, source quotations, and instructions are excluded from analysis_text; the historical questions are not findings.",
+    "context_note": "Grammar and spelling edited. The human takes up the example of Saul and Paul from F3-008 and asks what part AI could play in conversion. The excerpt omits the quoted material. The reported case is generalised. […] marks omissions.",
     "coding_audit": "The human explicitly separates intention from action and a prediction of conduct from the being of a person. The original authored questions confirm these contrasts were not copied assistant wording."
   },
   {
@@ -269,7 +269,7 @@
     ],
     "rationale": "Qualifies AI conversion as instrumental support for a person's free response, then extends the question into a wider principle of personhood.",
     "review_status": "provisional",
-    "context_note": "Selected historical assistant wording; its claims and interpretations are not independently verified by this edition. […] marks omissions between selected passages.",
+    "context_note": "Selected historical assistant wording; its claims and interpretations are not independently verified by this edition. […] marks omissions between selected passages. An omitted passage already mentions the canonical provision on recording confession. F3-023 and F3-024 develop its relevance to digital text.",
     "coding_audit": "The assistant distinguishes instrumental support from the person's free conversion and explicitly changes the inquiry from detecting dangerous persons to designing conditions that may help a person turn away from harm."
   },
   {
@@ -356,7 +356,7 @@
       "authority",
       "inquiry"
     ],
-    "rationale": "Proposes prevention through change rather than detection alone, tests the trolley analogy, distinguishes personal and distributed confidentiality, and rejects reassurance that careful wording controls reception.",
+    "rationale": "Applies the earlier example of Saul and Paul to responsibility for preventing harm, tests the trolley analogy, distinguishes personal and distributed confidentiality, and questions whether careful wording can control reception.",
     "review_status": "provisional",
     "context_note": "Selected, grammar-corrected human wording; questions and uncertainty retained. […] marks omissions between selected passages. The reported threat case is generalised. The larger preventive benefit is explicitly speculative; no comparative outcome is established.",
     "coding_audit": "The human distinguishes disclosure to a particular priest from distributed access to an AI conversation and proposes prevention through moral change as an approach to examine. Both occur in the authored span, not in copied quotations."
@@ -633,7 +633,7 @@
       "authority",
       "protection"
     ],
-    "rationale": "Demands counterfactual precision about rescue, asks for the basis of dual duties, introduces recordability, and resists premature closure on legitimacy.",
+    "rationale": "Questions what would have happened without intervention, asks for the basis of dual duties, compares recording confession with digital text, and leaves the question of legitimacy open.",
     "review_status": "provisional",
     "context_note": "Selected, grammar-corrected human wording; questions and uncertainty retained. […] marks omissions between selected passages. The reported threat case is generalised. The appearance example is the human’s hypothetical concern, not evidence of company policy. Copied assistant formulations are excluded.",
     "coding_audit": "The human contrasts sacramental recording with the automatically evidentiary AI text and explicitly reports not having recognised the multiple institutional dimensions before. The reflection is a recorded self-report, not proof of learning."

@@ -480,7 +480,7 @@
     ],
     "rationale": "Distinguishes processing from retention and treats confidentiality as an architectural claim while making a categorical sacramental claim later challenged.",
     "review_status": "provisional",
-    "context_note": "Selected passages. The opening assertion and the claim about discerning contrition are preserved because F1-019 challenges them and F1-020 corrects their scope; they are not endorsed as the final position.",
+    "context_note": "Selected passages. The opening assertion and the claim about discerning contrition are preserved because F1-019 challenges them and F1-020 corrects their scope; they are not endorsed as the final position. The full reply already connects confidentiality with architectural constraints and independent audit.",
     "coding_audit": "The assistant explicitly formulates an incompatibility among confidentiality, provider observability and provider-initiated reporting."
   },
   {
@@ -853,7 +853,7 @@
     ],
     "rationale": "Records the editorial action in sequence; excluded from lexical analysis because it is a draft, repeated writing instruction, or private-context summary.",
     "review_status": "provisional",
-    "context_note": "Repeated prompt omitted."
+    "context_note": "The human reuses a drafting instruction from F1-032. This records an editorial choice. The repeated wording is omitted."
   },
   {
     "id": "F1-034",
@@ -1245,7 +1245,7 @@
     ],
     "rationale": "The assistant formalises purpose conflict and proposes separation, while recognising that reporting and moral engagement reach different cases.",
     "review_status": "provisional",
-    "context_note": "Selected passages introduce forum integrity and the proposed separate-system direction. The complete reply also treats co-produced evidence, public trust, an attribution–conversion matrix, monitored modes, separate systems and a voluntary outward handoff. The specialist-product proposal is challenged in F1-049 and revised in F1-050.",
+    "context_note": "The full reply considers separate modes under one provider but recommends a specialist pastoral product. F1-049 challenges that recommendation on grounds of likely uptake. F1-050 develops the shared interface option in response.",
     "coding_audit": "The assistant makes legitimate transfer conditional on authorisation or a truthfully qualified original forum and limits claims of imposed repentance."
   },
   {
@@ -1274,7 +1274,7 @@
     ],
     "rationale": "The human identifies likely uptake as a condition of preventive value and rejects the assistant’s product-level separation.",
     "review_status": "provisional",
-    "context_note": "The long quotation of F1-048 is omitted from analytical text. This is the human’s adoption objection and request for revision; it precedes the assistant’s integration proposal.",
+    "context_note": "The quotation from F1-048 is omitted. The human asks who would use a separate product. The objection changes which arrangement the assistant recommends in F1-050.",
     "coding_audit": "The human poses substantive questions about design purposes and the responsibilities of mainstream systems, in addition to the adoption objection."
   },
   {
@@ -1393,7 +1393,7 @@
     ],
     "rationale": "The human sharpens the source transfer from deletion to technically supported trust and redirects the appendix into a standalone inquiry.",
     "review_status": "provisional",
-    "context_note": "Quoted assistant sentence omitted. The case is generalized; the request is to change the article’s scope and use engineering evidence for trust, not an instruction to invent documented incidents.",
+    "context_note": "The quoted assistant sentence is omitted and the case is generalised. F1-052 has already proposed a confidentiality receipt. The human now asks what would warrant the penitent’s own trust and makes verification the focus of a separate article.",
     "coding_audit": "The human asks how confidentiality can be trusted and explicitly separates provider inability to inspect from a provider promise not to inspect."
   },
   {
@@ -1594,7 +1594,7 @@
     ],
     "rationale": "The human reopens the confidentiality categories and asks for source-sensitive revision rather than closing the inquiry.",
     "review_status": "provisional",
-    "context_note": "Long quotations of the draft, Catechism §§2490–2491, and an Italian proposed formulation are omitted from analysis. The human requests a correction using sources; the opening approval is qualified and does not constitute assent to the final assistant correction."
+    "context_note": "The excerpt omits draft passages, Catechism §§2490–2491 and an Italian formulation also present in F2-028. The human asks for a correction. The record leaves open whether the human could subsequently apply the distinction independently."
   },
   {
     "id": "F1-062",

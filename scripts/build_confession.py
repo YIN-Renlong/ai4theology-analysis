@@ -13,6 +13,8 @@ from analyze_confession import build_analysis
 from confession_development import build_development_evidence
 from confession_contributions import build_contribution_analysis
 from confession_inquiry import build_inquiry_analysis
+from confession_retrieval import build_retrieval
+from confession_reuse import validate_reuse
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -72,6 +74,10 @@ def build():
     paths.extend([inquiry_path, question_paths_path])
     result['inquiry_analysis'] = build_inquiry_analysis(
         load(inquiry_path), load(question_paths_path), result['messages'], result['articles'])
+    result['retrieval_audit'] = build_retrieval(result)
+    reuse_path = source / 'quotation-summary.json'
+    paths.append(reuse_path)
+    result['reuse'] = validate_reuse(load(reuse_path), result['messages'], result['relationships'])
     thread_labels = {
         'F3': 'Confession, disclosure and institutional roles',
         'F1': 'Conversion, architecture and trust',
@@ -83,7 +89,7 @@ def build():
         'inputs': {str(path.relative_to(ROOT)): hashlib.sha256(path.read_bytes()).hexdigest() for path in paths},
         'scope': 'Three preserved threads; local message order, with documented cross-thread dependencies. No global clock-time order is asserted.',
         'text_policy': 'Human excerpts are lightly edited for grammar while preserving meaning and uncertainty. Selected assistant excerpts and translated article passages are labelled. Private raw exports are not included.',
-        'analysis_policy': 'Calculations use selected analysis_text spans. Copied quotations, full drafts, saved templates and routine editorial summaries are excluded from the numerical text corpus. Coverage and eligibility remain inspectable.',
+        'analysis_policy': 'Similarity uses selected analysis_text spans, excluding copied quotations, full drafts, saved templates and routine editorial summaries. The wording comparison uses separate aggregate counts computed offline on original messages and on the selected spans.',
         'coding_policy': codebook['coding_status'],
         'adaptation': 'StuGPTViz motivates linked coding, pattern exploration and source inspection. The theological theme codebook, cross-thread recurrence, design mapping and article-alignment audit are adaptations for this case.',
         'reference': {'title': 'StuGPTViz: A Visual Analytics Approach to Understand Student–ChatGPT Interactions', 'url': 'https://doi.org/10.1109/TVCG.2024.3456363'},
@@ -94,10 +100,10 @@ def build():
     template = (ROOT / 'site/confession-template.html').read_text(encoding='utf-8')
     if template.count('__CONFESSION_STATIC__') != 1:
         raise ValueError('Template requires exactly one static index placeholder.')
-    for stylesheet in ('confession.css', 'confession-development.css', 'confession-inquiry.css'):
+    for stylesheet in ('confession.css', 'confession-development.css', 'confession-inquiry.css', 'confession-audit.css'):
         version = hashlib.sha256((ROOT / 'site' / stylesheet).read_bytes()).hexdigest()[:12]
         template = template.replace(f'href="{stylesheet}"', f'href="{stylesheet}?v={version}"')
-    for script in ('confession.js', 'confession-development.js', 'confession-inquiry.js'):
+    for script in ('confession.js', 'confession-development.js', 'confession-inquiry.js', 'confession-audit.js'):
         version = hashlib.sha256((ROOT / 'site' / script).read_bytes()).hexdigest()[:12]
         template = template.replace(f'src="{script}"', f'src="{script}?v={version}"')
     data_version = hashlib.sha256((out / 'confession-analysis.json').read_bytes()).hexdigest()[:12]
@@ -106,6 +112,13 @@ def build():
     rows = [{**m, 'functions': ';'.join(m['functions']), 'themes': ';'.join(m['themes'])} for m in messages]
     (out / 'confession-message-coding.csv').write_text(csv_text(['id','thread','position','speaker','phase','eligible','title','functions','themes','representation','review_status'], rows), encoding='utf-8')
     (out / 'confession-relationships.csv').write_text(csv_text(['id','source','target','type','rationale','status'], result['relationships']), encoding='utf-8')
+    audit = result['retrieval_audit']
+    (out / 'confession-retrieval.csv').write_text(csv_text(
+        ['metric', 'scope', 'k', 'all_pairs', 'same_speaker', 'matched_eligible', 'eligible_pairs',
+         'matched_local', 'eligible_local_cross_role', 'challenge_hits', 'local_challenges',
+         'adjacent_candidates', 'adjacent_covered', 'adjacent_challenges', 'candidates_with_adjacency',
+         'matched_local_with_adjacency', 'challenge_hits_with_adjacency'],
+        [{**audit['corpus'], **r} for r in audit['retrieval']]), encoding='utf-8')
     (out / 'confession-role-profiles.csv').write_text(csv_text(['id','label','human_count','human_total','assistant_count','assistant_total','total','total_eligible'], result['stats']['functions']), encoding='utf-8')
     development = result['development_analysis']
     ledger_rows = [{'development': row['id'], 'title': row['title'], 'strand': row['strand'],

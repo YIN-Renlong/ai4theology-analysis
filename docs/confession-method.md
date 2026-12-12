@@ -97,9 +97,35 @@ These additions extend the linked inspection approach with a case-specific annot
 
 The computational layer makes evidence and patterns inspectable. A theological and pedagogical interpretation must still justify its criteria: e.g. whether a correction demonstrates discernment, whether a design protects agency, whether an article truthfully represents the process, or whether a learner can apply a distinction. Counts are not virtue scores, and fluent AI prose is not evidence of the human's understanding. Conversely, an explicit human objection, later application or source correction can provide situated evidence worth interpreting.
 
+## Evidence checks
+
+[Open the interactive checks](https://yin-renlong.github.io/ai4theology-analysis/ai-and-confession.html#evidence-checks). They refer to the full case regardless of filters elsewhere on the page. The working question is what becomes visible, or disappears, when the same inquiry is examined through different representations.
+
+### Repeated wording and editorial selection
+
+For each pair of consecutive eligible turns from different speakers, we ask whether the two messages have at least one identical sequence of 8, 12, 20 or 30 tokens. We count each pair once per threshold, by direction. We apply the same test to the originals and to the selected analysis spans. The detector removes URLs, normalises Unicode (NFKC), lowercases and extracts runs matching `[a-zà-ÿ0-9]+`. This is a check on English and Italian wording. It does not cover Chinese text. Punctuation splits words. A match can reflect quotation, shared source material or a repeated instruction.
+
+The matched comparison holds the reply fixed and substitutes the earlier message from the same speaker two positions before the immediate source. Both sources must be eligible and in the same thread. These overlapping observations describe proximity in the archive. They cannot establish causation. A separate reverse-direction check asks whether every shared run also appears in the message immediately before the source, even if that earlier message was editorial. A case-insensitive whole-word check for “Saul” counts eligible F3 messages containing the name in each representation.
+
+Only the aggregate file `data/confession/quotation-summary.json` enters the public build. It contains counts, a schema version and a digest of **public inputs**. The build checks the schema, denominators, edited-text matches and public digest. Reproducing the original-text counts requires authorised local access to the three private exports. A researcher with those exports can run `python3 scripts/confession_reuse.py --sources /path/to/exports` outside the web server's document root, then rebuild. Keep the exports outside the repository. Public source notes describe relevant context where a selected passage omits it.
+
+### Retrieval against provisional annotations
+
+The register has 61 labels on 60 distinct unordered pairs. Five have at least one ineligible endpoint. Of the remaining 55, 47 cross speakers in a single thread, and 10 of those are coded as challenges. Selected examples retain the recorded direction. Multiple labels on a pair remain accessible in the inspector.
+
+`scripts/confession_retrieval.py` ranks neighbours from both cosine matrices before consulting the annotations. For each eligible message the candidate pool is either unrestricted, restricted to the other speaker, or restricted to the other speaker in the same thread. Undefined vectors are skipped, and matrix order breaks ties. A pair is found if its better directional rank is at most k (2, 3 or 5). The unrestricted union is checked against the existing network. The consecutive-turn baseline uses a local position difference of one, with no bridging of excluded turns. The combined rule takes a set union. The CSV records counts for all settings. The column `matched_eligible` is only populated for unrestricted searches. `matched_local` and `challenge_hits` always use the fixed within-thread targets.
+
+The candidate total indicates required review effort. Unlabelled pairs have unknown relevance. The annotations often concern direct responses, so this comparison favours adjacency and cannot independently validate a search technique. The projection check separately compares top-three neighbours in the original and two-dimensional spaces. Projected distances never determine the retrieval results.
+
+### From attribution to pedagogical questions
+
+For F1, the summary counts four existing codes in three consecutive groups of seven eligible human messages. Discussion topic, excerpt length and selection can all change what an observer sees. Persistence and expressions of interest are distinct from the researcher’s retrospective experience of enthusiasm. Section coverage asks whether a section links to both roles, once with every source and once with eligible excerpts only. A drafting instruction can establish an editorial decision without establishing the origin of the argument.
+
+Source notes distinguish the introduction of a biblical example, its later application, the naming of a distinction, the revision of a recommendation and a request to verify a claim. The questions about prudence, truthfulness and independent application invite close reading of these moves. No code or count assigns virtue or establishes independent mastery.
+
 ## Reproduction
 
-Run `python3 scripts/build_confession.py` after the curated inputs are present. The public build needs only Python's standard library and the committed embedding cache. It writes the page, complete computed JSON, message-coding CSV, relationship CSV, role-profile CSV, argument-contribution ledger CSV, question-development CSV, direction-and-uptake CSV and question-path CSV. GitHub Pages runs the same build and tests.
+Run `python3 scripts/build_confession.py` after the curated inputs are present. The public build needs only Python's standard library and the committed embedding cache. It writes the page, complete computed JSON, message-coding CSV, relationship CSV, role-profile CSV, argument-contribution ledger CSV, question-development CSV, direction-and-uptake CSV, question-path CSV and retrieval-check CSV. GitHub Pages runs the same build and tests.
 
 To regenerate embeddings, use a separate environment with NumPy, ONNX Runtime 1.23.2 and tokenizers 0.22.1, then run:
 
