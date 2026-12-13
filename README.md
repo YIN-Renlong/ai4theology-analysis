@@ -221,4 +221,6 @@ The [AI and confession workspace](https://yin-renlong.github.io/ai4theology-anal
 
 Linked views connect the three-thread record to theme/function counts, human/AI profiles, directional transitions, lexical and semantic recurrence, nearest-neighbour graphs, PCA, theological design proposals and article alignment. Each selected result exposes its source IDs, edited excerpts and provisional interpretation. This case extends the StuGPTViz-inspired workflow without replacing the earlier Development page.
 
+The [interaction dynamics panel](https://yin-renlong.github.io/ai4theology-analysis/ai-and-confession.html#interaction-dynamics) compares conditional reply rates, phi coefficients and differences in percentage points for both directions. Inspect individual pairs, then follow two annotated relationships through three messages to selected article passages. The comparisons describe one researcher’s exchanges.
+
 Run `python3 scripts/build_confession.py` to regenerate the page and public data. The build validates the curated records and the hash-bound local semantic cache, then writes reproducible JSON and CSV exports. Embeddings can be regenerated with `scripts/embed_confession.py`; all inference is local. See [the complete method and counting rules](docs/confession-method.md).

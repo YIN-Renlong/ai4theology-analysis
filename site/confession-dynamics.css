@@ -1,0 +1,79 @@
+/* Comparisons keep a local scope, independent of the transcript filters. */
+#interaction-dynamics { scroll-margin-top: 0 }
+.dx-note { padding: 12px 16px; background: #e8efea; border-left: 3px solid var(--human); font: 16px/1.45 var(--serif); margin-bottom: 16px }
+.dx-note .source-button { background: var(--panel); margin: 9px 4px 0 0; min-height: 30px; font: 11px/1.35 var(--mono); text-align: left }
+.dx-note .source-button:hover { border-color: var(--human) }
+.hero-copy .audit-jump { margin-right: 18px }
+#dynamics-comparison, #dynamics-pathways { container-type: inline-size; scroll-margin-top: 0 }
+#interaction-dynamics .section-head>p, #dynamics-comparison .figure-note { color: #495d5b; font-size: 12px }
+#dynamics-comparison .figure-head { align-items: center; flex-wrap: wrap; gap: 10px }
+#dynamics-comparison .compact-control { font-size: 10px; min-width: 0 }
+#dynamics-comparison select { font-size: 13px; min-width: 0 }
+#dynamics-comparison .quiet-button { font-size: 12px; color: var(--human) }
+.dx-controls { display: grid; grid-template-columns: 1.3fr 1fr 1fr 1fr; gap: 12px }
+.dx-section { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 20px; align-items: center; margin: 26px 0 8px }
+.dx-bars h4 { font: 21px/1.35 var(--serif); margin: 0 0 10px }
+.dx-rate { display: grid; align-items: center; gap: 10px; width: 100%; min-height: 36px;
+  padding: 4px 0; border: 0; background: transparent; font: 13px var(--sans); text-align: left;
+  grid-template-columns: 147px minmax(0,1fr) 58px 49px }
+.dx-rate:not(:disabled):hover { background: var(--wash) }
+.dx-rate:disabled { cursor: default; color: var(--muted) }
+.dx-track { background: repeating-linear-gradient(90deg,transparent 0 calc(25% - 1px),#cfd7cc calc(25% - 1px) 25%),#e9ebe3; height: 20px }
+.dx-track i { display: block; background: var(--human); height: 100% }
+.dx-rate[data-rate="cd"] i { background: #819b9a }
+.dx-rate .dx-count, .dx-rate b { font: 13px var(--mono); text-align: right; white-space: nowrap }
+.dx-rate b { font-weight: 700 }
+.dx-scores { border-left: 1px solid var(--line); padding-left: 20px; display: grid; gap: 12px; min-width: 155px }
+.dx-scores span { font: 11px var(--mono); color: #425b5d; display: block; margin-bottom: 3px }
+.dx-scores strong { font: 28px/1.05 var(--serif); color: var(--human); font-variant-numeric: tabular-nums }
+#dynamics-comparison .dx-caption { margin: 16px 0 }
+.dx-caution { border-left: 3px solid var(--accent); padding: 8px 14px; background: #f7eee3; font-size: 13px }
+#dynamics-comparison details { padding: 12px 0; border-top: 1px solid var(--line); font-size: 13px; color: #374f50 }
+#dynamics-comparison summary { cursor: pointer; color: var(--human); font-weight: 600 }
+#dynamics-comparison details[open] summary { margin-bottom: 12px }
+.dx-group { padding: 8px 0 }
+.dx-group h4 { font-size: 12px; margin: 0 0 5px }
+.dx-group h4 b { color: var(--accent); margin-left: 6px; font-family: var(--mono) }
+.dx-group .source-button, .dx-inspect .source-button { margin: 2px 4px 2px 0; min-height: 30px; font-size: 11px }
+.dx-group:focus-within { background: var(--wash) }
+.dx-inspect h3 { margin: 8px 0 }
+.dx-matrix-title { padding-top: 22px; margin-top: 4px; border-top: 1px solid var(--line) }
+.dx-scale { display: flex; gap: 10px; align-items: center; font: 11px var(--mono); color: #425b5d }
+.dx-scale i { width: min(38%, 210px); height: 10px }
+.dx-scale span { margin-left: auto }
+.dx-scroll { overflow-x: auto; scrollbar-width: thin; padding-bottom: 5px; overscroll-behavior-x: contain }
+.dx-grid { table-layout: fixed; width: 100%; min-width: 610px; border-spacing: 3px; font: 12px var(--sans) }
+.dx-grid td, .dx-grid th { padding: 0; vertical-align: bottom }
+.dx-grid thead td, .dx-grid tbody th { width: 111px; font-size: 12px; text-align: left; position: sticky; left: 0; z-index: 1; background: var(--panel) }
+.dx-grid th { font-weight: 400 }
+.dx-grid thead td { padding: 0 0 7px; font: 11px/1.7 var(--mono); color: #425b5d }
+.dx-grid thead th span { writing-mode: vertical-rl; transform: rotate(180deg); padding: 5px 0 }
+.dx-grid tbody th { vertical-align: middle }
+.dx-grid button { width: 100%; height: 37px; display: block; border: 0; padding: 0; font: 12px var(--mono);
+  background: repeating-linear-gradient(-45deg,#f6f4f0,#f6f4f0 3px,#e2e4dc 3px,#e2e4dc 4px); color: #5a6969 }
+.dx-grid button[aria-pressed=true] { outline: 2px solid var(--ink); outline-offset: 1px; font-weight: bold }
+.dx-grid button:focus-visible, .dx-grid button:hover { box-shadow: inset 0 0 0 2px #fff; outline: 2px solid var(--accent); outline-offset: 0 }
+.dx-grid tr:has([aria-pressed=true]) th { font-weight: 700; color: var(--human) }
+.dx-focus { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; align-items: center; margin-top: 8px; padding: 12px; background: #e6eeea; font-size: 13px; color: #1a4144 }
+.dx-focus span { flex: 1 1 310px; font: 12px/1.7 var(--mono) }
+.dx-focus a { font-weight: 600 }
+@container (max-width: 740px) {
+  .dx-controls { grid-template-columns: repeat(2,minmax(0,1fr)) }
+  .dx-section { grid-template-columns: 1fr; gap: 15px }
+  .dx-scores { grid-template-columns: 1fr 1fr; border-left: 0; border-top: 1px solid var(--line); padding: 12px 0 0 }
+  .dx-scores>div { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px }
+  .dx-scores strong { font-size: 25px }
+}
+@container (max-width: 475px) {
+  .dx-controls { gap: 10px 8px }
+  #dynamics-comparison select { font-size: 12px }
+  .dx-rate { grid-template-columns: 1fr auto auto; gap: 5px 12px; font-size: 12px; padding: 7px 0 }
+  .dx-track { grid-row: 2; grid-column: 1/-1; height: 15px }
+  .dx-scores span { font-size: 10px; width: 100% }
+  .dx-grid thead td, .dx-grid tbody th { width: 91px; font-size: 11px }
+  .dx-section { margin-top: 20px }
+}
+@media print {
+  .dx-grid { min-width: 0 }
+  .dx-grid button { print-color-adjust: exact; font-size: 9px }
+}

@@ -27,6 +27,39 @@ The 11 interaction functions and 10 theological themes are defined in `data/conf
 - **Relationship graph:** directed, explicitly annotated relationships such as challenge, qualification, revision and source transfer. Its connections are interpretations with cited endpoints, distinct from automatically retrieved similarities.
 - **Theology-to-design map:** selected theological concerns are connected to normative principles, proposed arrangements, and their source exchanges. These are interpretive design arguments, not measured effects or validated security claims.
 
+## Interaction dynamics
+
+[Compare replies and trace linked arguments](https://yin-renlong.github.io/ai4theology-analysis/ai-and-confession.html#interaction-dynamics). This section keeps the original transition counts and adds a comparison group. The reply chart and matrix share local controls. The pathway chart has its own thread selector. The transcript filters leave both analyses unchanged.
+
+### Comparing replies
+
+The unit is one immediately consecutive, eligible pair in a single thread, with a change of speaker. The original transition table supplies the 42 human → AI and 37 AI → human pairs. For every combination of an opening function X and a response function Y, the calculation counts each pair once in this table.
+
+| Opening turn | Y in reply | Y absent from reply |
+| --- | ---: | ---: |
+| X present | a | b |
+| X absent | c | d |
+
+The bars show `a/(a+b)` and `c/(c+d)`. Their difference, multiplied by 100, gives the gap in percentage points. The binary correlation is `φ = (ad−bc) / √((a+b)(c+d)(a+c)(b+d))`. With two binary variables the average tied ranks are positive linear transformations of the original indicators, so Spearman’s ρ equals φ whenever both variables vary. A constant response leaves φ undefined even if both rates are zero or both are one. A missing opening group also makes the difference undefined. Undefined values appear as dashes, JSON nulls and empty CSV fields. The heatmap uses a common diverging scale with saturation proportional to the square root of the absolute value. A small-count notice appears if any nonzero marginal total is below five. This is a reading aid, with no test of significance.
+
+For the default comparison the four counts are 10, 9, 5 and 18. An AI reply carries the revision code in 10/19 pairs after a human objection and 5/23 other pairs. The difference is +30.9 percentage points, with φ = +0.321. The pooled counts weight each pair equally. F2 contains no eligible human objection immediately followed by an eligible AI response, so it contributes only to the second pooled group. Compare the individual threads to check how the mix of topics and tasks affects the pattern.
+
+A code describes a message. A directed relationship describes how one contribution responds to another. Seven of the ten objection–revision pairs also have a directed `revises` annotation. Two others have a `formalises` link and one has a `qualifies` link. Even among the seven, F1-049 → F1-050 concerns reconsideration of a design, while F1-061 → F1-062 concerns a possible misunderstanding about types of confidentiality. The latter exchange ends before the researcher demonstrates whether they can apply the correction.
+
+### Following the argument
+
+A pathway joins two directed annotations A → B and B → C. All three messages must be eligible and in strictly increasing order within one thread. The messages may span intervening turns and may include consecutive contributions by the same speaker. Each ordered pair of link IDs contributes one path. The 36 paths include 21 consecutive triples and 15 with intervening positions. The 20 patterns group paths by the two relationship types in order. Six paths have a challenge link followed by a revision link. This is a narrower question than whether two consecutive messages carry the objection and revision codes.
+
+A pathway shows article links only when a message in it is an explicit source of a contribution in the existing proposition register. The linked section concerns that proposition, and the reader still needs to assess how far the published formulation reflects the earlier reasoning. No path count assigns authorship.
+
+[Favero et al. (2026), *Thinking Is Not Writing*](https://arxiv.org/abs/2611.07792v1), Fig. 10 and Table 2, distinguish interaction sequences from participant-level correlations with essay-score change. This case adapts the sequential comparison. These are overlapping exchanges from one researcher, with provisional multi-label coding, many exploratory comparisons and no independent measure of learning gain. The display gives no p-values, causal estimates or scores for theological formation.
+
+The reproducible calculations are in [confession_dynamics.py](../scripts/confession_dynamics.py). Each download covers the full scope regardless of current controls.
+
+- [Adjacent pairs](../site/data/confession-pairs.csv) lists the message IDs and any corresponding directed link IDs. Direction names the first speaker.
+- [Associations](../site/data/confession-associations.csv) contains 11 × 11 comparisons for each direction across each of three threads and their pooled counts. Source and target are code IDs. Delta is a fraction before conversion to percentage points.
+- [Pathways](../site/data/confession-pathways.csv) records the three messages, the links and their types.
+
 ## Lexical and semantic retrieval
 
 The build computes TF–IDF cosine similarity from eligible `analysis_text` spans. The model, tokenisation, weighting and supported values are exported with the results. A separate locally generated cache uses the pinned `sentence-transformers/all-MiniLM-L6-v2` revision `1110a243fdf4706b3f48f1d95db1a4f5529b4d41`. Model file checksums and input hashes are verified; a stale cache fails the build. No text is sent to an external inference service.
@@ -125,7 +158,7 @@ Source notes distinguish the introduction of a biblical example, its later appli
 
 ## Reproduction
 
-Run `python3 scripts/build_confession.py` after the curated inputs are present. The public build needs only Python's standard library and the committed embedding cache. It writes the page, complete computed JSON, message-coding CSV, relationship CSV, role-profile CSV, argument-contribution ledger CSV, question-development CSV, direction-and-uptake CSV, question-path CSV and retrieval-check CSV. GitHub Pages runs the same build and tests.
+Run `python3 scripts/build_confession.py` after the curated inputs are present. The public build needs only Python's standard library and the committed embedding cache. It writes the page, complete computed JSON, message-coding CSV, relationship CSV, role-profile CSV, argument-contribution ledger CSV, question-development CSV, direction-and-uptake CSV, question-path CSV, retrieval-check CSV, adjacent-pair CSV, association CSV and linked-pathway CSV. GitHub Pages runs the same build and tests.
 
 To regenerate embeddings, use a separate environment with NumPy, ONNX Runtime 1.23.2 and tokenizers 0.22.1, then run:
 

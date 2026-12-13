@@ -14,6 +14,7 @@ from confession_development import build_development_evidence
 from confession_contributions import build_contribution_analysis
 from confession_inquiry import build_inquiry_analysis
 from confession_retrieval import build_retrieval
+from confession_dynamics import build_dynamics
 from confession_reuse import validate_reuse
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -75,6 +76,7 @@ def build():
     result['inquiry_analysis'] = build_inquiry_analysis(
         load(inquiry_path), load(question_paths_path), result['messages'], result['articles'])
     result['retrieval_audit'] = build_retrieval(result)
+    result['dynamics'] = build_dynamics(result)
     reuse_path = source / 'quotation-summary.json'
     paths.append(reuse_path)
     result['reuse'] = validate_reuse(load(reuse_path), result['messages'], result['relationships'])
@@ -100,10 +102,12 @@ def build():
     template = (ROOT / 'site/confession-template.html').read_text(encoding='utf-8')
     if template.count('__CONFESSION_STATIC__') != 1:
         raise ValueError('Template requires exactly one static index placeholder.')
-    for stylesheet in ('confession.css', 'confession-development.css', 'confession-inquiry.css', 'confession-audit.css'):
+    for stylesheet in ('confession.css', 'confession-development.css', 'confession-inquiry.css', 'confession-audit.css',
+                       'confession-dynamics.css', 'confession-pathways.css'):
         version = hashlib.sha256((ROOT / 'site' / stylesheet).read_bytes()).hexdigest()[:12]
         template = template.replace(f'href="{stylesheet}"', f'href="{stylesheet}?v={version}"')
-    for script in ('confession.js', 'confession-development.js', 'confession-inquiry.js', 'confession-audit.js'):
+    for script in ('confession.js', 'confession-development.js', 'confession-inquiry.js', 'confession-audit.js',
+                   'confession-dynamics.js', 'confession-pathways.js'):
         version = hashlib.sha256((ROOT / 'site' / script).read_bytes()).hexdigest()[:12]
         template = template.replace(f'src="{script}"', f'src="{script}?v={version}"')
     data_version = hashlib.sha256((out / 'confession-analysis.json').read_bytes()).hexdigest()[:12]
@@ -112,6 +116,18 @@ def build():
     rows = [{**m, 'functions': ';'.join(m['functions']), 'themes': ';'.join(m['themes'])} for m in messages]
     (out / 'confession-message-coding.csv').write_text(csv_text(['id','thread','position','speaker','phase','eligible','title','functions','themes','representation','review_status'], rows), encoding='utf-8')
     (out / 'confession-relationships.csv').write_text(csv_text(['id','source','target','type','rationale','status'], result['relationships']), encoding='utf-8')
+    dynamics = result['dynamics']
+    (out / 'confession-associations.csv').write_text(csv_text(
+        ['thread', 'direction', 'source', 'target', 'a', 'b', 'c', 'd', 'phi', 'delta'],
+        dynamics['associations']), encoding='utf-8')
+    (out / 'confession-pairs.csv').write_text(csv_text(
+        ['thread', 'direction', 'source', 'target', 'links'],
+        [{**p, 'links': ';'.join(p['links'])} for p in dynamics['pairs']]), encoding='utf-8')
+    (out / 'confession-pathways.csv').write_text(csv_text(
+        ['thread', 'first', 'middle', 'last', 'first_link', 'second_link', 'first_type', 'second_type'],
+        [{'thread': p['thread'], 'first': p['ids'][0], 'middle': p['ids'][1], 'last': p['ids'][2],
+          'first_link': p['links'][0], 'second_link': p['links'][1],
+          'first_type': p['types'][0], 'second_type': p['types'][1]} for p in dynamics['paths']]), encoding='utf-8')
     audit = result['retrieval_audit']
     (out / 'confession-retrieval.csv').write_text(csv_text(
         ['metric', 'scope', 'k', 'all_pairs', 'same_speaker', 'matched_eligible', 'eligible_pairs',

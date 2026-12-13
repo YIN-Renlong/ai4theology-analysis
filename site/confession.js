@@ -319,7 +319,7 @@ function app(data) {
     for(const metric of ['lexical','semantic']){const m=data[metric];if(m){flat.push([`${metric} availability`,m.available?'Available':'Unavailable']);for(const key of ['method','model','model_id','revision','reason'])if(m[key])flat.push([`${metric} ${pretty(key)}`,typeof m[key]==='object'?JSON.stringify(m[key]):String(m[key])]);}}
     $('method-details').innerHTML=`<details class="method-details"><summary>Computed method metadata</summary><dl>${flat.map(([key,value])=>`<dt>${E(key)}</dt><dd>${E(value)}</dd>`).join('')}</dl></details>`;
   }
-  function render() {visible=filterMessages(messages,state.filters);visibleIds=new Set(visible.map(m=>m.id));messageMap();relationshipMap();patterns();observedPatterns();recurrence();design();articleViews();updateSelection();document.dispatchEvent(new CustomEvent('confession:render',{detail:{data,visibleIds:[...visibleIds]}}));}
+  function render() {visible=filterMessages(messages,state.filters);visibleIds=new Set(visible.map(m=>m.id));messageMap();relationshipMap();patterns();observedPatterns();recurrence();design();articleViews();updateSelection();document.dispatchEvent(new CustomEvent('confession:render',{detail:{data,inspector,visibleIds:[...visibleIds]}}));}
   document.addEventListener('click',event=>{
     const target=event.target.closest('[data-message],[data-source],[data-relation],[data-episode],[data-heatmap],[data-profile],[data-sim-source],[data-network-edge],[data-design],[data-design-group],[data-pattern]');if(!target)return;
     if(target.dataset.message)showMessage(target.dataset.message);
