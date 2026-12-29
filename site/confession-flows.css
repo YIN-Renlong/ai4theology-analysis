@@ -99,11 +99,46 @@
 .flow-expand .edge-key {position:relative; background:var(--course); height:2px; margin-right:4px; border:none}
 .flow-expand .edge-key::after {content:''; position:absolute; right:-3px; top:50%; transform:translateY(-50%); border-block:4px solid transparent; border-left:6px solid var(--course)}
 .flow-expand .return-key {--course:var(--loop); height:3px}
-.flow-exchange {position:relative; isolation:isolate; margin:0 12px}
+/* Cards share two tracks. Each return has space in the conversation itself.
+   The outside gutters carry the two longest paths. */
+.flow-exchange {
+  display:grid; position:relative; isolation:isolate;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  grid-template-areas:
+    "m41       m42"
+    "r1        m43"
+    "r2        m44"
+    "principle m45"
+    "r3        m46"
+    "m48       m47"
+    "m49       r4"
+    "m50       m51"
+    "r5        m52"
+    "m54       m53"
+    "m55       m56"
+    "m58       m57"
+    "m59       r6"
+    "m60       paper2";
+  padding:clamp(24px,3.5cqi,40px) clamp(38px,6.25cqi,74px);
+  gap:clamp(48px,5.5cqi,60px) clamp(50px,9cqi,98px);
+}
 .flow-exchange .tracks {position:absolute; inset:0; width:100%; height:100%; overflow:visible; z-index:-1; pointer-events:none}
-.flow-exchange button,.flow-exchange .tagline {position:absolute; transform:translate(-50%,-50%); text-align:center; text-wrap:balance; letter-spacing:0; white-space:normal}
-.flow-exchange button {display:block; border:0; margin:0; overflow-wrap:anywhere}
-.flow-exchange .flow-node {font:400 clamp(15px,2.08cqi,19px)/1.23 var(--serif); padding:12px 11px 13px; min-height:54px}
+.flow-exchange button {display:block; border:0; margin:0; text-align:center; text-wrap:balance; white-space:normal; overflow-wrap:anywhere; min-width:0}
+.flow-exchange .flow-return {place-self:center; width:78%; max-width:29ch}
+@container (max-width:559px) {
+ .flow-exchange {
+   grid-template-columns:minmax(0,1fr);
+   grid-template-areas:
+     "m41" "m42" "m43" "r1" "m44" "r2" "principle"
+     "m45" "r3" "m46" "m47" "m48" "m49" "r4" "m50"
+     "m51" "m52" "m53" "r5" "m54" "m55" "m56"
+     "m57" "m58" "r6" "m59" "m60" "paper2";
+   gap:32px; padding:22px clamp(39px,10cqi,48px);
+ }
+ .flow-exchange .flow-return {justify-self:start; width:72%; max-width:none}
+ .flow-exchange .flow-return[data-return="r6"] {justify-self:end}
+}
+.flow-exchange .flow-node {font:400 clamp(15px,2.08cqi,19px)/1.23 var(--serif); padding:15px clamp(12px,1.8cqi,21px) 16px; min-height:54px}
 .flow-exchange .flow-node::after {content:none}
 .flow-exchange .fn-paper {padding:18px; font:400 clamp(20px,3cqi,26px)/1.12 var(--serif)}
 .flow-exchange .fn-insight {box-shadow:inset 0 0 0 1.4px var(--human); font-size:clamp(17px,2.3cqi,21px)}
@@ -121,25 +156,25 @@
 .flow-return .number {display:block; font:500 11px/1.25 var(--mono); margin-bottom:5px; letter-spacing:.035em}
 .flow-return:hover .words,.flow-return[aria-expanded=true] .words {text-decoration:underline; text-underline-offset:3px}
 .flow-return .explain:not([hidden]) {display:block; font:400 14px/1.35 var(--serif); margin-top:8px; color:var(--ink); text-wrap:pretty}
-.flow-exchange .route {stroke:var(--course); stroke-width:1.9; fill:none; stroke-linecap:round}
-.flow-exchange .route.return {stroke:var(--loop); stroke-width:3}
-.flow-exchange .route.return.active {stroke-width:4.6}
-.flow-exchange .tagline {font:500 11px/1.25 var(--mono); color:var(--loop); writing-mode:vertical-rl; white-space:nowrap; letter-spacing:.06em; transform:translate(-50%,-50%) rotate(180deg)}
+.flow-exchange .route {stroke:var(--course); stroke-width:1.65; fill:none; stroke-linecap:round}
+.flow-exchange .route.return {stroke:var(--loop); stroke-width:2.5}
+.flow-exchange .route.return.active {stroke-width:3.75}
 @container (max-width:679px) {
  .flow-expand .legend {display:grid; grid-template-columns:auto auto; gap:7px 12px}
  .flow-expand .legend span:nth-child(3) {margin:0}
- .flow-exchange {margin:0 7px}
- .flow-exchange .flow-node {padding:10px 9px 11px; font-size:clamp(15px,3.85cqi,18px)}
- .flow-exchange .fn-label,.flow-return .number,.flow-exchange .tagline {letter-spacing:0}
- .flow-return {font-size:clamp(15px,3.7cqi,18px)}
+ .flow-exchange .flow-node {padding:13px 11px 14px}
+ .flow-exchange .fn-label,.flow-return .number {letter-spacing:0}
+ .flow-return {font-size:clamp(16px,3.7cqi,18px)}
  .flow-return .explain:not([hidden]) {font-size:13px}
  .flow-cases>span {padding-inline:4px}
  .flow-exchange .fn-paper {padding:14px; font-size:20px}
 }
 
+@container (max-width:559px) {
+ .flow-exchange .flow-node:not(.fn-paper) {font-size:clamp(15px,3.85cqi,18px)}
+}
 @container (max-width:350px) {
- .flow-return {padding-inline:0; font-size:clamp(13px,4.55cqi,15px)}
- .flow-return .number {font-size:10px}
+ .flow-return {padding-inline:0}
  .flow-cases {grid-template-columns:1fr}
  .flow-cases>span+span {border-left:0; border-top:1px solid #ffffff66; margin-top:6px; padding-top:8px}
  .flow-expand .legend {font-size:11px}

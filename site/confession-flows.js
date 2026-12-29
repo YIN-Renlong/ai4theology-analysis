@@ -219,28 +219,23 @@ function mountExchange(map) {
   const curves=document.createElementNS(ns,'g');
   svg.append(curves);
   map.append(svg);
-  for(let i=0;i<2;i++){
-    const caption=element('span','tagline','059 → 044 · RECOVERS THE MODEL');
-    caption.setAttribute('aria-hidden','true');
-    map.append(caption);
-  }
-
   const nodes=Object.fromEntries(steps.map(n=>[n.id,sourceNode(n)]));
-  const items={};
+  const tags={};
   const ref=id=>id==='principle'?'§2':nodes[id].dataset.message.slice(-3);
   let active=null;
 
   // Place each keyboard-accessible comparison directly after its source.
   for(const n of steps){
     const button=nodes[n.id];
-    const key=n.id==='principle'?'p':n.id==='paper2'?'a':Number(n.id.slice(1));
-    if(key>=55&&key<=58)button.classList.add('draft');
-    items[key]=button;
+    if(['m55','m56','m57','m58'].includes(n.id))button.classList.add('draft');
+    button.style.gridArea=n.id;
     map.append(button);
     for(const {id,from,to,label,note} of returns){
       if(from!==n.id)continue;
       const tag=element('button','flow-return');
       tag.type='button';
+      tag.style.gridArea=id;
+      tag.dataset.return=id;
       tag.setAttribute('aria-expanded','false');
       const detail=element('span','explain',note);
       detail.hidden=true;
@@ -249,334 +244,112 @@ function mountExchange(map) {
         active=active===id?null:id;
         for(const link of returns){
           const open=link.id===active;
-          items[link.id].setAttribute('aria-expanded',String(open));
-          items[link.id].querySelector('.explain').hidden=!open;
+          tags[link.id].setAttribute('aria-expanded',String(open));
+          tags[link.id].querySelector('.explain').hidden=!open;
         }
         for(const [key,button] of Object.entries(nodes)){
           button.classList.toggle('current',active!==null&&(key===from||key===to));
         }
         draw();
       });
-      items[id]=tag;
+      tags[id]=tag;
       map.append(tag);
     }
   }
-  function draw() {
-    const W = map.clientWidth;
-    if (!W) return;
-    const mob = map.closest('.flow-expand').clientWidth < 680,
-      boxes = {},
-      staging = document.createDocumentFragment();
-    // [horizontal centre, width] as fractions of the available space.
-    // Use measured text heights for the vertical layout, including open notes.
-    const grid = mob
-      ? {
-          41: [0.407, 0.651],
-          42: [0.648, 0.625],
-          43: [0.697, 0.558],
-          44: [0.533, 0.72],
-          p: [0.382, 0.6],
-          45: [0.651, 0.5],
-          46: [0.554, 0.674],
-          47: [0.32, 0.605],
-          48: [0.383, 0.618],
-          49: [0.656, 0.51],
-          50: [0.462, 0.655],
-          51: [0.654, 0.506],
-          52: [0.658, 0.482],
-          53: [0.628, 0.518],
-          54: [0.459, 0.674],
-          55: [0.655, 0.513],
-          56: [0.291, 0.551],
-          57: [0.658, 0.498],
-          58: [0.293, 0.554],
-          59: [0.61, 0.571],
-          60: [0.351, 0.576],
-          a: [0.5, 0.804],
-          r1: [0.195, 0.292],
-          r2: [0.32, 0.462],
-          r3: [0.212, 0.31],
-          r4: [0.217, 0.306],
-          r5: [0.218, 0.288],
-          r6: [0.337, 0.517],
-        }
-      : {
-          41: [0.229, 0.333],
-          42: [0.69, 0.366],
-          43: [0.749, 0.322],
-          44: [0.614, 0.555],
-          p: [0.235, 0.338],
-          45: [0.715, 0.338],
-          46: [0.583, 0.36],
-          47: [0.225, 0.365],
-          48: [0.123, 0.216],
-          49: [0.249, 0.241],
-          50: [0.462, 0.247],
-          51: [0.504, 0.217],
-          52: [0.661, 0.248],
-          53: [0.799, 0.212],
-          54: [0.792, 0.223],
-          55: [0.69, 0.325],
-          56: [0.232, 0.373],
-          57: [0.192, 0.302],
-          58: [0.677, 0.364],
-          59: [0.711, 0.342],
-          60: [0.246, 0.378],
-          a: [0.469, 0.508],
-          r1: [0.439, 0.234],
-          r2: [0.155, 0.194],
-          r3: [0.242, 0.254],
-          r4: [0.265, 0.209],
-          r5: [0.65, 0.212],
-          r6: [0.237, 0.326],
-        };
-    for (const [key, [fx, fw]] of Object.entries(grid)) {
-      const el = items[key];
-      el.style.width = W * fw + 'px';
-      el.style.left = W * fx + 'px';
+  // Grid tracks set the size of each turn. Trace the arrows between the
+  // measured edges so expanded notes and wrapped text keep their own space.
+  function draw(){
+    const frame=map.getBoundingClientRect();
+    if(!frame.width||!frame.height)return;
+    const box={};
+    for(const [id,item] of Object.entries(nodes)){
+      const rect=item.getBoundingClientRect();
+      const l=rect.left-frame.left, t=rect.top-frame.top;
+      box[id]={l,t,r:l+rect.width,b:t+rect.height,x:l+rect.width/2,y:t+rect.height/2,w:rect.width};
     }
-    for (const [key, [fx]] of Object.entries(grid)) {
-      const el = items[key],
-        h = el.offsetHeight,
-        w = el.offsetWidth,
-        x = fx * W;
-      boxes[key] = { h, w, x, l: x - w * 0.5, r: x + w * 0.5 };
+    const stacked=box.m42.t>box.m41.b;
+    const paths=document.createDocumentFragment();
+    const rowGap=parseFloat(getComputedStyle(map).rowGap);
+    // A rounded turn between straight segments. The corner cannot extend
+    // beyond the midpoint of either segment, even on the narrowest screen.
+    function trace(id,...points){
+      const first=points[0],last=points[points.length-1];
+      let d='M'+first.join(' ');
+      for(let i=1;i<points.length-1;i++){
+        const [x,y]=points[i];
+        const [prevX,prevY]=points[i-1], [nextX,nextY]=points[i+1];
+        const before=Math.hypot(x-prevX,y-prevY), after=Math.hypot(x-nextX,y-nextY);
+        const radius=Math.min(id?42:20,before/2,after/2);
+        if(!radius)continue;
+        const inX=x+(prevX-x)*radius/before, inY=y+(prevY-y)*radius/before;
+        const outX=x+(nextX-x)*radius/after, outY=y+(nextY-y)*radius/after;
+        d+=' L'+inX+' '+inY+' Q'+x+' '+y+' '+outX+' '+outY;
+      }
+      const path=document.createElementNS(ns,'path');
+      path.setAttribute('class','route'+(id?' return':'')+(id&&id===active?' active':''));
+      path.setAttribute('d',d+' L'+last.join(' '));
+      path.setAttribute('marker-end',id?'url(#aac-back)':'url(#aac-next)');
+      if(id)path.dataset.edge=id;
+      paths.append(path);
     }
-    function put(id, y) {
-      const z = boxes[id];
-      z.y = y;
-      z.t = y - z.h / 2;
-      z.b = y + z.h / 2;
-      items[id].style.top = y + 'px';
-      return z;
+    // Nested paths have separate lanes, including where two returns
+    // touch the same turn (the principle and 050 on narrow screens).
+    const outer=box.m41.l*(stacked ? .20 : .31);
+    const inner=box.m41.l*.51;
+    function sideReturn(id,a,b,x,dy=0,endDy=0){
+      const left=x<a.l;
+      trace(id,[left?a.l-5:a.r+5,a.y+dy],[x,a.y+dy],
+        [x,b.y+endDy],[left?b.l-8:b.r+8,b.y+endDy]);
     }
-    function row(top, ...ids) {
-      const H = Math.max(...ids.map((i) => boxes[i].h));
-      ids.forEach((id) => put(id, top + H * 0.5));
-      return top + H;
+    for(const [from,to,type] of exchange.edges){
+      if(type==='feedback')continue;
+      const a=box[from],b=box[to];
+      if(stacked&&from==='m44'&&to==='m45'){
+        // Continue to 045 around the article branch.
+        const x=frame.width-inner;
+        trace(null,[a.r+5,a.y+20],[x,a.y+20],[x,b.y],[b.r+8,b.y]);
+      }else if(!stacked&&to==='principle'){
+        const fork=a.l+a.w*.16,mid=(a.b+b.t)/2;
+        trace(null,[fork,a.b+5],[fork,mid],[b.x,mid],[b.x,b.t-8]);
+      }else if(b.t<a.b){
+        const right=a.x<b.x;
+        trace(null,[right?a.r+5:a.l-5,a.y],[right?b.l-8:b.r+8,b.y]);
+      }else{
+        // Longer gaps in the single column contain an interactive note.
+        let x=a.x;
+        if(stacked&&b.t-a.b>rowGap+1)x=a.l+a.w*(from==='m58' ? .13 : .87);
+        trace(null,[x,a.b+5],[x,b.t-8]);
+      }
     }
-    function route(d, id = '') {
-      const p = document.createElementNS(ns, 'path');
-      p.setAttribute('class', 'route' + (id ? ' return' : '') + (active === id && id ? ' active' : ''));
-      p.setAttribute('d', d);
-      p.setAttribute('marker-end', id ? 'url(#aac-back)' : 'url(#aac-next)');
-      if (id) p.dataset.edge = id;
-      staging.append(p);
+    for(const {id,from,to} of returns){
+      const a=box[from],b=box[to];
+      if(stacked){
+        const x=id==='r6' ? frame.width-outer : id==='r1' ? inner : outer;
+        const start=from==='principle'||from==='m50' ? -13 : 0;
+        const end=to==='principle'||to==='m50' ? 13 : 0;
+        sideReturn(id,a,b,x,start,end);
+      }else if(id==='r1'||id==='r4'){
+        // Mirrored returns around the objections in 043 and 049.
+        const left=id==='r1',middle=left?box.m43:box.m49;
+        const x=a.x+(left?-1:1)*a.w*.34,side=left?box.m41.l:box.m42.r;
+        const lower=(a.t+middle.b)/2,upper=(b.b+middle.t)/2;
+        trace(id,[x,a.t-5],[x,lower],[side,lower],[side,upper],[x,upper],[x,b.b+8]);
+      }else if(id==='r3'){
+        const low=(a.b+box.m47.t)/2,turn=a.l+a.w*.16,end=b.l+b.w*.065;
+        trace(id,[turn,a.b+5],[turn,low],[end,low],[end,b.b+8]);
+      }else if(id==='r6'){
+        const long=frame.width-outer,pass=(a.b+box.m60.t)/2,centre=frame.width/2;
+        trace(id,[a.r+5,a.y],[centre,a.y],[centre,pass],[long,pass],[long,b.y],[b.r+8,b.y]);
+      }else{
+        sideReturn(id,a,b,outer);
+      }
     }
-    function c(coords, id) {
-      route('M' + coords.slice(0, 2).join(' ') + ' C' + coords.slice(2).join(' '), id);
-    }
-    function down(i, j, dx = 0, dx2 = 0) {
-      const a = boxes[i],
-        b = boxes[j],
-        x = a.x + dx * W,
-        u = b.x + dx2 * W,
-        y = a.b + 5,
-        v = b.t - 9;
-      c([x, y, x, y + (v - y) * 0.45, u, v - (v - y) * 0.45, u, v]);
-    }
-    function across(i, j) {
-      const a = boxes[i],
-        b = boxes[j],
-        sg = a.x < b.x ? 1 : -1;
-      const x = (sg > 0 ? a.r : a.l) + sg * 5,
-        u = (sg > 0 ? b.l : b.r) - sg * 9;
-      c([x, a.y, (x + u) / 2, a.y, (x + u) / 2, b.y, u, b.y]);
-    }
-    let bottom;
-    if (!mob) {
-      // The comparison, conversation and design questions occupy interlocking arcs.
-      let k = row(27, 41, 42);
-      k = row(k + 43, 43, 'r1');
-      k = row(k + 39, 44, 'r2');
-      k = row(k + 48, 'p', 45);
-      k = row(k + 43, 46, 'r3');
-      k = row(k + 39, 47);
-      const makeTop = k + 23;
-      let v = row(makeTop, 52);
-      v = row(v + 33, 51, 53);
-      const leftY = makeTop + Math.max(boxes[49].h / 2 + 18, (v - makeTop) * 0.44);
-      put(49, leftY);
-      k = row(Math.max(v + 39, boxes[49].b + 75), 48, 50, 54);
-      k = row(k + 24, 'r4', 'r5');
-      const low = k + 44;
-      k = row(low + 42, 55, 56);
-      k = row(k + 33, 57, 58);
-      k = row(k + 42, 59, 'r6');
-      k = row(k + 39, 60);
-      bottom = row(k + 42, 'a') + 30;
-      const {
-        41: a,
-        42: b,
-        44: d,
-        p: e,
-        46: g,
-        47: h,
-        48: i,
-        49: l,
-        50: m,
-        51: n,
-        52: o,
-        53: p,
-        54: r,
-        55: s,
-      } = boxes;
-      across(41, 42);
-      down(42, 43, 0.087, 0.04);
-      down(43, 44, 0.057, 0.156);
-
-      const A = boxes.r1;
-      route(
-        `M${d.x - W * 0.178} ${d.t - 4} Q${W * 0.262} ${d.t - 20} ${W * 0.262} ${A.b - 13} L${W * 0.262} ${A.t + 13} C${W * 0.262} ${A.t - 22} ${W * 0.57} ${b.b + 45} ${W * 0.583} ${b.b + 9}`,
-        'r1',
-      );
-      down(44, 'p', -0.19, 0.071);
-      down(44, 45, 0.123, 0.055);
-      route(
-        `M${e.l - 5} ${e.y} Q${0.012 * W} ${e.y} ${0.012 * W} ${e.y - 82} L${0.012 * W} ${a.y + 88} Q${0.012 * W} ${a.y} ${a.l - 9} ${a.y}`,
-        'r2',
-      );
-      down(45, 46, 0.038, 0.11);
-      const t3 = boxes.r3;
-      const t3bottom = Math.max(g.b, t3.b) + 20;
-      route(
-        `M${g.l + W * 0.049} ${g.b + 6} C${g.l + W * 0.049} ${t3bottom - 4} ${g.l - 7} ${t3bottom} ${W * 0.25} ${t3bottom} Q${W * 0.054} ${t3bottom} ${W * 0.054} ${t3.b - 17} L${W * 0.054} ${t3.t + 19} Q${W * 0.054} ${e.b + 26} ${e.x - 0.088 * W} ${e.b + 9}`,
-        'r3',
-      );
-      c([g.x, g.b + 5, g.x, g.b + 46, h.r + 45, h.y, h.r + 9, h.y]);
-      route(`M${h.l - 4} ${h.y} C${0.001 * W} ${h.y + 34} ${0.002 * W} ${i.t - 42} ${i.x - 0.061 * W} ${i.t - 10}`);
-      c([i.x + 0.021 * W, i.t - 4, i.x + 0.015 * W, i.t - 68, l.x - 0.077 * W, l.b + 56, l.x - 0.063 * W, l.b + 9]);
-      c([l.x + 0.069 * W, l.b + 5, l.x + 0.136 * W, l.b + 53, m.x - 0.11 * W, m.t - 51, m.x - 0.085 * W, m.t - 10]);
-      c([m.x + W * 0.046, m.t - 4, m.x + W * 0.046, m.t - 21, n.x, n.b + 22, n.x, n.b + 9]);
-      c([n.x, n.t - 5, n.x, n.t - 30, o.l - 29, o.y, o.l - 9, o.y]);
-      c([o.r + 5, o.y, o.r + 37, o.y, p.x, p.t - 28, p.x, p.t - 9]);
-      down(53, 54, 0, 0.009);
-      route(
-        `M${m.x - W * 0.038} ${m.b + 5} C${m.x - W * 0.038} ${low - 18} ${W * 0.372} ${low} ${W * 0.265} ${low} S${W * 0.102} ${low - 12} ${i.x - W * 0.021} ${i.b + 9}`,
-        'r4',
-      );
-      route(
-        `M${r.x + 0.015 * W} ${r.b + 5} C${r.x + 0.015 * W} ${low - 25} ${W * 0.767} ${low} ${W * 0.65} ${low} S${W * 0.497} ${low - 12} ${m.x + 0.035 * W} ${m.b + 9}`,
-        'r5',
-      );
-      c([r.x + 0.075 * W, r.b + 5, r.x + 0.11 * W, r.b + 88, s.x + 0.229 * W, s.t - 48, s.x + 0.07 * W, s.t - 10]);
-      across(55, 56);
-      down(56, 57, -0.04, -0.032);
-      across(57, 58);
-      down(58, 59, 0.057, 0.039);
-      down(59, 60, -0.136, 0.114);
-      down(60, 'a', 0.01, -0.053);
-    } else {
-      // On narrow screens, trade horizontal space for extra rows inside each loop.
-      let k = row(20, 41);
-      k = row(k + 35, 42);
-      k = row(k + 35, 43, 'r1');
-      k = row(k + 40, 44);
-      k = row(k + 20, 'r2');
-      k = row(k + 27, 'p');
-      k = row(k + 37, 45, 'r3');
-      k = row(k + 40, 46);
-      k = row(k + 34, 47);
-      k = row(k + 31, 48);
-      k = row(k + 33, 49, 'r4');
-      k = row(k + 34, 50);
-      const first = k;
-      k = row(k + 34, 51);
-      k = row(k + 27, 52);
-      k = row(k + 27, 53);
-      const extent = Math.max(k - first, boxes.r5.h + 64);
-      put('r5', first + extent * 0.5 + 10);
-      k = row(first + extent + 37, 54);
-      k = row(k + 37, 55);
-      k = row(k + 29, 56);
-      k = row(k + 29, 57);
-      k = row(k + 29, 58);
-      k = row(k + 35, 59);
-      k = row(k + 23, 'r6');
-      k = row(k + 28, 60);
-      bottom = row(k + 36, 'a') + 23;
-      const { 41: a, 42: b, 44: d, p: e, 45: f, 46: g, 48: i, 50: m, 54: r } = boxes;
-      down(41, 42, 0.131, 0.06);
-      down(42, 43, 0.111, 0.072);
-      down(43, 44, 0.075, 0.15);
-      route(
-        `M${W * 0.402} ${d.t - 5} Q${W * 0.373} ${d.t - 21} ${W * 0.373} ${d.t - 49} L${W * 0.373} ${b.b + 49} Q${W * 0.373} ${b.b + 27} ${W * 0.457} ${b.b + 9}`,
-        'r1',
-      );
-      down(44, 'p', 0.09, 0.176);
-      c([d.x + 0.241 * W, d.b + 5, 0.858 * W, d.b + 44, 0.824 * W, f.t - 41, 0.759 * W, f.t - 9]);
-      route(
-        `M${e.l - 4} ${e.y} Q${0.015 * W} ${e.y} ${0.015 * W} ${e.y - 68} L${0.015 * W} ${a.y + 76} Q${0.015 * W} ${a.y} ${a.l - 9} ${a.y}`,
-        'r2',
-      );
-      down(45, 46, 0.116, 0.124);
-      route(
-        `M${g.l - 5} ${g.y} Q${0.021 * W} ${g.y} ${0.021 * W} ${g.y - 70} L${0.021 * W} ${e.b + 64} Q${0.021 * W} ${e.b + 22} ${e.x - 0.225 * W} ${e.b + 9}`,
-        'r3',
-      );
-      down(46, 47, -0.123, 0.067);
-      down(47, 48, -0.123, -0.155);
-      down(48, 49, 0.223, 0.055);
-      down(49, 50, 0.079, 0.131);
-      route(
-        `M${m.x - 0.215 * W} ${m.t - 5} Q${0.022 * W} ${m.t - 16} ${0.022 * W} ${m.t - 56} L${0.022 * W} ${i.b + 52} Q${0.022 * W} ${i.b + 15} ${i.x - 0.23 * W} ${i.b + 10}`,
-        'r4',
-      );
-      down(50, 51, 0.175, 0.063);
-      down(51, 52, 0.114, 0.105);
-      down(52, 53, 0.1, 0.097);
-      down(53, 54, 0.054, 0.131);
-      route(
-        `M${r.x - 0.22 * W} ${r.t - 5} Q${0.022 * W} ${r.t - 35} ${0.022 * W} ${r.t - 98} L${0.022 * W} ${m.b + 110} Q${0.022 * W} ${m.b + 31} ${m.x - 0.222 * W} ${m.b + 9}`,
-        'r5',
-      );
-      down(54, 55, 0.112, 0.087);
-      down(55, 56, -0.099, 0.11);
-      down(56, 57, 0.06, -0.075);
-      down(57, 58, -0.054, 0.074);
-      down(58, 59, 0.048, -0.092);
-      const k59 = boxes[59],
-        k60 = boxes[60];
-      c([0.735 * W, k59.b + 5, 0.85 * W, k59.b + 32, 0.814 * W, k60.y, k60.r + 9, k60.y]);
-      down(60, 'a', 0.02, -0.085);
-    }
-    // Keep the long return visible next to every intervening turn.
-    const a = boxes[59],
-      b = boxes[44],
-      u = W * 0.991,
-      mid = (a.y + b.y) / 2,
-      dist = a.y - b.y,
-      hub = mob ? W * 0.952 : W * 0.949;
-    const bend = Math.min(W * 0.12, 92);
-    route(
-      `M${a.r + 5} ${a.y} Q${u} ${a.y} ${u} ${a.y - bend} C${u + W * 0.006} ${mid + dist * 0.21} ${u + W * 0.006} ${mid - dist * 0.21} ${u} ${b.y + bend} Q${u} ${b.y} ${b.r + 9} ${b.y}`,
-      'r6',
-    );
-    const captions = map.querySelectorAll('.tagline');
-    captions.forEach((el, i) => {
-      el.style.left = hub + 'px';
-      el.style.top = b.y + dist * (i ? 0.765 : 0.254) + 'px';
-      el.style.display = dist > 860 || !i ? 'block' : 'none';
-    });
-    for (const part of [0.175, 0.505, 0.837]) {
-      const y = b.y + part * dist,
-        x = u + 0.004 * W;
-      const node = document.createElementNS(ns, 'path');
-      node.setAttribute(
-        'd',
-        'M' + (x - 5) + ' ' + (y + 6) + 'L' + x + ' ' + (y - 6) + 'L' + (x + 5) + ' ' + (y + 6) + 'Z',
-      );
-      node.setAttribute('fill', 'var(--loop)');
-      staging.append(node);
-    }
-    map.style.height = bottom + 'px';
-    svg.setAttribute('viewBox', '0 0 ' + W + ' ' + bottom);
-    curves.replaceChildren(staging);
+    curves.replaceChildren(paths);
   }
 
   const observer=new ResizeObserver(draw);
   observer.observe(map);
-  for(const button of Object.values(items))observer.observe(button);
+  for(const button of [...Object.values(nodes),...Object.values(tags)])observer.observe(button);
   draw();
 }
 
