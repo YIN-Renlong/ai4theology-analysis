@@ -37,6 +37,8 @@ export const overview = {
 // The article’s later formulation branches off the comparison in F1-044.
 // It is a reading of the exchange, not an extra turn in the transcript.
 const steps = [
+  article(1),
+  node('origin','insight','The former appendix · Article II §1','What happens once people know that a conversation may be reported?','A2-S01'),
   human(41,'If someone changes accounts, could AI still appeal to that person’s conscience?'),
   ai(42,'Identification and moral dialogue are distinct. How often people evade identification remains uncertain.'),
   human(43,'Should we design for that possibility even if its frequency is unknown?'),
@@ -61,6 +63,9 @@ const steps = [
   ai(58,'The new draft begins with the possibility of evading identification.'),
   human(59,'Restore the missing mathematical models and the reasoning that led to them.'),
   ai(60,'The revised draft recovers the models and the history of the objections.'),
+  node('correction','ai','F2-028 · AI · Parallel thread','The exception for professional secrets does not apply to the sacramental seal.','F2-028'),
+  human(61,'Should the paragraph distinguish the two more carefully?'),
+  ai(62,'The revision distinguishes the sacramental seal, professional secrecy and the extra-sacramental internal forum.'),
   article(2)
 ];
 const returns = [
@@ -77,14 +82,73 @@ const returns = [
   {id:'r6', from:'m59', to:'m44', label:'Restores the coverage comparison',
     note:'In 044 the model compares whom each intervention could reach. In 059 Renlong asks for that distinction to be restored in the draft.'},
 ];
-const sequence = steps.filter(n=>n.kind==='human'||n.kind==='ai').map(n=>n.id);
+const sequence = steps.filter(n=>/^m\d+$/.test(n.id)).map(n=>n.id);
 export const exchange = {
   nodes: steps,
   edges: [
+    ['paper1','origin'],['origin','m41'],
     ...sequence.slice(1).map((id,i)=>[sequence[i],id]),
-    ['m44','principle'],['m60','paper2'],
+    ['m44','principle'],['correction','m61'],['m62','paper2'],
     ...returns.map(({from,to,label})=>[from,to,'feedback',label])
   ]
+};
+
+// These are readings across the two articles. The numbers refer to the
+// public sections, whose excerpts and message alignments come from the atlas.
+export const comparisons = [
+  {id:'conversion', first:[16], second:[2,3], verb:'Develops',
+    earlier:'Could persuasion help someone turn away from harm?',
+    later:'An appeal to conscience can still reach someone the provider cannot identify.',
+    reading:'Article II takes the possibility of conversion seriously even where identification fails. Whether that appeal prevents harm remains an open question.'},
+  {id:'dialogue', first:[11], second:[4,11], verb:'Revisits',
+    earlier:'Care and surveillance can coexist in one conversation.',
+    later:'Can AI continue to ask questions once reporting begins?',
+    reading:'A conversation may help someone step back from violence while also producing evidence. Article II asks who directs the questions and what use may be made of the replies.'},
+  {id:'seal', first:[18,19], second:[5], verb:'Clarifies',
+    earlier:'What does the sacramental seal protect?',
+    later:'What confidentiality can an AI forum truthfully promise?',
+    reading:'The revision distinguishes the sacramental seal, professional secrecy and the extra-sacramental internal forum. A limit on the provider’s access does not confer sacramental status.',
+    revision:['F2-028','F1-061','F1-062']},
+  {id:'verification', first:[25], second:[7,8,9], verb:'Tests',
+    earlier:'Confidentiality depends on how the system handles a disclosure.',
+    later:'How could a penitent verify who has access and which signals can leave?',
+    reading:'Article II asks what evidence could warrant trust. A system might send a signal that triggers intervention even if nobody outside the conversation reads the transcript.'},
+  {id:'roles', first:[12], second:[6,10,13], verb:'Reconsiders',
+    earlier:'A single interface can bring several institutional roles together.',
+    later:'Who should control the model, pastoral guidance and decisions to disclose?',
+    reading:'The proposal separates powers within a shared system. Article II asks what responsibilities belong to the provider, the Church and independent reviewers.'},
+  {id:'protection', first:[27], second:[12], verb:'Extends',
+    earlier:'Do more reports mean that fewer people are harmed?',
+    later:'How might reporting change who speaks and what remains observable?',
+    reading:'Both articles question the use of report counts as a measure of safety. Article II proposes comparing how people respond to different systems and whether those at risk receive protection.'},
+  {id:'authority', first:[14], second:[15], verb:'Reframes',
+    earlier:'Technical competence alone cannot establish legitimate authority.',
+    later:'Who may govern a conversation that touches another person’s conscience?',
+    reading:'The concluding question connects power over the system with moral authority. Who holds the keys, who can change the rules, and who can act on a disclosure?'}
+];
+const sectionId=(article,n)=>'A'+article+'-S'+String(n).padStart(2,'0');
+const sectionLabel=(article,numbers)=>'Article '+(article===1?'I':'II')+' · '+
+  (numbers.length===1?'§':'§§')+(numbers.every((n,i)=>n===numbers[0]+i)&&numbers.length>1
+    ? numbers[0]+'–'+numbers.at(-1) : numbers.join(', '));
+const pairNode=(pair,first)=>{
+  const part=first?1:2, sections=first?pair.first:pair.second;
+  return node(pair.id+(first?'I':'II'),first?'topic':'insight',sectionLabel(part,sections),
+    first?pair.earlier:pair.later,sectionId(part,sections[0]));
+};
+const adaptation=node('adaptation','insight','Article II · §1 · The appendix',
+  'If people change accounts to avoid reporting, what can the conversation still achieve?', 'A2-S01');
+const conflict=node('conflict','insight','Article II · §14 · The unresolved conflict',
+  'Reporting may protect someone at risk. Could it also deter others from seeking help?', 'A2-S14');
+const ending=comparisons.at(-1);
+const strands=comparisons.slice(0,-1);
+export const argument={
+  nodes:[...exchange.nodes,adaptation,...strands.flatMap(p=>[pairNode(p,false),pairNode(p,true)]),
+    conflict,pairNode(ending,false),pairNode(ending,true)],
+  edges:[...exchange.edges,['paper2','adaptation'],
+    ...strands.flatMap(p=>[['adaptation',p.id+'II'],[p.id+'II','conflict']]),
+    ...comparisons.map(p=>[p.id+'II',p.id+'I','feedback',p.verb]),
+    ['conflict','adaptation','feedback','Reopens the problem of adaptation'],
+    ['conflict',ending.id+'II']]
 };
 
 export function mermaid(graph) {
@@ -208,7 +272,7 @@ function mountOverview(root) {
 }
 
 function mountExchange(map) {
-  download(exchange,'exchange');
+  download(argument,'exchange');
   const svg=document.createElementNS(ns,'svg');
   svg.setAttribute('class','tracks');
   svg.setAttribute('aria-hidden','true');
@@ -229,6 +293,7 @@ function mountExchange(map) {
     const button=nodes[n.id];
     if(['m55','m56','m57','m58'].includes(n.id))button.classList.add('draft');
     button.style.gridArea=n.id;
+    button.id='argument-'+n.id;
     map.append(button);
     for(const {id,from,to,label,note} of returns){
       if(from!==n.id)continue;
@@ -308,9 +373,13 @@ function mountExchange(map) {
         // Continue to 045 around the article branch.
         const x=frame.width-inner;
         trace(null,[a.r+5,a.y+20],[x,a.y+20],[x,b.y],[b.r+8,b.y]);
-      }else if(!stacked&&to==='principle'){
-        const fork=a.l+a.w*.16,mid=(a.b+b.t)/2;
-        trace(null,[fork,a.b+5],[fork,mid],[b.x,mid],[b.x,b.t-8]);
+      }else if(stacked&&from==='m60'){
+        const x=frame.width-outer;
+        trace(null,[a.r+5,a.y],[x,a.y],[x,b.y],[b.r+8,b.y]);
+      }else if(!stacked&&(from==='correction'||['principle','m41','paper2'].includes(to))){
+        const fork=to==='principle'?a.l+a.w*.16:a.x,mid=(a.b+b.t)/2;
+        const end=to==='m61'?b.l+b.w*.84:b.x;
+        trace(null,[fork,a.b+5],[fork,mid],[end,mid],[end,b.t-8]);
       }else if(b.t<a.b){
         const right=a.x<b.x;
         trace(null,[right?a.r+5:a.l-5,a.y],[right?b.l-8:b.r+8,b.y]);
@@ -353,11 +422,250 @@ function mountExchange(map) {
   draw();
 }
 
+// Reuse the public section excerpts and the dashboard's source inspector.
+// A comparison has one tab per section, so a long passage can be read in place.
+function mountArticleLinks({detail:{data}}){
+  const root=document.getElementById('argument-pairs');
+  const sections=new Map(data.articles.flatMap(a=>a.sections.map(s=>[s.id,s])));
+  const messages=new Map(data.messages.map(m=>[m.id,m]));
+  const turns=new Map(steps.filter(n=>/^F/.test(n.source)).map(n=>[n.source,document.getElementById('argument-'+n.id)]));
+  const entries=[];
+  let selected=null;
+  function button(cls,text){
+    const el=element('button',cls,text);
+    el.type='button';
+    return el;
+  }
+  function source(id,text){
+    const link=button('compare-source',text);
+    link.dataset.source=id;
+    link.title=messages.get(id)?.title||sections.get(id)?.title||id;
+    return link;
+  }
+  function column(label,ids){
+    const card=element('div','passage-column');
+    const choices=element('div','passage-options');
+    choices.append(element('span','fn-label',label));
+    const content=element('div','passage-content');
+    content.setAttribute('aria-live','polite');
+    function show(id){
+      const s=sections.get(id);
+      choices.querySelectorAll('button').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.passage===id)));
+      const title=source(id,s.title+' ↗︎');
+      const quote=element('blockquote','',s.excerpt);
+      const refs=element('div','passage-turns');
+      for(const message of s.source_ids)refs.append(source(message,message));
+      content.replaceChildren(title,quote,element('span','fn-label','Related turns'),refs);
+    }
+    for(const id of ids){
+      const tab=button('passage-tab','§'+sections.get(id).position);
+      tab.dataset.passage=id;
+      tab.setAttribute('aria-label',label+' §'+sections.get(id).position);
+      tab.addEventListener('click',()=>show(id));
+      choices.append(tab);
+    }
+    card.append(choices,content);
+    show(ids[0]);
+    return card;
+  }
+
+  function details(entry){
+    const {pair,first,second,body}=entry;
+    const summary=element('p','comparison-note',pair.reading);
+    body.append(summary);
+    if(pair.revision){
+      const trail=element('div','revision-trail');
+      trail.append(element('span','fn-label','Revision'));
+      for(const id of pair.revision){
+        trail.append(source(id,id),element('span','','→'));
+      }
+      trail.append(source('A2-S05','Article II §5'));
+      body.append(trail);
+    }
+    const columns=element('div','passage-columns');
+    columns.append(column(pair.loop?'Article II · Opening':'Article I',first),
+      column(pair.loop?'Article II · Return':'Article II',second));
+    body.append(element('p','passage-note','Selected passages in English translation'),columns);
+    const close=button('comparison-close','Close comparison ↑');
+    close.addEventListener('click',()=>select(null,entry));
+    body.append(close);
+  }
+
+  function highlight(){
+    const ids=selected?.ids||new Set();
+    document.querySelectorAll('#exchange-flow .flow-node, .article-section').forEach(el=>{
+      el.classList.toggle('in-comparison',ids.has(el.dataset.section||el.dataset.message||el.dataset.source));
+    });
+    root.classList.toggle('show-loop',Boolean(selected?.pair.loop));
+  }
+  function select(next,focus){
+    const cursor=focus?.toggle;
+    const previousTop=cursor?.getBoundingClientRect().top;
+    if(selected){
+      selected.body.hidden=true;
+      selected.toggle.setAttribute('aria-expanded','false');
+    }
+    selected=next;
+    if(next){
+      if(!next.body.childElementCount)details(next);
+      next.body.hidden=false;
+      next.toggle.setAttribute('aria-expanded','true');
+    }
+    highlight();
+    // Opening an item may have closed a long passage higher up the page.
+    if(cursor){
+      const top=cursor.getBoundingClientRect().top;
+      cursor.focus({preventScroll:true});
+      if(top<90||top>window.innerHeight-160||previousTop<90||top!==previousTop){
+        cursor.scrollIntoView({block:'start',behavior:'instant'});
+      }
+    }
+  }
+  function connect(pair){
+    const first=pair.first.map(n=>sectionId(pair.loop?2:1,n));
+    const second=pair.second.map(n=>sectionId(2,n));
+    const ids=new Set([...first,...second]);
+    for(const id of [...ids])for(const turn of sections.get(id).source_ids)ids.add(turn);
+    const row=element('div','argument-pair'+(pair.loop?' argument-conflict':''));
+    row.id='compare-'+pair.id;
+    const toggle=button('compare-toggle');
+    const body=element('div','comparison-body');
+    body.id='evidence-'+pair.id;
+    body.hidden=true;
+    toggle.setAttribute('aria-expanded','false');
+    toggle.setAttribute('aria-controls',body.id);
+    const entry={pair,first,second,ids,toggle,body,row};
+    entries.push(entry);
+    if(pair.loop){
+      toggle.append(element('span','fn-label',conflict.label),element('span','compare-text',conflict.text),
+        element('span','compare-verb','↶  Return to §1'));
+    }else{
+      for(const earlier of [true,false]){
+        const n=pairNode(pair,earlier);
+        const block=element('span',earlier?'compare-first':'compare-second');
+        block.append(element('span','fn-label',n.label),element('span','compare-text',n.text));
+        toggle.append(block);
+        if(earlier){
+          const relation=element('span','compare-verb',pair.verb);
+          relation.append(element('i','compare-arrow'));
+          toggle.append(relation);
+        }
+      }
+    }
+    const icon=element('span','compare-icon');
+    icon.setAttribute('aria-hidden','true');
+    toggle.append(icon);
+    toggle.addEventListener('click',()=>select(selected===entry?null:entry,entry));
+    row.append(toggle,body);
+    root.append(row);
+    return entry;
+  }
+
+  const opening=sourceNode(adaptation);
+  opening.classList.add('argument-opening');
+  root.append(opening);
+  for(const pair of strands)connect(pair);
+  const loop=connect({id:'conflict',loop:true,first:[1],second:[14],
+    reading:'The opening question returns in §14. People may adapt to monitoring, while a confidential forum may limit intervention. The article leaves the relative risks open to investigation.'});
+  connect(ending);
+  const lines=document.createElementNS(ns,'svg');
+  lines.setAttribute('class','article-tracks');
+  lines.setAttribute('aria-hidden','true');
+  root.prepend(lines);
+
+  // The six branches share a rail. A single outer path returns from §14
+  // to §1, including when one of the intervening comparisons is expanded.
+  function draw(){
+    const frame=root.getBoundingClientRect();
+    if(!frame.width)return;
+    const left=opening.getBoundingClientRect().left-frame.left;
+    const right=frame.width-left, margin=left*.28;
+    const middle=el=>{const r=el.getBoundingClientRect();return r.top-frame.top+r.height/2};
+    const top=middle(opening), bottom=middle(loop.toggle);
+    const bend=Math.min((left-margin-7)*.7,24);
+    const rail=frame.width-margin;
+    const paths=document.createDocumentFragment();
+    function line(d,kind='branch',end=true){
+      const el=document.createElementNS(ns,'path');
+      el.setAttribute('d',d);
+      el.setAttribute('class',kind);
+      if(end)el.setAttribute('marker-end',kind==='reopen'?'url(#aac-back)':'url(#aac-next)');
+      paths.append(el);
+    }
+    line(`M${left-4} ${bottom} H${margin+bend} Q${margin} ${bottom} ${margin} ${bottom-bend} V${top+bend} Q${margin} ${top} ${margin+bend} ${top} H${left-7}`,'reopen');
+    line(`M${right+4} ${top} H${rail-bend} Q${rail} ${top} ${rail} ${top+bend} V${bottom-bend} Q${rail} ${bottom} ${rail-bend} ${bottom} H${right+7}`);
+    for(const {toggle} of entries.slice(0,strands.length)){
+      const y=middle(toggle.querySelector('.compare-second'));
+      line(`M${rail} ${y} H${right+7}`);
+    }
+    const last=entries.at(-1).toggle.querySelector('.compare-second').getBoundingClientRect();
+    const y=loop.row.getBoundingClientRect().bottom-frame.top;
+    const lastY=last.top-frame.top;
+    if(lastY-y>80){
+      // On phones the earlier passage comes first. Go around it, so the
+      // incoming arrow reaches §15 without crossing the return to Article I.
+      const x=right-left*.55,midY=lastY+last.height/2;
+      line(`M${x} ${y+4} v6 Q${x} ${y+18} ${x+9} ${y+18} H${rail-9} Q${rail} ${y+18} ${rail} ${y+27} V${midY-8} Q${rail} ${midY} ${rail-8} ${midY} H${right+7}`);
+    }else{
+      line(`M${last.left-frame.left+last.width/2} ${y+4} V${lastY-7}`);
+    }
+    lines.replaceChildren(paths);
+  }
+  const resize=new ResizeObserver(draw);
+  for(const el of [root,opening,...entries.flatMap(e=>[e.row,e.toggle])])resize.observe(el);
+  draw();
+  document.addEventListener('confession:render',highlight);
+
+  // Give a reader inspecting a passage or a turn a route back into the graph.
+  document.addEventListener('confession:inspection',({detail:{id,content}})=>{
+    const matches=entries.filter(e=>e.ids.has(id));
+    if(!matches.length&&!turns.has(id))return;
+    const nav=element('div','argument-nav');
+    nav.append(element('span','fn-label','In Figure 02'));
+    function jump(text,fn){
+      const el=button('compare-source',text);
+      el.addEventListener('click',()=>{
+        document.getElementById('close-inspector').click();
+        document.getElementById('argument-flow').open=true;
+        fn();
+      });
+      nav.append(el);
+    }
+    if(id==='A2-S01'){
+      for(const key of ['m53','m55','m57']){
+        const step=steps.find(n=>n.id===key);
+        const el=source(step.source,step.source+' · '+({m53:'The appendix',m55:'A separate article',m57:'A new opening'})[key]);
+        nav.append(el);
+      }
+    }
+    const turn=turns.get(id);
+    if(turn)jump('Show '+id+' in the graph',()=>{
+      turn.focus({preventScroll:true});
+      turn.scrollIntoView({block:'center'});
+    });
+    for(const entry of matches){
+      const {pair,first,second}=entry;
+      const label=pair.loop?'II §1 ↔ II §14':
+        sectionLabel(1,pair.first).replace('Article I · ','I ')+' ↔ '+sectionLabel(2,pair.second).replace('Article II · ','II ');
+      jump(label,()=>{
+        select(entry);
+        const target=[...first,...second].find(key=>key===id)||
+          [...first,...second].find(key=>sections.get(key).source_ids.includes(id));
+        entry.body.querySelector('[data-passage="'+target+'"]')?.click();
+        entry.toggle.focus({preventScroll:true});
+        entry.toggle.scrollIntoView({block:'start'});
+      });
+    }
+    content.querySelector('h2').after(nav);
+  });
+}
+
 if(typeof document!=='undefined'){
   mountOverview(document.getElementById('thread-flow'));
   mountExchange(document.getElementById('exchange-flow'));
+  document.addEventListener('confession:render',mountArticleLinks,{once:true});
   const reveal=()=>{
-    if(location.hash==='#argument-flow')document.getElementById('argument-flow').open=true;
+    if(['#argument-flow','#article-argument'].includes(location.hash))document.getElementById('argument-flow').open=true;
   };
   window.addEventListener('hashchange',reveal);
   reveal();

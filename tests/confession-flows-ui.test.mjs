@@ -1,16 +1,18 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {overview, exchange, mermaid} from '../site/confession-flows.js';
+import {overview, exchange, comparisons, argument, mermaid} from '../site/confession-flows.js';
 
 const read=path=>readFileSync(new URL('../site/'+path,import.meta.url),'utf8');
 const data=JSON.parse(read('data/confession-analysis.json'));
 const messages=new Map(data.messages.map(m=>[m.id,m]));
 const sources=new Set([...messages.keys(),...data.threads.map(t=>t.id),
   ...data.articles.flatMap(a=>[a.id,...a.sections.map(s=>s.id)])]);
+const sections=new Map(data.articles.flatMap(a=>a.sections.map(s=>[s.id,s])));
+const sectionId=(article,n)=>'A'+article+'-S'+String(n).padStart(2,'0');
 
 test('each map connects public sources and exports those same edges in Mermaid',()=>{
-  for(const g of [overview,exchange]){
+  for(const g of [overview,exchange,argument]){
     const ids=new Set(g.nodes.map(n=>n.id));
     assert.equal(g.nodes.length,ids.size);
     const src=mermaid(g);
@@ -34,20 +36,27 @@ test('both written arguments preserve the editorial links and the independent ap
   for(const [s,t] of [['paper1','appendix'],['appendix','paper2']])assert.ok(overview.edges.some(([a,b])=>a===s&&b===t));
 });
 
-test('the argument connects each F1 turn once and distinguishes the article formulation',()=>{
-  const turns=Array.from({length:20},(_,i)=>41+i);
+test('the appendix leads into F1 and the cross-thread correction precedes Article II',()=>{
+  const turns=Array.from({length:22},(_,i)=>41+i);
   const nodes=new Map(exchange.nodes.map(n=>[n.id,n]));
-  assert.equal(nodes.size,turns.length+2);
+  assert.equal(nodes.size,turns.length+5);
   for(const n of turns){
     const turn=nodes.get('m'+n);
     assert.equal(turn.source,'F1-0'+n);
     assert.ok(['human','ai'].includes(turn.kind));
   }
+  assert.equal(nodes.get('paper1').source,'A1');
+  assert.equal(nodes.get('origin').source,'A2-S01');
   assert.equal(nodes.get('principle').source,'A2-S02');
+  assert.equal(nodes.get('correction').source,'F2-028');
+  assert.equal(nodes.get('correction').kind,'ai');
   assert.equal(nodes.get('paper2').source,'A2');
+  for(const id of ['correction','m61','m62']){
+    assert.ok(sections.get('A2-S05').source_ids.includes(nodes.get(id).source),id);
+  }
   const forward=exchange.edges.filter(e=>e[2]!=='feedback').map(([a,b])=>a+'>'+b);
   const expected=turns.slice(1).map(n=>'m'+(n-1)+'>m'+n);
-  expected.push('m44>principle','m60>paper2');
+  expected.push('paper1>origin','origin>m41','m44>principle','correction>m61','m62>paper2');
   assert.deepEqual(forward.sort(),expected.sort());
 });
 
@@ -62,13 +71,55 @@ test('both identity cases belong to F1-044 and appear in its Mermaid node',()=>{
   }
 });
 
-test('only the six documented returns look back, including the return to the mathematical model',()=>{
+test('the conversation retains six returns, including the return to the mathematical model',()=>{
   const order=exchange.nodes.map(n=>n.id);
   const back=exchange.edges.filter(e=>e[2]==='feedback').map(([a,b])=>a+'>'+b);
   assert.deepEqual(back.sort(),[
     'm44>m42','principle>m41','m46>principle','m50>m48','m54>m50','m59>m44'
   ].sort());
   for(const [a,b,type] of exchange.edges)assert.equal(order.indexOf(a)>order.indexOf(b),type==='feedback');
+});
+
+test('section comparisons cover Article II and point to evidence from both articles',()=>{
+  const nodes=new Map(argument.nodes.map(n=>[n.id,n]));
+  assert.equal(nodes.get('adaptation').source,'A2-S01');
+  assert.equal(nodes.get('conflict').source,'A2-S14');
+  const pairs=comparisons.map(({first,second})=>first.join(',')+'>'+second.join(','));
+  assert.deepEqual(pairs.sort(),[
+    '16>2,3','11>4,11','18,19>5','25>7,8,9','12>6,10,13','27>12','14>15'
+  ].sort());
+  const covered=[nodes.get('adaptation').source,nodes.get('conflict').source];
+  for(const {id,first,second} of comparisons){
+    assert.equal(nodes.get(id+'I').source,sectionId(1,first[0]));
+    assert.equal(nodes.get(id+'II').source,sectionId(2,second[0]));
+    const earlier=first.map(n=>sectionId(1,n)),later=second.map(n=>sectionId(2,n));
+    covered.push(...later);
+    for(const key of [...earlier,...later]){
+      const s=sections.get(key);
+      assert.ok(s?.excerpt && s.source_ids.length,key);
+      for(const source of s.source_ids)assert.ok(messages.has(source),source);
+    }
+  }
+  assert.deepEqual(covered.sort(),data.articles.find(a=>a.id==='A2').sections.map(s=>s.id).sort());
+});
+
+test('the complete graph connects the conversation, comparisons and return to the appendix',()=>{
+  const nodes=new Map(argument.nodes.map(n=>[n.id,n]));
+  for(const n of exchange.nodes)assert.equal(nodes.get(n.id).source,n.source);
+  const edgeKey=([from,to,type])=>from+(type==='feedback'?'~>':'>')+to;
+  const expected=exchange.edges.map(edgeKey);
+  expected.push('paper2>adaptation','conflict~>adaptation');
+  for(const {id,second} of comparisons){
+    expected.push(id+'II~>'+id+'I');
+    if(second.includes(15))expected.push('conflict>'+id+'II');
+    else expected.push('adaptation>'+id+'II',id+'II>conflict');
+  }
+  assert.deepEqual(argument.edges.map(edgeKey).sort(),expected.sort());
+  const reachable=new Set(['paper1','correction']);
+  for(const source of reachable){
+    for(const [from,to] of argument.edges)if(from===source)reachable.add(to);
+  }
+  assert.deepEqual(reachable,new Set(nodes.keys()));
 });
 
 test('generated dashboard keeps the figures in their source sections',()=>{

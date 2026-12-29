@@ -122,18 +122,21 @@ function app(data) {
     document.querySelectorAll('[data-message]').forEach(el=>el.classList.toggle('is-selected',state.selected.has(el.dataset.message)));
     document.querySelectorAll('.article-section').forEach(el=>el.classList.toggle('is-selected',state.selected.has(el.dataset.section)));
   }
-  function inspector(title,meta,content,ids=[]) {
+  function inspector(title,meta,content,ids=[],sourceId=null) {
     state.selected=new Set(ids); $('inspector').classList.add('has-selection');
     $('inspector-content').setAttribute('aria-live','polite');
     $('inspector-content').innerHTML=`<div class="inspector-meta">${E(meta)}</div><h2>${E(title)}</h2>${content}`;
     $('inspector').scrollTop=0;updateSelection();
+    if(sourceId)document.dispatchEvent(new CustomEvent('confession:inspection',{
+      detail:{id:sourceId,content:$('inspector-content')}
+    }));
     $('inspector-content').classList.remove('selection-focus');requestAnimationFrame(()=>$('inspector-content').classList.add('selection-focus'));
   }
   function showMessage(id) {
     const m=byId.get(id);if(!m)return;
     const links=relations.filter(r=>r.source===id||r.target===id);
     const aligned=[...sections.values()].filter(s=>(s.source_ids||[]).includes(id));
-    inspector(m.title,`${m.id} · ${roleLabel(m.speaker)} · ${pretty(m.phase)}`,`<div class="source-buttons">${m.themes.map(t=>`<span class="chip">${E(name(themes,t))}</span>`).join('')}</div><div class="inspector-quote">${E(m.text)}</div><p class="representation-label">${E(pretty(m.representation))} · ${m.eligible?'Included in analysis':'Editorial record · excluded from analysis'}</p><hr class="inspector-rule"><h3>Why this is coded</h3><p>${E(m.rationale)}</p><div class="source-buttons">${m.functions.map(f=>`<span class="chip">${E(name(functions,f))}</span>`).join('')}</div>${m.context_note?`<p class="context-note">${E(m.context_note)}</p>`:''}${m.coding_audit?`<h3>Coding review</h3><p class="context-note">${E(typeof m.coding_audit==='string'?m.coding_audit:JSON.stringify(m.coding_audit))}</p>`:''}${links.length?`<hr class="inspector-rule"><h3>Interpretive relationships</h3><ul class="evidence-list">${links.map(r=>`<li class="evidence-item"><button data-relation="${E(r.id)}">${E(r.source)} → ${E(r.target)}<small>${E(pretty(r.type))} · provisional</small></button></li>`).join('')}</ul>`:''}${aligned.length?`<h3>Article alignment</h3>${buttons(aligned.map(s=>s.id),'Read article section')}`:''}`, [id]);
+    inspector(m.title,`${m.id} · ${roleLabel(m.speaker)} · ${pretty(m.phase)}`,`<div class="source-buttons">${m.themes.map(t=>`<span class="chip">${E(name(themes,t))}</span>`).join('')}</div><div class="inspector-quote">${E(m.text)}</div><p class="representation-label">${E(pretty(m.representation))} · ${m.eligible?'Included in analysis':'Editorial record · excluded from analysis'}</p><hr class="inspector-rule"><h3>Why this is coded</h3><p>${E(m.rationale)}</p><div class="source-buttons">${m.functions.map(f=>`<span class="chip">${E(name(functions,f))}</span>`).join('')}</div>${m.context_note?`<p class="context-note">${E(m.context_note)}</p>`:''}${m.coding_audit?`<h3>Coding review</h3><p class="context-note">${E(typeof m.coding_audit==='string'?m.coding_audit:JSON.stringify(m.coding_audit))}</p>`:''}${links.length?`<hr class="inspector-rule"><h3>Interpretive relationships</h3><ul class="evidence-list">${links.map(r=>`<li class="evidence-item"><button data-relation="${E(r.id)}">${E(r.source)} → ${E(r.target)}<small>${E(pretty(r.type))} · provisional</small></button></li>`).join('')}</ul>`:''}${aligned.length?`<h3>Article alignment</h3>${buttons(aligned.map(s=>s.id),'Read article section')}`:''}`, [id],id);
   }
   function showArticle(id) {
     const article=articlesById.get(id);if(!article)return;
@@ -141,7 +144,7 @@ function app(data) {
   }
   function showSection(id) {
     const s=sections.get(id);if(!s)return;
-    inspector(s.title,`${s.id} · ${s.article.language || 'Language not recorded'} · Article excerpt`,`<div class="inspector-quote">${E(s.excerpt)}</div><p class="representation-label">${E(pretty(s.representation || 'selected_excerpt'))}</p><hr class="inspector-rule"><h3>Interpretive alignment</h3><p>${E(s.alignment_rationale || 'No alignment rationale is recorded.')}</p>${buttons(s.source_ids)}<p class="context-note">${E(s.article.source_note || 'Selected article excerpt; alignment remains provisional.')}</p>`,[id,...(s.source_ids || [])]);
+    inspector(s.title,`${s.id} · ${s.article.language || 'Language not recorded'} · Article excerpt`,`<div class="inspector-quote">${E(s.excerpt)}</div><p class="representation-label">${E(pretty(s.representation || 'selected_excerpt'))}</p><hr class="inspector-rule"><h3>Interpretive alignment</h3><p>${E(s.alignment_rationale || 'No alignment rationale is recorded.')}</p>${buttons(s.source_ids)}<p class="context-note">${E(s.article.source_note || 'Selected article excerpt; alignment remains provisional.')}</p>`,[id,...(s.source_ids || [])],id);
   }
   function showRelation(id) {
     const r=relations.find(r=>r.id===id);if(!r)return;

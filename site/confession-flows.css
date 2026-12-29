@@ -105,6 +105,7 @@
   display:grid; position:relative; isolation:isolate;
   grid-template-columns:repeat(2,minmax(0,1fr));
   grid-template-areas:
+    "paper1    origin"
     "m41       m42"
     "r1        m43"
     "r2        m44"
@@ -118,7 +119,9 @@
     "m55       m56"
     "m58       m57"
     "m59       r6"
-    "m60       paper2";
+    "m60       correction"
+    "m61       m62"
+    "paper2    paper2";
   padding:clamp(24px,3.5cqi,40px) clamp(38px,6.25cqi,74px);
   gap:clamp(48px,5.5cqi,60px) clamp(50px,9cqi,98px);
 }
@@ -129,10 +132,10 @@
  .flow-exchange {
    grid-template-columns:minmax(0,1fr);
    grid-template-areas:
-     "m41" "m42" "m43" "r1" "m44" "r2" "principle"
+     "paper1" "origin" "m41" "m42" "m43" "r1" "m44" "r2" "principle"
      "m45" "r3" "m46" "m47" "m48" "m49" "r4" "m50"
      "m51" "m52" "m53" "r5" "m54" "m55" "m56"
-     "m57" "m58" "r6" "m59" "m60" "paper2";
+     "m57" "m58" "r6" "m59" "m60" "correction" "m61" "m62" "paper2";
    gap:32px; padding:22px clamp(39px,10cqi,48px);
  }
  .flow-exchange .flow-return {justify-self:start; width:72%; max-width:none}
@@ -178,4 +181,86 @@
  .flow-cases {grid-template-columns:1fr}
  .flow-cases>span+span {border-left:0; border-top:1px solid #ffffff66; margin-top:6px; padding-top:8px}
  .flow-expand .legend {font-size:11px}
+}
+
+/* Figure 02 continues through Article II into a comparison of the texts. */
+.flow-expand .flow-intro a {display:inline-block; color:var(--human); margin-left:.4em}
+.flow-exchange {padding-bottom:0}
+.flow-exchange [data-step="paper1"] {font-size:clamp(17px,2.3cqi,22px)}
+.flow-exchange [data-step="paper2"] {width:min(100%,510px); justify-self:center}
+.flow-exchange [data-step="correction"] {color:#763d1e; background:#f9ede2; box-shadow:inset 0 0 0 1px var(--accent)}
+.flow-exchange .in-comparison {outline:2px solid var(--loop); outline-offset:3px}
+.article-section.in-comparison {box-shadow:inset 3px 0 var(--accent); background:#f4ede2; padding-left:10px; opacity:1}
+.argument-links {--inset:clamp(38px,6.25cqi,74px); position:relative; scroll-margin-top:18px}
+.argument-question {text-align:center; margin:0 auto; padding:48px var(--inset) 21px; position:relative}
+.argument-question::before {content:''; position:absolute; top:3px; left:50%; height:31px; border-left:2px solid var(--course)}
+.argument-question::after {content:''; position:absolute; top:30px; left:calc(50% - 4px); border-top:8px solid var(--course); border-inline:5px solid transparent}
+.argument-question h3 {font-size:clamp(22px,3.3cqi,31px); line-height:1.16; text-wrap:balance; margin-bottom:10px}
+.argument-question em {color:var(--human)}
+.argument-question p,.passage-note {font:12px/1.55 var(--sans); color:#53645f; text-wrap:balance; margin:0 auto; max-width:73ch}
+#argument-pairs {position:relative; isolation:isolate; padding:0 var(--inset) 30px; display:grid; grid-template-columns:minmax(0,1fr); gap:18px}
+.article-tracks {position:absolute; width:100%; height:100%; inset:0; pointer-events:none; overflow:visible; z-index:-1}
+.article-tracks path {fill:none; stroke:var(--course); stroke-width:1.65; stroke-linecap:round}
+.article-tracks .reopen {stroke:var(--loop); stroke-width:2.5}
+.show-loop .article-tracks .reopen {stroke-width:3.75}
+.argument-opening,.compare-toggle {width:100%; padding:0; border:0; border-radius:3px; color:var(--ink); background:transparent; position:relative; scroll-margin-top:15px}
+.argument-opening,.argument-conflict .compare-toggle {padding:16px 26px; background:var(--wash); box-shadow:inset 0 0 0 1px var(--human); font:clamp(17px,2.3cqi,22px)/1.25 var(--serif); text-wrap:balance}
+.argument-opening .fn-label,.compare-toggle .fn-label {color:var(--human); margin:0; font:500 11px/1.35 var(--mono); letter-spacing:.025em}
+.argument-opening .fn-copy {max-width:53ch}
+.argument-opening::after {content:'↗︎'}
+.argument-pair {scroll-margin-top:16px; min-width:0}
+.compare-toggle {display:grid; grid-template-columns:minmax(0,1fr) clamp(95px,15cqi,142px) minmax(0,1fr); align-items:stretch; text-align:center}
+.compare-first,.compare-second {display:flex; flex-direction:column; justify-content:center; align-items:center; gap:7px; padding:15px clamp(12px,2.1cqi,26px); border:1px solid #cdd2c6; background:#f6f3eb; border-radius:3px; text-wrap:balance; overflow-wrap:anywhere}
+.compare-text {display:block; font:400 clamp(15px,2.08cqi,19px)/1.25 var(--serif)}
+.compare-second {background:#e9eeea; border-color:#adbfba}
+.compare-first .fn-label {color:#64543e}
+.compare-verb {align-self:center; color:var(--loop); font:italic clamp(14px,1.93cqi,18px)/1.18 var(--serif); padding:0 8px 16px}
+.compare-arrow {display:block; width:100%; border-top:2px solid; position:relative; margin-top:8px}
+.compare-arrow::after {content:''; position:absolute; top:-6px; left:0; border-block:5px solid transparent; border-right:10px solid}
+.compare-icon {position:absolute; right:7px; top:3px; font:18px/1 var(--sans); color:var(--human)}
+.compare-icon::before {content:'+'}
+.compare-toggle[aria-expanded=true] .compare-icon::before {content:'−'}
+.compare-toggle:is(:hover,[aria-expanded=true]) .compare-verb {text-decoration:underline; text-underline-offset:3px}
+.compare-toggle:is(:hover,[aria-expanded=true]) :is(.compare-first,.compare-second),.show-loop .argument-opening,.argument-conflict .compare-toggle:hover,.argument-conflict .compare-toggle[aria-expanded=true] {box-shadow:inset 0 0 0 1.5px var(--loop); border-color:transparent}
+.argument-conflict .compare-toggle {display:block}
+.argument-conflict .compare-text {margin:7px auto; font-size:inherit; max-width:53ch}
+.argument-conflict .compare-verb {padding:0; font-size:16px}
+.argument-conflict + .argument-pair {margin-top:24px}
+.argument-conflict + .argument-pair .compare-second {color:white; background:var(--ink); border-color:var(--ink)}
+.argument-conflict + .argument-pair :is(.compare-second .fn-label,.compare-icon) {color:white}
+.comparison-body {margin:10px 0; padding:18px 0 12px; border-block:1px solid var(--line)}
+.comparison-body[hidden] {display:none}
+.comparison-note {font:clamp(16px,2.1cqi,19px)/1.45 var(--serif); max-width:72ch; margin:0 auto 14px; text-wrap:pretty}
+.passage-note {margin:0 0 8px; font-size:11px}
+.passage-columns {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(16px,3.2cqi,36px)}
+.passage-column {min-width:0; border-top:2px solid var(--human); padding-top:9px}
+.passage-options,.passage-turns,.argument-nav,.revision-trail {display:flex; align-items:center; flex-wrap:wrap; gap:5px}
+.passage-options {margin:0 0 9px}
+.passage-options .fn-label {margin-right:auto; color:var(--human)}
+.passage-content blockquote {margin:10px 0 14px; font:clamp(15px,1.9cqi,17px)/1.5 var(--serif); color:#34484b; text-wrap:pretty}
+.passage-turns {margin:7px 0}
+.passage-tab,.compare-source,.comparison-close {background:transparent; color:var(--human); border:1px solid #b8c6bf; padding:6px 8px; font:11px/1.3 var(--mono); border-radius:2px}
+.passage-tab[aria-pressed=true],.compare-source:hover,.passage-tab:hover {color:white; background:var(--human)}
+.passage-content>.compare-source,.comparison-close {text-align:left; font:500 13px/1.4 var(--sans); padding:0; border:none; text-decoration:underline; text-underline-offset:3px}
+.passage-content>.compare-source:hover,.comparison-close:hover {background:none; color:var(--loop)}
+.comparison-close {margin:14px auto 0; display:block; min-height:32px}
+.revision-trail {margin:14px 0; color:var(--loop)}
+.revision-trail .fn-label {margin-right:6px}
+.argument-nav {padding:10px 0 14px; margin-bottom:15px; border-block:1px solid var(--line)}
+.argument-nav .fn-label {width:100%; color:var(--accent); margin-bottom:4px}
+@container (max-width:559px) {
+ .argument-links {--inset:clamp(29px,8cqi,40px)}
+ .argument-question {padding-inline:14px}
+ #argument-pairs {gap:22px}
+ .compare-toggle {grid-template-columns:minmax(0,1fr)}
+ .compare-first,.compare-second {padding:13px 14px; gap:6px}
+ .compare-verb {display:flex; align-items:center; justify-content:center; padding:5px 0; gap:10px}
+ .compare-arrow {order:-1; width:0; height:24px; border-top:0; border-left:2px solid; margin:0}
+ .compare-arrow::after {top:0; left:-6px; border:5px solid transparent; border-bottom:10px solid; border-top:0}
+ .argument-opening,.argument-conflict .compare-toggle {padding:14px 15px}
+ .argument-conflict .compare-verb {display:block}
+ .compare-toggle .fn-label,.argument-opening .fn-label {font-size:10px}
+ .argument-conflict + .argument-pair .compare-toggle .compare-icon {color:var(--human)}
+ .passage-columns {grid-template-columns:minmax(0,1fr)}
+ .compare-source,.passage-tab {min-height:35px}
 }
