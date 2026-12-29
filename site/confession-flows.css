@@ -116,8 +116,7 @@
     "m50       m51"
     "r5        m52"
     "m54       m53"
-    "m55       m56"
-    "m58       m57"
+    "draft     draft"
     "m59       r6"
     "m60       correction"
     "m61       m62"
@@ -134,8 +133,8 @@
    grid-template-areas:
      "paper1" "origin" "m41" "m42" "m43" "r1" "m44" "r2" "principle"
      "m45" "r3" "m46" "m47" "m48" "m49" "r4" "m50"
-     "m51" "m52" "m53" "r5" "m54" "m55" "m56"
-     "m57" "m58" "r6" "m59" "m60" "correction" "m61" "m62" "paper2";
+     "m51" "m52" "m53" "r5" "m54" "draft"
+     "r6" "m59" "m60" "correction" "m61" "m62" "paper2";
    gap:32px; padding:22px clamp(39px,10cqi,48px);
  }
  .flow-exchange .flow-return {justify-self:start; width:72%; max-width:none}
@@ -145,10 +144,25 @@
 .flow-exchange .flow-node::after {content:none}
 .flow-exchange .fn-paper {padding:18px; font:400 clamp(20px,3cqi,26px)/1.12 var(--serif)}
 .flow-exchange .fn-insight {box-shadow:inset 0 0 0 1.4px var(--human); font-size:clamp(17px,2.3cqi,21px)}
-.flow-exchange .draft {background:#f4eee1; color:var(--ink); box-shadow:inset 0 0 0 1px var(--line); font-size:clamp(14px,1.92cqi,17px)}
-.flow-exchange .draft.fn-ai .fn-label {color:var(--loop)}
-.flow-exchange .draft.fn-human .fn-label {color:var(--human)}
+.flow-exchange .fn-draft {background:#f4eee1; color:var(--ink); box-shadow:inset 0 0 0 1px var(--line); font-size:clamp(15px,1.92cqi,18px); padding-block:12px}
+.flow-exchange .fn-draft .fn-label {color:var(--human)}
+.flow-exchange .fn-draft .fn-copy {display:block; margin:auto; max-width:64ch}
+.flow-exchange .fn-action {display:block; font:600 clamp(12px,1.6cqi,14px)/1.3 var(--sans); margin-bottom:9px}
+.flow-exchange .fn-note,.argument-opening .fn-note {font:500 clamp(11px,1.55cqi,13px)/1.45 var(--sans); white-space:pre-line; color:var(--human); opacity:1}
+.flow-exchange .fn-note {margin-top:9px}
+.flow-exchange .fn-draft .fn-note {text-decoration:underline; text-underline-offset:3px; margin-top:6px}
+.section-credits {display:grid; gap:10px; margin:12px 0 16px}
+.section-credits>div {border-left:2px solid var(--human); padding-left:10px}
+.section-credits>.credit-assistant {border-color:var(--accent)}
+.section-credits .fn-label {color:var(--human); font-size:10px; margin-bottom:4px}
+.section-credits p,.inspector .section-credits p {font:13px/1.48 var(--sans); color:var(--ink); margin:0; text-wrap:pretty}
+.section-credits .passage-turns {margin:6px 0 0}
+.section-credits .credit-assistant .compare-source {border-color:#d7b59c; color:#843e1c}
+.section-credits .credit-assistant .compare-source:hover {background:#8b4423; color:white}
+.draft-turns .compare-source {width:100%; text-align:left; padding:8px}
 .flow-exchange .fn-label {font:500 11px/1.3 var(--mono); margin:0 0 6px; letter-spacing:.018em}
+.flow-exchange .flow-node.return-contribution {outline:2px solid var(--human); outline-offset:3px}
+.flow-return .return-source {display:block; font:500 11px/1.4 var(--mono); color:var(--human); margin-bottom:4px}
 .flow-exchange .flow-node.current {outline:2px solid var(--loop); outline-offset:3px}
 .flow-exchange .flow-node:focus-visible {outline:3px solid var(--ink); outline-offset:4px}
 .flow-cases {display:grid; grid-template-columns:1fr 1fr; border-top:1px solid #ffffff70; margin-top:10px; padding-top:9px; font:400 clamp(13px,1.73cqi,16px)/1.25 var(--serif)}

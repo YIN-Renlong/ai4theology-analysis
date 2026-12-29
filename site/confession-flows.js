@@ -1,12 +1,13 @@
 // The drawings and the downloadable Mermaid use the same public source IDs and links.
 // Grouping the four topics in pairs keeps both branches legible on small screens.
 const node = (id, kind, label, text, source, note) => ({id, kind, label, text, source, note});
-const turn = (n, kind, text, id = 'm'+n) => {
+const turn = (n, kind, action, text) => {
   const source = 'F1-0'+n;
-  return node(id, kind, source+' · '+(kind === 'human' ? 'Renlong' : 'AI'), text, source);
+  const label = source+' · '+(kind === 'human' ? 'Renlong' : 'AI');
+  return {...node('m'+n, kind, label, text, source), action};
 };
-const human = (n, text, id) => turn(n, 'human', text, id);
-const ai = (n, text, id) => turn(n, 'ai', text, id);
+const human = (n, action, text) => turn(n, 'human', action, text);
+const ai = (n, action, text) => turn(n, 'ai', action, text);
 const article = (n, note) => node('paper'+n, 'paper', n===1?'Article I':'Article II',
   n===1?'The Confessional Affordance Without a Confessional Covenant':'Can a Penitent Trust an AI?', 'A'+n, note);
 
@@ -34,55 +35,85 @@ export const overview = {
   ]
 };
 
-// The article’s later formulation branches off the comparison in F1-044.
-// It is a reading of the exchange, not an extra turn in the transcript.
+// Each action summarises what the speaker contributed in the recorded turn.
+// Keep the insight, the comparison in prose and its formalisation distinct.
+const draft={
+  ...node('draft','draft','F1-055–058 · Editorial development',
+    'Renlong asks AI to drop the material covered in Article I and begin with the problem raised in the appendix.',
+    'F1-057','View all four turns'),
+  action:'Reshapes Article II',
+  sources:['F1-055','F1-056','F1-057','F1-058']
+};
 const steps = [
   article(1),
-  node('origin','insight','The former appendix · Article II §1','What happens once people know that a conversation may be reported?','A2-S01'),
-  human(41,'If someone changes accounts, could AI still appeal to that person’s conscience?'),
-  ai(42,'Identification and moral dialogue are distinct. How often people evade identification remains uncertain.'),
-  human(43,'Should we design for that possibility even if its frequency is unknown?'),
-  {...ai(44,'Compare two cases. Where could each intervention work?'), cases:[
+  node('origin','insight','The former appendix · Article II §1',
+    'What happens once people know that a conversation may be reported?','A2-S01',
+    'Renlong raises the problem in F1-041.'),
+  human(41,'Identifies a hidden assumption',
+    'Someone who changes accounts may evade identification, yet AI could still appeal to that person’s conscience.'),
+  ai(42,'Names the distinction',
+    'AI distinguishes identification from moral dialogue and questions how often people would evade identification.'),
+  human(43,'Compares the two cases',
+    'The design must allow for both cases. Targeted reporting needs a link to the person. Dialogue can continue with or without it.'),
+  {...ai(44,'Revises and formalises',
+    'AI accepts Renlong’s engineering objection and gives his comparison a mathematical form.'), cases:[
     {label:'Identifiable', text:'Targeted reporting and dialogue may both be possible.'},
     {label:'Unidentified', text:'Dialogue may remain possible when targeted reporting fails.'}
   ]},
-  node('principle','insight','Article II · §2 · Identity invariance','An appeal to conscience can remain possible when identification fails.','A2-S02'),
-  human(45,'Could an appeal to conscience become an occasion for conversion?'),
-  ai(46,'Ezekiel 33 connects warning with the call to turn, live and make restitution.'),
-  human(47,'Can AI invite someone to repent while reporting that same person?'),
-  ai(48,'An AI dedicated to pastoral dialogue?'),
-  human(49,'Would people actually use a separate pastoral AI?'),
-  ai(50,'One model could serve distinct purposes under separate authorities.'),
-  human(51,'Would people trust a reporting threshold?'),
-  ai(52,'State the rules before anyone speaks.'),
-  human(53,'Can the penitent verify who has access?'),
-  ai(54,'Require evidence for the promise of confidentiality.'),
-  human(55,'Develop the appendix into a separate article on trust.'),
-  ai(56,'The first draft repeats ground covered in Article I.'),
-  human(57,'Begin with the problem raised in the appendix.'),
-  ai(58,'The new draft begins with the possibility of evading identification.'),
-  human(59,'Restore the missing mathematical models and the reasoning that led to them.'),
-  ai(60,'The revised draft recovers the models and the history of the objections.'),
-  node('correction','ai','F2-028 · AI · Parallel thread','The exception for professional secrets does not apply to the sacramental seal.','F2-028'),
-  human(61,'Should the paragraph distinguish the two more carefully?'),
-  ai(62,'The revision distinguishes the sacramental seal, professional secrecy and the extra-sacramental internal forum.'),
+  node('principle','insight','Article II · §2 · Identity invariance',
+    'An appeal to conscience can remain possible when identification fails.','A2-S02',
+    'Renlong · Insight and comparison (041, 043)\nAI · Mathematical formalisation (044)'),
+  human(45,'Introduces a theological possibility',
+    'Even when identification fails, a conversation could become an occasion for conversion and prevent harm at its source.'),
+  ai(46,'Interprets Ezekiel 33',
+    'The duty to warn accompanies a call to turn, live and make restitution.'),
+  human(47,'Identifies a conflict',
+    'An AI that secretly reports someone may undermine its invitation to that same person to repent.'),
+  ai(48,'Proposes a separate system',
+    'A dedicated pastoral AI could keep confidential dialogue separate from reporting.'),
+  human(49,'Rejects the separate system',
+    'People may never choose a pastoral AI. Renlong proposes integrating pastoral dialogue into systems they already use.'),
+  ai(50,'Revises the design',
+    'AI revises its proposal. A shared model could serve distinct purposes under separate authorities.'),
+  human(51,'Challenges the threshold',
+    'A penitent may distrust even a narrow reporting rule. Renlong relates this problem to his research on data deletion.'),
+  ai(52,'Defines a prior condition',
+    'The forum must state its terms before disclosure. A later risk assessment cannot decide what was promised.'),
+  human(53,'Sets a test for trust',
+    'A promise of confidentiality is insufficient. The provider should be technically unable to read the conversation.'),
+  ai(54,'Examines implementation',
+    'AI compares possible architectures and asks what evidence could verify the limits on access.'),
+  draft,
+  human(59,'Calls for the missing models',
+    'Renlong insists on preserving the reasoning behind the models. Wider reach does not guarantee greater effectiveness.'),
+  ai(60,'Revises the draft',
+    'The draft restores the coverage models and the objections that shaped them.'),
+  {...node('correction','ai','F2-028 · AI · Parallel thread',
+    'The exception for professional secrets does not apply to the sacramental seal.','F2-028'),
+    action:'Clarifies the exception'},
+  human(61,'Compares the Catechism passages',
+    'Renlong asks for a revision to clarify whether the exceptions for professional secrets extend to the sacramental seal.'),
+  ai(62,'Revises the paragraph',
+    'In response to Renlong’s review, AI distinguishes the sacramental seal, professional secrecy and the extra-sacramental internal forum.'),
   article(2)
 ];
+// Endpoints show where the argument returns. The intervening contribution
+// that prompted a revision can belong to a different speaker.
 const returns = [
-  {id:'r1', from:'m44', to:'m42', label:'Reframes uncertainty',
-    note:'Frequency is still unknown. The possibility of failure now informs design.'},
-  {id:'r2', from:'principle', to:'m41', label:'Formalises the initial insight',
-    note:'The article generalises the observation about changing accounts into the identity-invariance principle.'},
-  {id:'r3', from:'m46', to:'principle', label:'Connects conscience to conversion',
-    note:'What can a conversation invite someone to do when identification fails?'},
-  {id:'r4', from:'m50', to:'m48', label:'Rethinks separation',
-    note:'Separate purposes and powers can coexist within one model.'},
-  {id:'r5', from:'m54', to:'m50', label:'Tests the promise',
-    note:'What evidence would show that the provider cannot read a disclosure?'},
-  {id:'r6', from:'m59', to:'m44', label:'Restores the coverage comparison',
-    note:'In 044 the model compares whom each intervention could reach. In 059 Renlong asks for that distinction to be restored in the draft.'},
+  {id:'r1', contributions:['m43'], from:'m44', to:'m42', label:'Reframes uncertainty',
+    note:'Renlong argues that the possibility of failure matters for design even before its frequency is known. AI revises its earlier assessment.'},
+  {id:'r2', contributions:['m41','m43'], from:'principle', to:'m41', label:'Formalises the initial insight',
+    note:'Renlong identifies the possibility in 041 and compares the two cases in 043. AI gives the comparison a formal model in 044.'},
+  {id:'r3', contributions:['m45'], from:'m46', to:'principle', label:'Connects conscience to conversion',
+    note:'Renlong proposes that dialogue could become an occasion for conversion. AI relates this possibility to warning, repentance and restitution in Ezekiel 33.'},
+  {id:'r4', contributions:['m49'], from:'m50', to:'m48', label:'Rethinks separation',
+    note:'Renlong challenges the assumption that people would choose a specialist system. AI revises its recommendation so that one model can serve distinct purposes.'},
+  {id:'r5', contributions:['m51','m53'], from:'m54', to:'m50', label:'Tests the promise',
+    note:'Renlong asks how a penitent could know whether the provider can read a disclosure. AI examines what evidence each design could offer.'},
+  {id:'r6', contributions:['m59'], from:'m59', to:'m44', label:'Restores the coverage comparison',
+    note:'Renlong asks for the missing models to be restored with the argument that led to them, preserving the distinction between reach and effectiveness.'},
 ];
-const sequence = steps.filter(n=>/^m\d+$/.test(n.id)).map(n=>n.id);
+const sequence=steps.filter(n=>/^m\d+$/.test(n.id)||n===draft).map(n=>n.id);
 export const exchange = {
   nodes: steps,
   edges: [
@@ -90,6 +121,72 @@ export const exchange = {
     ...sequence.slice(1).map((id,i)=>[sequence[i],id]),
     ['m44','principle'],['correction','m61'],['m62','paper2'],
     ...returns.map(({from,to,label})=>[from,to,'feedback',label])
+  ]
+};
+
+// Interpretive summaries of the publicly linked turns, separate from the
+// translated passages. An earlier question recalled by §14 is labelled as such.
+const credit=(speaker,sources,text)=>({speaker,sources,text});
+export const sectionCredits={
+  'A2-S01':[
+    credit('human',['F1-041','F1-043'],'Renlong anticipates account changes and argues that the design must allow for them.'),
+    credit('assistant',['F1-042','F1-044'],'AI distinguishes a foreseeable risk from a claim about how often it occurs.')
+  ],
+  'A2-S02':[
+    credit('human',['F1-041'],'Renlong observes that an appeal to conscience can survive the loss of identification.'),
+    credit('assistant',['F1-042','F1-044','F1-046'],'AI names the distinction, formalises Renlong’s comparison and qualifies what it establishes.')
+  ],
+  'A2-S03':[
+    credit('human',['F1-041','F1-043','F1-045'],'Renlong compares whom each intervention could reach and connects the difference to conversion.'),
+    credit('assistant',['F1-046'],'AI relates the argument to Ezekiel 33 and the call to make restitution.')
+  ],
+  'A2-S04':[
+    credit('human',['F1-047','F1-049'],'Renlong identifies a conflict between covert reporting and repentance and raises the risk of betrayal.'),
+    credit('assistant',['F1-048'],'AI examines how a conversation intended to help could also produce evidence.')
+  ],
+  'A2-S05':[
+    credit('human',['F1-061'],'Renlong compares the Catechism passages and requests a more precise account of exceptional disclosure.'),
+    credit('assistant',['F1-052','F2-028','F1-062'],'AI explains the threshold problem, clarifies which exception applies and revises the paragraph.')
+  ],
+  'A2-S06':[
+    credit('human',['F1-049'],'Renlong argues that people may never choose a specialist system and proposes integrating pastoral dialogue into existing ones.'),
+    credit('assistant',['F1-048','F1-050'],'AI revises its proposal and separates institutional powers within a shared system.')
+  ],
+  'A2-S07':[
+    credit('human',['F1-051','F1-053'],'Renlong brings his work on deletion into the discussion and proposes technical limits on the provider’s access as a condition of trust.'),
+    credit('assistant',['F1-054'],'AI examines who could read the content under different designs.')
+  ],
+  'A2-S08':[
+    credit('human',['F1-053'],'Renlong asks how a penitent could verify that the provider cannot read the conversation.'),
+    credit('assistant',['F1-052','F1-054'],'AI examines what evidence the system could provide about access in each session.')
+  ],
+  'A2-S09':[
+    credit('human',['F1-051'],'Renlong relates private processing to his earlier research and asks who can see the conversation.'),
+    credit('assistant',['F1-050','F1-052','F1-054'],'AI distinguishes a safety intervention within the conversation from a signal that triggers action outside it.')
+  ],
+  'A2-S10':[
+    credit('human',['F1-053'],'Renlong presses for a closer examination of the proposed distribution of powers.'),
+    credit('assistant',['F1-050','F1-052','F1-054'],'AI proposes separating powers and considers who controls access to the conversation.')
+  ],
+  'A2-S11':[
+    credit('human',['F1-049','F1-051'],'Renlong challenges a design in which a conversation that invites disclosure may lead to reporting.'),
+    credit('assistant',['F1-050','F1-052'],'AI explains how a change of purpose during a conversation could undermine the terms agreed before disclosure.')
+  ],
+  'A2-S12':[
+    credit('human',['F1-041'],'Renlong suggests that public knowledge of reporting could change how people use the system.'),
+    credit('assistant',['F1-042','F1-050','F1-052'],'AI examines how those changes could affect what is observed and how protection is evaluated.')
+  ],
+  'A2-S13':[
+    credit('human',['F1-047'],'Renlong identifies a tension between guiding someone towards repentance and reporting that person.'),
+    credit('assistant',['F1-046','F1-050','F1-054'],'AI distinguishes the person’s free response from the role of AI and examines how to divide responsibility for the system.')
+  ],
+  'A2-S14':[
+    {...credit('human',['F1-041'],'Renlong asks whether reporting could drive danger out of sight while leaving it unresolved.'),context:true},
+    credit('assistant',['F1-042','F1-048','F1-052','F1-054'],'AI compares the risks that remain under each design and qualifies the claims about protection.')
+  ],
+  'A2-S15':[
+    credit('human',['F1-041','F1-053'],'Renlong proposes moral dialogue without identification and later asks what could justify trust in the provider.'),
+    credit('assistant',['F1-050','F1-054'],'AI develops the separation of powers and the conditions under which limits on access could be verified.')
   ]
 };
 
@@ -107,7 +204,7 @@ export const comparisons = [
   {id:'seal', first:[18,19], second:[5], verb:'Clarifies',
     earlier:'What does the sacramental seal protect?',
     later:'What confidentiality can an AI forum truthfully promise?',
-    reading:'The revision distinguishes the sacramental seal, professional secrecy and the extra-sacramental internal forum. A limit on the provider’s access does not confer sacramental status.',
+    reading:'Renlong’s comparison of the Catechism passages prompts a revision. AI clarifies the scope of the exception and distinguishes the extra-sacramental internal forum. A limit on the provider’s access does not confer sacramental status.',
     revision:['F2-028','F1-061','F1-062']},
   {id:'verification', first:[25], second:[7,8,9], verb:'Tests',
     earlier:'Confidentiality depends on how the system handles a disclosure.',
@@ -136,7 +233,8 @@ const pairNode=(pair,first)=>{
     first?pair.earlier:pair.later,sectionId(part,sections[0]));
 };
 const adaptation=node('adaptation','insight','Article II · §1 · The appendix',
-  'If people change accounts to avoid reporting, what can the conversation still achieve?', 'A2-S01');
+  'Renlong observes that changing accounts may prevent targeted reporting while leaving an appeal to conscience possible.',
+  'A2-S01','Initial insight (F1-041) · Comparison (F1-043)');
 const conflict=node('conflict','insight','Article II · §14 · The unresolved conflict',
   'Reporting may protect someone at risk. Could it also deter others from seeking help?', 'A2-S14');
 const ending=comparisons.at(-1);
@@ -155,7 +253,8 @@ export function mermaid(graph) {
   const rows=['flowchart TD'];
   for (const n of graph.nodes) {
     const cases=(n.cases||[]).map(c=>c.label+' — '+c.text);
-    const label=[n.label,n.text,...cases].filter(Boolean).join('<br/>');
+    const note=graph!==overview&&!n.sources?n.note?.replaceAll('\n','<br/>'):null;
+    const label=[n.label,n.action,n.text,...cases,note].filter(Boolean).join('<br/>');
     rows.push('    n_'+n.id+'["'+label+'"]:::'+n.kind);
   }
   for (const [from,to,type,label] of graph.edges) {
@@ -182,9 +281,10 @@ function sourceNode(n) {
   button.type='button';
   button.dataset.step=n.id;
   const key=/^F\d$/.test(n.source)?'flowThread':/^F\d-/.test(n.source)?'message':'source';
-  button.dataset[key]=n.source;
-  button.title='Inspect '+n.source;
+  if(!n.sources)button.dataset[key]=n.source;
+  button.title=n.sources?'Inspect '+n.sources.join(', '):'Inspect '+n.source;
   if(n.label)button.append(element('span','fn-label',n.label));
+  if(n.action)button.append(element('span','fn-action',n.action));
   button.append(element('span','fn-copy',n.text));
   if(n.cases){
     const split=element('span','flow-cases');
@@ -291,18 +391,21 @@ function mountExchange(map) {
   // Place each keyboard-accessible comparison directly after its source.
   for(const n of steps){
     const button=nodes[n.id];
-    if(['m55','m56','m57','m58'].includes(n.id))button.classList.add('draft');
     button.style.gridArea=n.id;
     button.id='argument-'+n.id;
     map.append(button);
-    for(const {id,from,to,label,note} of returns){
+    for(const {id,from,to,label,note,contributions} of returns){
       if(from!==n.id)continue;
       const tag=element('button','flow-return');
       tag.type='button';
       tag.style.gridArea=id;
       tag.dataset.return=id;
       tag.setAttribute('aria-expanded','false');
-      const detail=element('span','explain',note);
+      const detail=element('span','explain');
+      const refs=contributions.map(key=>nodes[key].dataset.message).join(', ');
+      detail.append(element('span','return-source','Renlong · '+refs),note);
+      detail.id='return-note-'+id;
+      tag.setAttribute('aria-controls',detail.id);
       detail.hidden=true;
       tag.append(element('span','number',ref(from)+' → '+ref(to)),element('span','words',label),detail);
       tag.addEventListener('click',()=>{
@@ -314,6 +417,7 @@ function mountExchange(map) {
         }
         for(const [key,button] of Object.entries(nodes)){
           button.classList.toggle('current',active!==null&&(key===from||key===to));
+          button.classList.toggle('return-contribution',active!==null&&contributions.includes(key));
         }
         draw();
       });
@@ -385,8 +489,8 @@ function mountExchange(map) {
         trace(null,[right?a.r+5:a.l-5,a.y],[right?b.l-8:b.r+8,b.y]);
       }else{
         // Longer gaps in the single column contain an interactive note.
-        let x=a.x;
-        if(stacked&&b.t-a.b>rowGap+1)x=a.l+a.w*(from==='m58' ? .13 : .87);
+        let x=from==='draft'?b.x:a.x;
+        if(stacked&&b.t-a.b>rowGap+1)x=a.l+a.w*(from==='draft' ? .13 : .87);
         trace(null,[x,a.b+5],[x,b.t-8]);
       }
     }
@@ -424,11 +528,28 @@ function mountExchange(map) {
 
 // Reuse the public section excerpts and the dashboard's source inspector.
 // A comparison has one tab per section, so a long passage can be read in place.
-function mountArticleLinks({detail:{data}}){
+function mountArticleLinks({detail:{data,inspector}}){
   const root=document.getElementById('argument-pairs');
   const sections=new Map(data.articles.flatMap(a=>a.sections.map(s=>[s.id,s])));
   const messages=new Map(data.messages.map(m=>[m.id,m]));
-  const turns=new Map(steps.filter(n=>/^F/.test(n.source)).map(n=>[n.source,document.getElementById('argument-'+n.id)]));
+  const turns=new Map();
+  for(const n of steps){
+    const el=document.getElementById('argument-'+n.id);
+    for(const id of n.sources||[n.source])if(/^F/.test(id))turns.set(id,el);
+  }
+  const draftButton=turns.get(draft.source);
+  draftButton.addEventListener('click',()=>{
+    const list=element('ul','evidence-list draft-turns');
+    for(const id of draft.sources){
+      const m=messages.get(id);
+      const link=source(id,id+' · '+(m.speaker==='human'?'Renlong':'AI'));
+      link.append(element('small','',m.title));
+      const item=element('li','evidence-item');
+      item.append(link);
+      list.append(item);
+    }
+    inspector('How the appendix became Article II',draft.label,list.outerHTML,draft.sources);
+  });
   const entries=[];
   let selected=null;
   function button(cls,text){
@@ -442,6 +563,19 @@ function mountArticleLinks({detail:{data}}){
     link.title=messages.get(id)?.title||sections.get(id)?.title||id;
     return link;
   }
+  function contributionNotes(id){
+    const notes=element('div','section-credits');
+    for(const credit of sectionCredits[id]){
+      const item=element('div','credit-'+credit.speaker);
+      if(credit.context)item.append(element('span','fn-label','Earlier question · §1'));
+      const copy=element('p','',credit.text);
+      const links=element('div','passage-turns');
+      for(const mid of credit.sources)links.append(source(mid,mid));
+      item.append(copy,links);
+      notes.append(item);
+    }
+    return notes;
+  }
   function column(label,ids){
     const card=element('div','passage-column');
     const choices=element('div','passage-options');
@@ -453,9 +587,13 @@ function mountArticleLinks({detail:{data}}){
       choices.querySelectorAll('button').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.passage===id)));
       const title=source(id,s.title+' ↗︎');
       const quote=element('blockquote','',s.excerpt);
-      const refs=element('div','passage-turns');
-      for(const message of s.source_ids)refs.append(source(message,message));
-      content.replaceChildren(title,quote,element('span','fn-label','Related turns'),refs);
+      if(sectionCredits[id]){
+        content.replaceChildren(title,contributionNotes(id),quote);
+      }else{
+        const refs=element('div','passage-turns');
+        for(const message of s.source_ids)refs.append(source(message,message));
+        content.replaceChildren(title,quote,element('span','fn-label','Related turns'),refs);
+      }
     }
     for(const id of ids){
       const tab=button('passage-tab','§'+sections.get(id).position);
@@ -632,11 +770,12 @@ function mountArticleLinks({detail:{data}}){
       nav.append(el);
     }
     if(id==='A2-S01'){
-      for(const key of ['m53','m55','m57']){
-        const step=steps.find(n=>n.id===key);
-        const el=source(step.source,step.source+' · '+({m53:'The appendix',m55:'A separate article',m57:'A new opening'})[key]);
-        nav.append(el);
+      for(const [mid,title] of [['F1-053','The appendix'],['F1-055','A separate article'],['F1-057','A new opening']]){
+        nav.append(source(mid,mid+' · '+title));
       }
+    }
+    if(draft.sources.includes(id)){
+      jump('Inspect all four editorial turns',()=>draftButton.click());
     }
     const turn=turns.get(id);
     if(turn)jump('Show '+id+' in the graph',()=>{
@@ -657,6 +796,7 @@ function mountArticleLinks({detail:{data}}){
       });
     }
     content.querySelector('h2').after(nav);
+    if(sectionCredits[id])nav.before(contributionNotes(id));
   });
 }
 

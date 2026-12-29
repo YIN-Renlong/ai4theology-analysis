@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {overview, exchange, comparisons, argument, mermaid} from '../site/confession-flows.js';
+import {overview, exchange, comparisons, argument, mermaid, sectionCredits} from '../site/confession-flows.js';
 
 const read=path=>readFileSync(new URL('../site/'+path,import.meta.url),'utf8');
 const data=JSON.parse(read('data/confession-analysis.json'));
@@ -19,7 +19,11 @@ test('each map connects public sources and exports those same edges in Mermaid',
     const lines=src.split('\n').map(l=>l.trim());
     for(const n of g.nodes) {
       assert.ok(sources.has(n.source),n.source);
-      assert.ok(src.includes('n_'+n.id+'["'));
+      const line=lines.find(l=>l.startsWith('n_'+n.id+'["'));
+      assert.ok(line,n.id);
+      if(['human','ai','draft'].includes(n.kind)){
+        assert.ok(n.action?.trim() && line.includes(n.action),n.id+' action');
+      }
       if(n.kind==='thread')assert.ok(n.label.includes(data.messages.filter(m=>m.thread===n.source).length+' messages'));
       if(['human','ai'].includes(n.kind))assert.equal(messages.get(n.source).speaker,n.kind==='human'?'human':'assistant');
     }
@@ -37,9 +41,11 @@ test('both written arguments preserve the editorial links and the independent ap
 });
 
 test('the appendix leads into F1 and the cross-thread correction precedes Article II',()=>{
-  const turns=Array.from({length:22},(_,i)=>41+i);
+  const turns=Array.from({length:22},(_,i)=>41+i).filter(n=>n<55||n>58);
+  const sequence=turns.map(n=>'m'+n);
+  sequence.splice(sequence.indexOf('m59'),0,'draft');
   const nodes=new Map(exchange.nodes.map(n=>[n.id,n]));
-  assert.equal(nodes.size,turns.length+5);
+  assert.equal(nodes.size,sequence.length+5);
   for(const n of turns){
     const turn=nodes.get('m'+n);
     assert.equal(turn.source,'F1-0'+n);
@@ -55,9 +61,20 @@ test('the appendix leads into F1 and the cross-thread correction precedes Articl
     assert.ok(sections.get('A2-S05').source_ids.includes(nodes.get(id).source),id);
   }
   const forward=exchange.edges.filter(e=>e[2]!=='feedback').map(([a,b])=>a+'>'+b);
-  const expected=turns.slice(1).map(n=>'m'+(n-1)+'>m'+n);
+  const expected=sequence.slice(1).map((id,i)=>sequence[i]+'>'+id);
   expected.push('paper1>origin','origin>m41','m44>principle','correction>m61','m62>paper2');
   assert.deepEqual(forward.sort(),expected.sort());
+});
+
+test('one editorial step preserves all four turns and the decision to restart at the appendix',()=>{
+  for(const graph of [exchange,argument]){
+    const draft=graph.nodes.find(n=>n.id==='draft');
+    assert.equal(draft.kind,'draft');
+    assert.equal(draft.source,'F1-057');
+    assert.deepEqual(draft.sources,['F1-055','F1-056','F1-057','F1-058']);
+    for(const id of draft.sources)assert.ok(messages.has(id),id);
+    assert.ok(!graph.nodes.some(n=>/^m5[5-8]$/.test(n.id)));
+  }
 });
 
 test('both identity cases belong to F1-044 and appear in its Mermaid node',()=>{
@@ -101,6 +118,38 @@ test('section comparisons cover Article II and point to evidence from both artic
     }
   }
   assert.deepEqual(covered.sort(),data.articles.find(a=>a.id==='A2').sections.map(s=>s.id).sort());
+});
+
+test('Article II credits match the recorded speaker and the evidence for each section',()=>{
+  const sectionIds=data.articles.find(a=>a.id==='A2').sections.map(s=>s.id);
+  assert.deepEqual(Object.keys(sectionCredits).sort(),sectionIds.sort());
+  for(const [id,credits] of Object.entries(sectionCredits)){
+    assert.deepEqual(credits.map(c=>c.speaker).sort(),['assistant','human'],id);
+    for(const credit of credits){
+      assert.ok(credit.text.trim() && credit.sources.length,id);
+      const contextual=id==='A2-S14'&&credit.speaker==='human';
+      assert.equal(Boolean(credit.context),contextual,id+' '+credit.speaker);
+      // §14 has only AI turns in its direct alignment. The return to §1
+      // supplies context for the earlier observation about account changes.
+      const evidence=sections.get(contextual?'A2-S01':id).source_ids;
+      for(const source of credit.sources){
+        assert.ok(evidence.includes(source),id+' '+source);
+        assert.equal(messages.get(source)?.speaker,credit.speaker,id+' '+source);
+      }
+    }
+  }
+});
+
+test('conceptual proposals, objections, formalisation and correction retain their source turns',()=>{
+  for(const [number,speaker,source] of [
+    [1,'human','F1-041'],[1,'human','F1-043'],
+    [2,'human','F1-041'],[2,'assistant','F1-044'],
+    [5,'human','F1-061'],[5,'assistant','F1-062'],
+    [6,'human','F1-049'],[7,'human','F1-053'],[14,'human','F1-041']
+  ]){
+    const id=sectionId(2,number);
+    assert.ok(sectionCredits[id].some(c=>c.speaker===speaker&&c.sources.includes(source)),id+' '+source);
+  }
 });
 
 test('the complete graph connects the conversation, comparisons and return to the appendix',()=>{
