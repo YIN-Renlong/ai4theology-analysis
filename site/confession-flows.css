@@ -7,8 +7,6 @@
 .flow-figure figcaption a {color:var(--human); display:inline-block}
 .flow-tools {padding:14px 22px; border-bottom:1px solid var(--line); display:flex; gap:10px 18px; align-items:center; justify-content:space-between; flex-wrap:wrap; color:#52635e; font-size:11px}
 .flow-tools a {color:var(--human); font:10px var(--mono); white-space:nowrap}
-.flow-tools label {cursor:pointer; display:flex; align-items:center; gap:6px; color:var(--ink)}
-.flow-tools input {width:16px; height:16px; accent-color:var(--human); margin:0}
 .flow-tools .legend {gap:16px}
 .flow-end {border-top:1px solid var(--line); border-bottom:0}
 .flow-expand {margin:25px 0 38px}
@@ -25,7 +23,7 @@
 .flow-map {isolation:isolate; display:grid; position:relative; gap:32px 20px; padding:26px 0; margin-inline:22px; align-items:stretch}
 .flow-map svg {position:absolute; height:100%; width:100%; inset:0; z-index:-1; pointer-events:none; overflow:visible}
 .flow-map svg g path {stroke:#597674; fill:none; stroke-width:1.45}
-.flow-map svg .flow-editorial,.flow-map svg .flow-feedback {stroke:var(--accent); stroke-dasharray:5 4}
+.flow-map svg .flow-editorial {stroke:var(--accent); stroke-dasharray:5 4}
 .flow-node {margin:0; position:relative; display:flex; flex-direction:column; justify-content:center; gap:6px; align-items:center; text-align:center; padding:15px 13px; border:1px solid #b4c0b3; border-radius:3px; min-width:0; background:var(--wash); color:var(--ink); line-height:1.3; font-family:var(--serif); font-size:clamp(16px,2.15cqi,20px); text-wrap:balance; overflow-wrap:anywhere}
 .flow-node::after {content:'↗'; font:12px var(--sans); position:absolute; right:6px; top:2px; opacity:.68}
 .flow-node:hover,.flow-node.is-selected,.flow-node:focus {outline:2px solid var(--ink); outline-offset:3px}
@@ -36,15 +34,12 @@
 .fn-opening,.fn-paper {background:var(--ink); border-color:var(--ink); color:white}
 .fn-opening,.fn-insight,.fn-paper {font-size:clamp(18px,2.35cqi,23px)}
 .fn-thread,.fn-human {color:white; background:var(--human); border-color:var(--human)}
-.fn-ai,.fn-qualification,.flow-overview .fn-paper {background:#995531; border-color:#995531; color:white}
-.fn-qualification {background:#faeee5; border-color:var(--assistant); color:#693619}
+.fn-ai,.flow-overview .fn-paper {background:#995531; border-color:#995531; color:white}
 .fn-insight {border:1.5px solid var(--human); padding:20px}
 .fn-insight .fn-label {color:var(--human); font-weight:bold}
-.fn-topic,.fn-case,.fn-draft {font-size:clamp(14px,1.8cqi,17px)}
+.fn-topic {font-size:clamp(14px,1.8cqi,17px)}
 .fn-topic {padding:14px 12px}
 .fn-bridge {color:var(--accent); border-style:none; font-size:16px; font-style:italic; padding:4px 16px; background:transparent; justify-self:center}
-.fn-case {background:var(--paper)}
-.fn-case .fn-label {color:var(--human)}
 .flow-overview {grid-template-columns:repeat(4,minmax(0,1fr));grid-template-areas:
  "opening opening opening opening"
  "f3 f3 f1 f1"
@@ -58,22 +53,11 @@
 .flow-overview [data-step="f2"] {align-self:center}
 .flow-overview .fn-thread {font-size:clamp(16px,2.1cqi,21px)}
 .flow-overview .fn-paper .fn-copy {font-style:italic}
-.flow-exchange {grid-template-columns:19fr 31fr 31fr 19fr; row-gap:28px; column-gap:14px}
-.flow-exchange .flow-node {grid-column:2/4; padding:13px 18px}
-.flow-exchange .fn-case {grid-column:2/3; padding-inline:10px}
-.flow-exchange [data-step="unknown"] {grid-column:3/4}
-.flow-return {position:absolute; transform:translate(-50%,-50%); width:18%; max-width:150px; font:italic 15px/1.3 var(--serif); color:#834426; padding:9px 3px; border:none; text-align:center; background:var(--panel); text-wrap:balance}
-.flow-ref {display:block; margin-top:5px; white-space:nowrap; font:10px/1.4 var(--mono); letter-spacing:.02em}
-.flow-ref::before {content:'↖ '}
-.flow-return:hover .flow-ref {text-decoration:underline; text-underline-offset:3px}
-.without-feedback .flow-feedback,.without-feedback .flow-return {display:none}
 @container (max-width:680px) {
  .flow-map {margin-inline:12px; column-gap:12px}
  .flow-tools,.flow-figure figcaption,.flow-expand summary,.flow-intro {padding-inline:14px}
- .flow-return {font-size:13px}
  .flow-node {padding-inline:10px}
  .fn-label {font-size:9px}
- .flow-map .fn-case {font-size:14px}
 }
 @container (max-width:565px) {
  .flow-map {margin-inline:10px; column-gap:9px; row-gap:26px; padding-block:21px}
@@ -97,21 +81,66 @@
  .fn-note {font-size:9px}
  .fn-bridge {padding:4px 10px; font-size:15px}
  .fn-label {font-size:9px; letter-spacing:.025em}
- .flow-exchange {grid-template-columns:9fr 41fr 41fr 9fr; column-gap:7px}
- .flow-exchange .flow-node {padding:14px 10px}
- .flow-exchange .fn-case {padding:14px 6px}
- .flow-map .flow-return {width:26px; min-height:44px; padding:6px 0; font-size:0; border-radius:2px; background:#fbfaf6}
- .flow-ref {writing-mode:vertical-rl; transform:rotate(180deg); font-size:10px; margin:auto}
- .flow-ref::before {content:none}
  .flow-tools .legend {gap:11px}
 }
 @container (max-width:310px) {
- .flow-exchange .fn-case {padding-inline:3px}
- .flow-exchange .fn-case .fn-label {letter-spacing:0}
  .flow-overview [data-step="f2"] {padding-inline:2px}
 }
 @media print {
  .flow-map {margin-inline:12px}
  .flow-node {break-inside:avoid; print-color-adjust:exact}
  .flow-tools a,.flow-node::after {display:none}
+}
+
+/* Figure 02. Solid return paths surround the arguments they reconsider. */
+.flow-expand {--course:#587a78; --loop:#9f4822}
+.flow-expand .legend {width:100%; font-size:12px}
+.flow-expand .legend span:nth-child(3) {margin-left:auto}
+.flow-expand .edge-key {position:relative; background:var(--course); height:2px; margin-right:4px; border:none}
+.flow-expand .edge-key::after {content:''; position:absolute; right:-3px; top:50%; transform:translateY(-50%); border-block:4px solid transparent; border-left:6px solid var(--course)}
+.flow-expand .return-key {--course:var(--loop); height:3px}
+.flow-exchange {position:relative; isolation:isolate; margin:0 12px}
+.flow-exchange .tracks {position:absolute; inset:0; width:100%; height:100%; overflow:visible; z-index:-1; pointer-events:none}
+.flow-exchange button,.flow-exchange .tagline {position:absolute; transform:translate(-50%,-50%); text-align:center; text-wrap:balance; letter-spacing:0; white-space:normal}
+.flow-exchange button {display:block; border:0; margin:0; overflow-wrap:anywhere}
+.flow-exchange .flow-node {font:400 clamp(15px,2.08cqi,19px)/1.23 var(--serif); padding:12px 11px 13px; min-height:54px}
+.flow-exchange .flow-node::after {content:none}
+.flow-exchange .fn-paper {padding:18px; font:400 clamp(20px,3cqi,26px)/1.12 var(--serif)}
+.flow-exchange .fn-insight {box-shadow:inset 0 0 0 1.4px var(--human); font-size:clamp(17px,2.3cqi,21px)}
+.flow-exchange .draft {background:#f4eee1; color:var(--ink); box-shadow:inset 0 0 0 1px var(--line); font-size:clamp(14px,1.92cqi,17px)}
+.flow-exchange .draft.fn-ai .fn-label {color:var(--loop)}
+.flow-exchange .draft.fn-human .fn-label {color:var(--human)}
+.flow-exchange .fn-label {font:500 11px/1.3 var(--mono); margin:0 0 6px; letter-spacing:.018em}
+.flow-exchange .flow-node.current {outline:2px solid var(--loop); outline-offset:3px}
+.flow-exchange .flow-node:focus-visible {outline:3px solid var(--ink); outline-offset:4px}
+.flow-cases {display:grid; grid-template-columns:1fr 1fr; border-top:1px solid #ffffff70; margin-top:10px; padding-top:9px; font:400 clamp(13px,1.73cqi,16px)/1.25 var(--serif)}
+.flow-cases>span {padding:2px 7px}
+.flow-cases>span+span {border-left:1px solid #ffffff66}
+.flow-cases b {display:block; font:500 11px/1.3 var(--mono); margin-bottom:4px; text-transform:uppercase}
+.flow-return {background:transparent; color:var(--loop); font:italic 400 clamp(16px,2.32cqi,21px)/1.16 var(--serif); padding:2px; min-height:44px}
+.flow-return .number {display:block; font:500 11px/1.25 var(--mono); margin-bottom:5px; letter-spacing:.035em}
+.flow-return:hover .words,.flow-return[aria-expanded=true] .words {text-decoration:underline; text-underline-offset:3px}
+.flow-return .explain:not([hidden]) {display:block; font:400 14px/1.35 var(--serif); margin-top:8px; color:var(--ink); text-wrap:pretty}
+.flow-exchange .route {stroke:var(--course); stroke-width:1.9; fill:none; stroke-linecap:round}
+.flow-exchange .route.return {stroke:var(--loop); stroke-width:3}
+.flow-exchange .route.return.active {stroke-width:4.6}
+.flow-exchange .tagline {font:500 11px/1.25 var(--mono); color:var(--loop); writing-mode:vertical-rl; white-space:nowrap; letter-spacing:.06em; transform:translate(-50%,-50%) rotate(180deg)}
+@container (max-width:679px) {
+ .flow-expand .legend {display:grid; grid-template-columns:auto auto; gap:7px 12px}
+ .flow-expand .legend span:nth-child(3) {margin:0}
+ .flow-exchange {margin:0 7px}
+ .flow-exchange .flow-node {padding:10px 9px 11px; font-size:clamp(15px,3.85cqi,18px)}
+ .flow-exchange .fn-label,.flow-return .number,.flow-exchange .tagline {letter-spacing:0}
+ .flow-return {font-size:clamp(15px,3.7cqi,18px)}
+ .flow-return .explain:not([hidden]) {font-size:13px}
+ .flow-cases>span {padding-inline:4px}
+ .flow-exchange .fn-paper {padding:14px; font-size:20px}
+}
+
+@container (max-width:350px) {
+ .flow-return {padding-inline:0; font-size:clamp(13px,4.55cqi,15px)}
+ .flow-return .number {font-size:10px}
+ .flow-cases {grid-template-columns:1fr}
+ .flow-cases>span+span {border-left:0; border-top:1px solid #ffffff66; margin-top:6px; padding-top:8px}
+ .flow-expand .legend {font-size:11px}
 }
