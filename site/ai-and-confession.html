@@ -11,12 +11,14 @@
 <link rel="stylesheet" href="confession-audit.css?v=c47a7eea28f4">
 <link rel="stylesheet" href="confession-dynamics.css?v=78d3b7516613">
 <link rel="stylesheet" href="confession-pathways.css?v=d280089e991a">
+<link rel="stylesheet" href="confession-flows.css?v=6c620a7d9647">
+<script type="module" src="confession-flows.js?v=84f455f41e98"></script>
 <script type="module" src="confession-dynamics.js?v=9000fd03d8cc"></script>
 <script type="module" src="confession-pathways.js?v=db62eb8cac93"></script>
 <script type="module" src="confession-audit.js?v=cdb2dd81e460"></script>
 <script type="module" src="confession-development.js?v=14d67fbebce7"></script>
 <script type="module" src="confession-inquiry.js?v=0e66c01c236b"></script>
-<script type="module" src="confession.js?v=9077dc35e55d"></script>
+<script type="module" src="confession.js?v=0e21dd2aa517"></script>
 </head>
 <body>
 <a class="skip-link" href="#inquiry-main">Skip to the inquiry</a>
@@ -25,12 +27,23 @@
  <div class="running-head"><a href="index.html">AI4THEOLOGY <span>Research atlas</span></a><span>YIN Renlong · Human–AI inquiry</span></div>
  <div class="hero"><div><p class="eyebrow">Confession, confidentiality &amp; institutional power</p><h1>An inquiry<br><em>in relation.</em></h1></div><div class="hero-copy"><p>What changes when intimate conversation becomes an institutional record?</p><p>Follow three conversations into two articles. Explore how questions, objections and distinctions develop—and inspect the public passages behind each connection.</p><a class="audit-jump" href="#interaction-dynamics">Compare replies <span aria-hidden="true">↓</span></a> <a class="audit-jump" href="#evidence-checks">Explore the evidence checks <span aria-hidden="true">↓</span></a><div class="edition-mark"><span class="status-dot"></span> Selected public record · Provisional interpretation</div></div></div>
 </header>
-<nav class="page-nav" aria-label="Jump to a view"><a href="#conversation"><span>01</span> Conversations</a><a href="#development-evidence">Contribution</a><a href="#inquiry-comparison">Direction &amp; uptake</a><a href="#inquiry-paths">Question paths</a><a href="#learning-evidence">Involvement</a><a href="#patterns"><span>02</span> Patterns</a><a href="#interaction-dynamics">Interaction dynamics</a><a href="#recurrence"><span>03</span> Recurrence</a><a href="#evidence-checks">Evidence checks</a><a href="#proposals"><span>04</span> Proposals</a><a href="#articles"><span>05</span> Articles</a><a href="#method">Method</a></nav>
+<nav class="page-nav" aria-label="Jump to a view"><a href="#inquiry-map">Inquiry map</a><a href="#conversation"><span>01</span> Conversations</a><a href="#argument-flow">Feedback loops</a><a href="#development-evidence">Contribution</a><a href="#inquiry-comparison">Direction &amp; uptake</a><a href="#inquiry-paths">Question paths</a><a href="#learning-evidence">Involvement</a><a href="#patterns"><span>02</span> Patterns</a><a href="#interaction-dynamics">Interaction dynamics</a><a href="#recurrence"><span>03</span> Recurrence</a><a href="#evidence-checks">Evidence checks</a><a href="#proposals"><span>04</span> Proposals</a><a href="#articles"><span>05</span> Articles</a><a href="#method">Method</a></nav>
 <main id="inquiry-main">
  <div id="load-status" class="load-status" role="status">Loading the public research record…</div>
  <div id="overview" class="overview" aria-label="Corpus overview"></div>
  <div class="workspace">
   <div class="main-column">
+   <section id="inquiry-map" class="chapter flow-section" aria-labelledby="inquiry-map-title">
+    <div class="section-head">
+     <div><p class="eyebrow">Figure 01 / The inquiry</p><h2 id="inquiry-map-title">How did three conversations<br><em>develop into two articles?</em></h2></div>
+     <p>What began as an appendix to the first article became a second inquiry into trust. The arrows trace connections between questions and passages. Each conversation has its own chronology.</p>
+    </div>
+    <figure class="flow-figure" aria-labelledby="inquiry-map-title">
+     <div class="flow-tools"><span>Select a thread, question or article to inspect its sources.</span><a data-mermaid="overview" download="three-conversations.mmd">Mermaid source ↓</a></div>
+     <div id="thread-flow" class="flow-map flow-overview"></div>
+     <figcaption>The dashed links trace the contribution of the Italian translation and subsequent revisions (F2). <a href="#argument-flow">Follow one exchange through its revisions ↓</a></figcaption>
+    </figure>
+   </section>
    <section id="conversation" class="chapter"><div class="section-head"><div><p class="eyebrow">01 / The public record</p><h2>Three threads.<br><em>A shared inquiry.</em></h2></div><p>Every turn remains visible, including editorial work. Positions belong to their own thread; this grouping does not imply a global timeline.</p></div>
     <form id="filters" class="filters" aria-label="Filter the research record"><label>Thread<select name="thread"><option value="all">All threads</option></select></label><label>Speaker<select name="speaker"><option value="all">Both speakers</option><option value="human">Human</option><option value="assistant">AI assistant</option></select></label><label>Phase<select name="phase"><option value="all">All phases</option><option value="inquiry">Inquiry</option><option value="reflection">Reflection</option><option value="drafting">Drafting</option><option value="translation">Translation</option><option value="editorial">Editorial</option></select></label><label>Theme<select name="theme"><option value="all">All themes</option></select></label><button type="reset" class="quiet-button">Reset filters</button></form>
     <div class="plot-caption"><p id="filter-summary" aria-live="polite"></p><div class="legend"><span><i class="key human"></i>Human</span><span><i class="key assistant"></i>AI assistant</span><span><i class="key excluded"></i>Editorial / excluded</span></div></div>
@@ -38,7 +51,21 @@
     <div id="episodes" class="episodes"></div>
     <div class="figure-card"><div class="figure-head"><h3>Documented responses</h3><span class="metric-label">Typed interpretive relationships</span></div><p class="figure-note">Arrows point from an earlier contribution to the later contribution that develops, challenges or revises it. Cross-thread edges establish particular dependencies only. This layout is not a timeline.</p><div class="relation-controls"><label class="compact-control">Relationship<select id="relation-type"><option value="all">All types</option></select></label><label class="compact-control">Source thread<select id="relation-source-thread"><option value="all">All threads</option></select></label><label class="compact-control">Target thread<select id="relation-target-thread"><option value="all">All threads</option></select></label></div><p id="relation-summary" class="figure-note"></p><div id="relationship-map" class="chart-scroll"></div><details class="relationship-index"><summary id="relationship-index-label">Browse the documented links</summary><div id="relationship-list"></div></details></div>
    </section>
-   <section id="development-evidence" class="chapter"><div class="section-head"><div><p class="eyebrow">Development / Contribution / Tension</p><h2>What changes<br><em>the argument?</em></h2></div><p>Compare contributions to selected argument developments, then follow three connected strands from an earlier problem to a revised position.</p></div><div id="development-evidence-content"></div></section>
+   <section id="development-evidence" class="chapter"><div class="section-head"><div><p class="eyebrow">Development / Contribution / Tension</p><h2>What changes<br><em>the argument?</em></h2></div><p>Compare contributions to selected argument developments, then follow three connected strands from an earlier problem to a revised position.</p></div>
+    <details id="argument-flow" class="flow-figure flow-expand" open>
+     <summary><span><span class="eyebrow">Figure 02 / F1 · Selected exchanges</span><span class="flow-heading">How did a theological argument emerge through <em>human–AI collaboration?</em></span></span></summary>
+     <p class="flow-intro">If an institution can no longer identify a speaker, can the conversation still appeal to that person’s conscience? Follow the objections, revisions and returns to this question. Select a contribution to read the exchange.</p>
+     <div class="flow-tools">
+      <div class="legend"><span><i class="key human"></i>Renlong</span><span><i class="key assistant"></i>AI assistant</span><span><i class="edge-key"></i>Development</span></div>
+      <label><input type="checkbox" id="show-feedback" aria-controls="exchange-flow" checked><i class="edge-key documented"></i>Show feedback loops</label>
+     </div>
+     <figure aria-label="From a change of account to a question of trust">
+      <div id="exchange-flow" class="flow-map flow-exchange"></div>
+      <figcaption>Solid arrows follow selected turns in their recorded order. Dashed arrows point back to an earlier idea that a later contribution revisits. The labels summarise the exchanges in the public record.</figcaption>
+     </figure>
+     <div class="flow-tools flow-end"><a href="#argument-flow">Back to the question ↑</a><a data-mermaid="exchange" download="theological-argument.mmd">Mermaid source ↓</a></div>
+    </details>
+    <div id="development-evidence-content"></div></section>
    <section id="inquiry-comparison" class="chapter"><div class="section-head"><div><p class="eyebrow">Initiative / Response / Continuation</p><h2>Opening a direction.<br><em>Taking it further.</em></h2></div><p>Compare who introduces a substantive direction and how each participant’s contributions are subsequently developed, challenged or revised.</p></div><div id="inquiry-comparison-content"></div></section>
    <section id="inquiry-paths" class="chapter"><div class="section-head"><div><p class="eyebrow">Question development / Intellectual investment</p><h2>From a concern<br><em>to an inquiry.</em></h2></div><p>Follow a particular question through conceptual connections, continued pursuit and its place in the articles. Read the researcher’s retrospective account alongside the recorded exchanges.</p></div><div id="inquiry-path-content"></div></section>
    <section id="learning-evidence" class="chapter"><div class="section-head"><div><p class="eyebrow">Learning / Sustained inquiry</p><h2>Questions, criteria<br><em>and commitment.</em></h2></div><p>Explore how mechanisms, criteria, theological connections and expressed involvement vary across the human contributions. Select a mark to inspect the words behind it.</p></div><div id="learning-evidence-content"></div></section>

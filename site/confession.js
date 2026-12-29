@@ -321,8 +321,12 @@ function app(data) {
   }
   function render() {visible=filterMessages(messages,state.filters);visibleIds=new Set(visible.map(m=>m.id));messageMap();relationshipMap();patterns();observedPatterns();recurrence();design();articleViews();updateSelection();document.dispatchEvent(new CustomEvent('confession:render',{detail:{data,inspector,visibleIds:[...visibleIds]}}));}
   document.addEventListener('click',event=>{
-    const target=event.target.closest('[data-message],[data-source],[data-relation],[data-episode],[data-heatmap],[data-profile],[data-sim-source],[data-network-edge],[data-design],[data-design-group],[data-pattern]');if(!target)return;
-    if(target.dataset.message)showMessage(target.dataset.message);
+    const target=event.target.closest('[data-flow-thread],[data-message],[data-source],[data-relation],[data-episode],[data-heatmap],[data-profile],[data-sim-source],[data-network-edge],[data-design],[data-design-group],[data-pattern]');if(!target)return;
+    if(target.dataset.flowThread){
+      const thread=data.threads.find(t=>t.id===target.dataset.flowThread);
+      if(thread)evidenceList(thread.label,'Select a turn to read its public excerpt or editorial note.',messages.filter(m=>m.thread===thread.id).map(m=>m.id),thread.id+' · Thread');
+    }
+    else if(target.dataset.message)showMessage(target.dataset.message);
     else if(target.dataset.source){if(byId.has(target.dataset.source))showMessage(target.dataset.source);else if(articlesById.has(target.dataset.source))showArticle(target.dataset.source);else showSection(target.dataset.source);}
     else if(target.dataset.relation)showRelation(target.dataset.relation);
     else if(target.dataset.pattern)showPattern(target.dataset.pattern);

@@ -103,11 +103,11 @@ def build():
     if template.count('__CONFESSION_STATIC__') != 1:
         raise ValueError('Template requires exactly one static index placeholder.')
     for stylesheet in ('confession.css', 'confession-development.css', 'confession-inquiry.css', 'confession-audit.css',
-                       'confession-dynamics.css', 'confession-pathways.css'):
+                       'confession-dynamics.css', 'confession-pathways.css', 'confession-flows.css'):
         version = hashlib.sha256((ROOT / 'site' / stylesheet).read_bytes()).hexdigest()[:12]
         template = template.replace(f'href="{stylesheet}"', f'href="{stylesheet}?v={version}"')
     for script in ('confession.js', 'confession-development.js', 'confession-inquiry.js', 'confession-audit.js',
-                   'confession-dynamics.js', 'confession-pathways.js'):
+                   'confession-dynamics.js', 'confession-pathways.js', 'confession-flows.js'):
         version = hashlib.sha256((ROOT / 'site' / script).read_bytes()).hexdigest()[:12]
         template = template.replace(f'src="{script}"', f'src="{script}?v={version}"')
     data_version = hashlib.sha256((out / 'confession-analysis.json').read_bytes()).hexdigest()[:12]
