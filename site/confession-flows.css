@@ -77,7 +77,9 @@
 }
 @container (max-width:565px) {
  .flow-map {margin-inline:10px; column-gap:9px; row-gap:26px; padding-block:21px}
- .flow-overview {grid-template-columns:repeat(10,minmax(0,1fr));grid-template-areas:
+ /* Give the translation thread more of the adjacent arrow gutter.
+    Each half still spans five fractions, so the top branches stay balanced. */
+ .flow-overview {grid-template-columns:repeat(3,minmax(0,1.2fr)) minmax(0,.4fr) repeat(6,minmax(0,1fr));grid-template-areas:
   "opening opening opening opening opening opening opening opening opening opening"
   "f3 f3 f3 f3 f3 f1 f1 f1 f1 f1"
   "pairA pairA pairA pairA pairA pairB pairB pairB pairB pairB"
@@ -90,7 +92,8 @@
  .flow-pair .fn-topic {flex:1 0 auto; padding:13px 8px; border-radius:0}
  .flow-pair .fn-topic + .fn-topic {border-top:0}
  .flow-overview .fn-thread {font-size:15px; padding:14px 8px}
- .flow-overview [data-step="f2"] {font-size:14px; padding:15px 4px}
+ .flow-overview [data-step="f2"] {font-size:clamp(12px,4.3cqi,15px); padding:15px 4px}
+ .flow-overview .fn-paper {font-size:clamp(15px,5cqi,18px); padding:14px 7px}
  .fn-note {font-size:9px}
  .fn-bridge {padding:4px 10px; font-size:15px}
  .fn-label {font-size:9px; letter-spacing:.025em}
@@ -101,6 +104,11 @@
  .flow-ref {writing-mode:vertical-rl; transform:rotate(180deg); font-size:10px; margin:auto}
  .flow-ref::before {content:none}
  .flow-tools .legend {gap:11px}
+}
+@container (max-width:310px) {
+ .flow-exchange .fn-case {padding-inline:3px}
+ .flow-exchange .fn-case .fn-label {letter-spacing:0}
+ .flow-overview [data-step="f2"] {padding-inline:2px}
 }
 @media print {
  .flow-map {margin-inline:12px}
